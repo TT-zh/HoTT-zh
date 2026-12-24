@@ -3,9 +3,6 @@
 # Default top-level LaTeX to generate
 DEFAULTTOPTEX = hott-online.tex
 
-# Top-level LaTeX files that should be built with XeLaTeX
-XELATEXTOPTEXFILES = hott-book.tex hott-ebook.tex
-
 # Top-level LaTeX files from which HoTT book can be generated
 TOPTEXFILES = $(DEFAULTTOPTEX) hott-ustrade.tex hott-letter.tex hott-letter-exercises.tex hott-a4.tex hott-a4-exercises.tex hott-ebook.tex hott-ebook-wide.tex hott-ebook-narrow.tex hott-arxiv.tex $(XELATEXTOPTEXFILES)
 
@@ -87,17 +84,6 @@ dvi: $(TOPDVIFILES) exercise_solutions.dvi errata.dvi cover-lulu-hardcover.dvi c
 # Main targets
 $(PDFLATEXTOPPDFFILES) : %.pdf : %.tex $(TEXFILES) references.bib cover-lores-front.png cover-lores-back.png
 	if which latexmk > /dev/null 2>&1 ;\
-	then latexmk -interaction=batchmode -g -pdf $< ;\
-	else (echo "run 1: pdflatex $<"; pdflatex -halt-on-error -interaction=batchmode $< 2>&1 >/dev/null) && \
-	     bibtex $(patsubst %.tex,%,$<) && \
-	     makeindex $(patsubst %.tex,%,$<) && \
-	     (echo "run 2: pdflatex $<"; pdflatex -halt-on-error -interaction=batchmode $< 2>&1 >/dev/null) ;\
-	     pdflatex -halt-on-error $< ;\
-	     echo "HINT: If you think this took a long time you should install latexmk." ;\
-	fi
-
-$(XELATEXTOPTEXFILES:.tex=.pdf) : %.pdf : %.tex $(TEXFILES) references.bib cover-lores-front.png cover-lores-back.png
-	if which latexmk > /dev/null 2>&1 ;\
 	then latexmk -interaction=batchmode -g -pdfxe $< ;\
 	else (echo "run 1: xelatex $<"; xelatex -halt-on-error -interaction=batchmode $< 2>&1 >/dev/null) && \
 	     bibtex $(patsubst %.tex,%,$<) && \
@@ -106,11 +92,9 @@ $(XELATEXTOPTEXFILES:.tex=.pdf) : %.pdf : %.tex $(TEXFILES) references.bib cover
 	     xelatex -halt-on-error $< ;\
 	     echo "HINT: If you think this took a long time you should install latexmk." ;\
 	fi
-	if [ "$<" = "hott-book.tex" ] || [ "$<" = "hott-ebook.tex" ];\
-	then python3 scripts/translate_index_cn.py \
+	python3 scripts/translate_index_cn.py \
 		$(patsubst %.tex,%.ind,$<) TERMINOLOGY_CN.md $(patsubst %.tex,%.ind,$<) && \
-	     xelatex -halt-on-error -interaction=batchmode $< 2>&1 >/dev/null ;\
-	fi
+		xelatex -halt-on-error -interaction=batchmode $< 2>&1 >/dev/null ;\
 
 $(TOPDVIFILES) : %.dvi : %.tex $(TEXFILES) references.bib cover-lores-front.png cover-lores-back.png
 	if which latexmk > /dev/null 2>&1 ;\

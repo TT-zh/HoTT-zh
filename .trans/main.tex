@@ -8,7 +8,7 @@
 % Localization flag (enabled in hott-book-cn.tex).
 \expandafter\ifx\csname ifOPTchinese\endcsname\relax
 \expandafter\newif\csname ifOPTchinese\endcsname
-\csname OPTchinesefalse\endcsname
+\csname OPTchinesetrue\endcsname
 \fi
 
 \PassOptionsToPackage{table}{xcolor}
@@ -79,29 +79,14 @@
 \fi
 
 %%% Set the fonts
-\ifOPTchinese
+\usepackage{mathpazo}
+\usepackage[scaled=0.95]{helvet}
+\usepackage{courier}
+\linespread{\OPTlinespread}
 \ifdefined\XeTeXrevision
-\usepackage{mathpazo}
-\usepackage[scaled=0.95]{helvet}
-\usepackage{courier}
-\linespread{\OPTlinespread}
-\setCJKmainfont{FandolSong-Regular}[
-  Extension=.otf,
-  BoldFont=FandolSong-Bold,
-  ItalicFont=FandolKai-Regular,
-  BoldItalicFont=FandolKai-Regular
-]
-\else
-\usepackage{mathpazo}
-\usepackage[scaled=0.95]{helvet}
-\usepackage{courier}
-\linespread{\OPTlinespread}
-\fi
-\else
-\usepackage{mathpazo}
-\usepackage[scaled=0.95]{helvet}
-\usepackage{courier}
-\linespread{\OPTlinespread}
+\setCJKmainfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
+\setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
+\setCJKmonofont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
 \fi
 
 \setlength{\parindent}{\OPTparindent}
@@ -234,11 +219,7 @@
 % Half-title, title, copyright page do not have displayed page numbers
 \pagestyle{empty}
 
-\ifOPTchinese
-\include{front-cn} %%% Title page and copyright (Chinese)
-\else
 \include{front} %%% Title page and copyright
-\fi
 
 \cleartooddpage
 
@@ -253,11 +234,7 @@
 % Preface and TOC have arabic numbers
 \pagestyle{fancyplain}
 
-\ifOPTchinese
-\include{preface-cn}
-\else
 \include{preface}
-\fi
 
 \cleartooddpage[\thispagestyle{empty}]
 
@@ -280,11 +257,7 @@
 % Turn on headers and footers for mainmatter (must appear after \cleartooddpage)
 \pagestyle{fancyplain}
 
-\ifOPTchinese
-\include{introduction-cn}
-\else
 \include{introduction}
-\fi
 
 \ifOPTchinese
 \part{基础}
@@ -293,47 +266,19 @@
 \fi
 \label{part:foundations}
 
-\ifOPTchinese
-\include{preliminaries-cn}
-\else
 \include{preliminaries}
-\fi
 
-\ifOPTchinese
-\include{basics-cn}
-\else
 \include{basics}
-\fi
 
-\ifOPTchinese
-\include{logic-cn}
-\else
 \include{logic}
-\fi
 
-\ifOPTchinese
-\include{equivalences-cn}
-\else
 \include{equivalences}
-\fi
 
-\ifOPTchinese
-\include{induction-cn}
-\else
 \include{induction}
-\fi
 
-\ifOPTchinese
-\include{hits-cn}
-\else
 \include{hits}
-\fi
 
-\ifOPTchinese
-\include{hlevels-cn}
-\else
 \include{hlevels}
-\fi
 
 \cleartooddpage[\thispagestyle{empty}] % Needed for correct TOC
 \ifOPTchinese
@@ -343,29 +288,13 @@
 \fi
 \label{part:mathematics}
 
-\ifOPTchinese
-\include{homotopy-cn}
-\else
 \include{homotopy}
-\fi
 
-\ifOPTchinese
-\include{categories-cn}
-\else
 \include{categories}
-\fi
 
-\ifOPTchinese
-\include{setmath-cn}
-\else
 \include{setmath}
-\fi
 
-\ifOPTchinese
-\include{reals-cn}
-\else
 \include{reals}
-\fi
 
 %%%% Appendix
 
@@ -388,11 +317,7 @@
 \fi
 \renewcommand{\sectionmark}[1]{\markright{\textsc{\thesection\ #1}}}
 
-\ifOPTchinese
-\include{formal-cn}
-\else
 \include{formal}
-\fi
 
 % Joke
 \nocite{Angiuli13}
@@ -411,11 +336,7 @@
 
 %%%% Index of symbols
 
-\ifOPTchinese
-\include{symbols-cn}
-\else
 \include{symbols}
-\fi
 
 \cleartooddpage[\thispagestyle{empty}]
 
