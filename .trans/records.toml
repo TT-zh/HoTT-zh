@@ -1,0 +1,161 @@
+[meta]
+project_name = "HoTT-zh"
+lang = "zh_CN"
+track_rev = "d6c9acbefbac54d829961f6bbc6ca354a6cddd9c"
+datetime = 2026-12-25T02:55:23.849887+08:00
+
+[[files]]
+path = "induction.tex"
+track_rev = "e32529254039f02cdbe7d93e6a2cc1eba37c55e9"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "back.tex"
+track_rev = "7d23a16aabb06ae81e9f74d2e98d49f78551f0b0"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "reals.tex"
+track_rev = "41a83d4f4c6dd09573a72f569d614e72d533688b"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "front.tex"
+track_rev = "ac32ee08fe6dfec344b2bbd6d7514afc38b62e61"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "basics.tex"
+track_rev = "578b85cc8d586b1677ec4335148adeb443057d24"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "frontpage.tex"
+track_rev = "084e807b728601f55b6c95e21209a241acb061a1"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "blurb.tex"
+track_rev = "fdd0b265abb4ea93a18fdb6a83ac474a3e784603"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "hits.tex"
+track_rev = "1f3655559b60aec61d724426f5b5eca2c3aaf9bf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "introduction.tex"
+track_rev = "1d9cbb1f47df28677d668ee2eac97fac7ee50063"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "bmpsize-hack.tex"
+track_rev = "71bffed5e56091c701ac082ab190794f85b868eb"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "hlevels.tex"
+track_rev = "1f3655559b60aec61d724426f5b5eca2c3aaf9bf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "logic.tex"
+track_rev = "1f3655559b60aec61d724426f5b5eca2c3aaf9bf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "categories.tex"
+track_rev = "1f3655559b60aec61d724426f5b5eca2c3aaf9bf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "homotopy.tex"
+track_rev = "1f3655559b60aec61d724426f5b5eca2c3aaf9bf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "macros.tex"
+track_rev = "75090d40159a6d5f1351948cf3697a43b2b2e68f"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "main.tex"
+track_rev = "670ba06dfbd35d2a87b8341e087f0d7e4f560dbf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "preface.tex"
+track_rev = "4c4abec052aad3170a487e3b9f707115a432c4f3"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "preliminaries.tex"
+track_rev = "1f3655559b60aec61d724426f5b5eca2c3aaf9bf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "cover-lulu-paperback.tex"
+track_rev = "c17f1f00fa8f92c58c10acaf661c6411de5f1680"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "equivalences.tex"
+track_rev = "367864df5418af7d581a937442a13ecd338c9e2d"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "setmath.tex"
+track_rev = "a530d9727d5f110f8537bbabe7c1f9068a459e84"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "errata.tex"
+track_rev = "ffeb7cd2a32275135374af10544ee4c4c284cb5c"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "symbols.tex"
+track_rev = "bef64264182577a52c090254e1efa427991ab986"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "exercise_solutions.tex"
+track_rev = "dd1b382e0b994bd796efaa8efb31e09177106b2b"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "formal.tex"
+track_rev = "1f3655559b60aec61d724426f5b5eca2c3aaf9bf"
+progress = "Trans"
+synced = true
+
+[[files]]
+path = "Makefile"
+track_rev = "670ba06dfbd35d2a87b8341e087f0d7e4f560dbf"
+progress = "Trans"
+synced = true
