@@ -80,8 +80,20 @@
 \usepackage{courier}
 \linespread{\OPTlinespread}
 \setlength{\lineskip}{2pt}
-\setmainfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
-\setsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
+\setmainfont{NotoSans}[
+  Extension = .ttf,
+  UprightFont = *-Regular,
+  BoldFont = *-Bold,
+  ItalicFont = *-Italic,
+  BoldItalicFont = *-BoldItalic
+]
+\setsansfont{NotoSans}[
+  Extension = .ttf,
+  UprightFont = *-Regular,
+  BoldFont = *-Bold,
+  ItalicFont = *-Italic,
+  BoldItalicFont = *-BoldItalic
+]
 \setCJKmainfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
 \setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
 \setCJKmonofont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
