@@ -26,7 +26,7 @@
 \item 可缩函数。
 \end{itemize}
 我们还将证明这些类型彼此等价。
-这些名称是有意取得稍显繁复的，因为在我们知道它们彼此等价并且满足性质~\ref{item:beb1}--\ref{item:beb3} 后，就可以回到直接说“等价”，而无需指定采用哪一个具体定义。
+这些名称是有意取得稍显繁复的，因为在我们知道它们彼此等价并且满足性质~\ref{item:beb1}--\ref{item:beb3} 后，就可以回到直接说「等价」，而无需指定采用哪一个具体定义。
 但为了本章中的比较，我们需要为每个定义使用不同名称。
 
 不过，在考察不同的等价概念之前，我们先进一步解释为什么需要一个不同于拟可逆性的概念。
@@ -35,7 +35,7 @@
 \label{sec:quasi-inverses}
 
 \index{quasi-inverse|(}%
-我们说过，$\qinv(f)$ 不够理想，因为它不是纯命题，而我们更希望一个给定函数“是一个等价”的方式至多只有一种。
+我们说过，$\qinv(f)$ 不够理想，因为它不是纯命题，而我们更希望一个给定函数「是一个等价」的方式至多只有一种。
 不过，我们此前并没有给出 $\qinv(f)$ 不是纯命题的证据。
 本节我们给出一个具体反例。
 
@@ -85,7 +85,7 @@
 \end{lem}
 \begin{proof}
   令 $g:\prd{x:A} \brck{a=x}$ 由~\ref{item:autohtpy2} 给出。首先我们
-  观察到每个类型 $\id[A]xy$ 都是集合。因为“是集合”是一个纯命题，
+  观察到每个类型 $\id[A]xy$ 都是集合。因为「是集合」是一个纯命题，
   所以可以应用命题截断的归纳原理，并设 $g(x)=\bproj
   p$ 且 $g(y)=\bproj{p'}$，其中 $p:a=x$ 且 $p':a=y$。在这种情形下，与
   $p$ 及 $\opp{p'}$ 复合给出一个等价 $\eqv{(x=y)}{(a=a)}$。而 $(a=a)$ 由~\ref{item:autohtpy1} 是
@@ -204,7 +204,7 @@
 因此，约去除右侧同伦之外的其余部分，得到所需的 $g(\epsilon y) = \eta(g y)$。
 \end{proof}
 
-不过，关键在于我们不能在 $\ishae (f)$ 的定义中\emph{同时}包含 $\tau$ 与 $\upsilon$（这也是“\emph{半}伴随等价”这一名称的由来）。
+不过，关键在于我们不能在 $\ishae (f)$ 的定义中\emph{同时}包含 $\tau$ 与 $\upsilon$（这也是「\emph{半}伴随等价」这一名称的由来）。
 若如此做，那么在约去可缩类型后仍会剩下一份数据 --- 除非我们再加入一个更高阶的相干条件。
 一般而言，我们预期在奇数个相干条件处截断时，才能得到性质良好的类型。
 
@@ -493,7 +493,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
 \[ \iscontr(f) \eqvsym \ishae(f) \eqvsym \biinv(f). \]
 （等价其实还有更多可能的定义，但我们在此止于这三个。
 更多内容见 \cref{ex:brck-qinv} 以及本章习题。）
-因此，我们可以从中任选一个作为 $\isequiv (f)$ 的“定义”。
+因此，我们可以从中任选一个作为 $\isequiv (f)$ 的「定义」。
 为明确起见，我们选择定义
 \[ \isequiv(f) \defeq \ishae(f).\]
 \index{mathematics!formalized}%
@@ -513,7 +513,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
 或\define{双射}。
 \indexdef{bijection}%
 \indexsee{function!bijective}{bijection}%
-（对于不是集合的类型，我们避免使用这些词，因为在同伦论与高阶范畴论中，它们常常表示一种比同伦等价更严格的“相同性”概念。）
+（对于不是集合的类型，我们避免使用这些词，因为在同伦论与高阶范畴论中，它们常常表示一种比同伦等价更严格的「相同性」概念。）
 在集合论中，函数是双射当且仅当它既是单射又是满射。
 在类型论中也同样如此，只要我们恰当地表述这些条件。
 为清晰起见，当处理不是集合的类型时，我们用\emph{嵌入}而不是单射。
@@ -587,7 +587,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
   满射性与嵌入性都是纯命题；现在应用 \cref{lem:equiv-iff-hprop}。
 \end{proof}
 
-当然，这不能作为“等价”的定义，因为嵌入的定义本身引用了等价。
+当然，这不能作为「等价」的定义，因为嵌入的定义本身引用了等价。
 不过，这一刻画仍然有用；见 \cref{sec:whitehead}。
 我们将在 \cref{cha:hlevels} 中将其推广。
 
@@ -998,8 +998,8 @@ a & \mapsto \pairr{f(a),\; \pairr{a,\refl{f(a)}}}\\
 
 \sectionNotes
 
-连续映射连同拟逆所构成的空间具有错误同伦类型，因此不能作为“同伦等价空间”，这是代数拓扑中的已知事实。
-在该语境下，“同伦等价空间” $(\eqv AB)$ 通常仅定义为函数空间 $(A\to B)$ 中由同伦等价函数组成的子空间。
+连续映射连同拟逆所构成的空间具有错误同伦类型，因此不能作为「同伦等价空间」，这是代数拓扑中的已知事实。
+在该语境下，「同伦等价空间」 $(\eqv AB)$ 通常仅定义为函数空间 $(A\to B)$ 中由同伦等价函数组成的子空间。
 在类型论中，这最接近于 $\sm{f:A\to B} \brck{\qinv(f)}$；见 \cref{ex:brck-qinv}。
 
 同伦类型论中最早给出的等价定义是我们称作 $\iscontr(f)$ 的定义，它由 Voevodsky 提出。
@@ -1010,7 +1010,7 @@ a & \mapsto \pairr{f(a),\; \pairr{a,\refl{f(a)}}}\\
 \cref{sec:mono-surj,sec:equiv-closures} 中讨论的等价性质在同伦论中是众所周知的。
 其中多数最早由 Voevodsky 在类型论中证明。
 
-“每个函数都等价于某个纤维化”是同伦论中的标准事实。
+「每个函数都等价于某个纤维化」是同伦论中的标准事实。
 对象分类子
 \index{object!classifier}%
 \index{classifier!object}%
@@ -1025,7 +1025,7 @@ a & \mapsto \pairr{f(a),\; \pairr{a,\refl{f(a)}}}\\
 \sectionExercises
 
 \begin{ex}\label{ex:two-sided-adjoint-equivalences}
-  考虑“二侧伴随等价\index{adjoint!equivalence}数据”在 $f:A\to B$ 情形下的类型：
+  考虑「二侧伴随等价\index{adjoint!equivalence}数据」在 $f:A\to B$ 情形下的类型：
   \begin{narrowmultline*}
     \sm{g:B\to A}{\eta: g \circ f \htpy \idfunc[A]}{\epsilon:f \circ g \htpy \idfunc[B]}
     \narrowbreak
@@ -1078,7 +1078,7 @@ a & \mapsto \pairr{f(a),\; \pairr{a,\refl{f(a)}}}\\
   \item 证明 \qinv-univalence 可在 \cref{sec:univalence-implies-funext} 的函数外延性证明中代替泛等。
   \item 证明 \qinv-univalence 可在 \cref{thm:qinv-notprop} 的证明中代替泛等。
   \item 证明 \qinv-univalence 不一致（即可以构造 $\emptyt$ 的一个元素）。
-    因此，在泛等的陈述中使用“良好”的 $\isequiv$ 版本是本质性的。
+    因此，在泛等的陈述中使用「良好」的 $\isequiv$ 版本是本质性的。
   \end{enumerate}
 \end{ex}
 

@@ -15,17 +15,17 @@
 
 在~\cref{sec:comp-cauchy-dedek} 中，我们比较这两种实数构造。Cauchy 实数可嵌入 Dedekind 实数。若排中律或可数选择成立，它们重合；但一般情形下该嵌入可能是真包含。
 
-在~\cref{sec:compactness-interval} 中，我们考察闭区间~$[0,1]$ 的三种紧致性概念。先证明 $[0,1]$ 在度量意义下是紧的\indexdef{metrically compact}\indexdef{compactness!metric}，即完备且全有界，并说明度量紧空间上的一致连续映射具有预期性质。相反，Bolzano--Weierstra\ss{} 性质“每个序列都有收敛子序列”蕴含有限全知原理，它是排中律的一个实例。最后我们讨论 Heine--Borel 紧致性：有限子覆盖性质的朴素表述并不可行，但与证明相关的归纳覆盖概念可行。本节基本上属于标准构造分析。
+在~\cref{sec:compactness-interval} 中，我们考察闭区间~$[0,1]$ 的三种紧致性概念。先证明 $[0,1]$ 在度量意义下是紧的\indexdef{metrically compact}\indexdef{compactness!metric}，即完备且全有界，并说明度量紧空间上的一致连续映射具有预期性质。相反，Bolzano--Weierstra\ss{} 性质「每个序列都有收敛子序列」蕴含有限全知原理，它是排中律的一个实例。最后我们讨论 Heine--Borel 紧致性：有限子覆盖性质的朴素表述并不可行，但与证明相关的归纳覆盖概念可行。本节基本上属于标准构造分析。
 
 同伦类型论中的实数与分析发展可以很容易与经典数学兼容。若假设排中律与选择公理，我们就得到标准经典分析：\index{mathematics!classical}\index{classical!analysis}Dedekind 与 Cauchy 实数重合；关于 Dedekind 实数非预定性本质的基础问题消失；区间也达到其可能达到的最强紧致性。
 
 本章最后在 \cref{sec:surreals} 中把 Conway 的超实数构造为一个高阶归纳-归纳类型；
 在单价类型论中，这一构造比在经典集合论中更自然。
 
-除 \cref{cha:basics,cha:logic} 的基础理论外，如上所述，我们在 Cauchy 实数与超实数处使用了“高阶归纳-归纳类型”：这是把 \cref{cha:hits} 的思想与 \cref{sec:generalizations} 提到的归纳-归纳类型概念结合起来。
-我们还将频繁使用 \cref{subsec:prop-trunc} 所述传统逻辑记号，以及（在 \cref{sec:piw-pretopos} 中证明的）我们的“集合”按预期方式工作的事实。
+除 \cref{cha:basics,cha:logic} 的基础理论外，如上所述，我们在 Cauchy 实数与超实数处使用了「高阶归纳-归纳类型」：这是把 \cref{cha:hits} 的思想与 \cref{sec:generalizations} 提到的归纳-归纳类型概念结合起来。
+我们还将频繁使用 \cref{subsec:prop-trunc} 所述传统逻辑记号，以及（在 \cref{sec:piw-pretopos} 中证明的）我们的「集合」按预期方式工作的事实。
 
-注意，圆的通用覆盖总空间——它在 \cref{subsec:pi1s1-homotopy-theory} 中扮演了与经典代数拓扑中“实数”相似的角色——\emph{并不是}我们这里要找的实数类型。该类型是可缩的，因此等价于单点类型，故不可能携带非平凡代数结构。
+注意，圆的通用覆盖总空间——它在 \cref{subsec:pi1s1-homotopy-theory} 中扮演了与经典代数拓扑中「实数」相似的角色——\emph{并不是}我们这里要找的实数类型。该类型是可缩的，因此等价于单点类型，故不可能携带非平凡代数结构。
 
 
 
@@ -87,7 +87,7 @@
 %
 把圆整条件从左到右读，说明割是\emph{开}的，
 \index{open!cut}%
-从右到左读，说明它们分别是\emph{下}集与\emph{上}集。定位条件说明 $L$ 与 $U$ 之间不存在“大空隙”。由于割总是开集，即使中间点是有理数，也不会包含该“中间点”。典型 Dedekind 割如下：
+从右到左读，说明它们分别是\emph{下}集与\emph{上}集。定位条件说明 $L$ 与 $U$ 之间不存在「大空隙」。由于割总是开集，即使中间点是有理数，也不会包含该「中间点」。典型 Dedekind 割如下：
 %
 \begin{center}
   \begin{tikzpicture}[x=\textwidth]
@@ -261,7 +261,7 @@ $(\RD, 0, 1, {+}, {-}, {\cdot})$。讨论乘法逆元前先引入次序。定义
   (u - \epsilon < z) \lor (z < u + \epsilon).
 \end{equation*}
 %
-这就是“允许小数值误差的线性性”：既然期望能以无限精度计算并不合理，那么只能在我们已计算到的有限精度内判定~$<$，也并不奇怪。
+这就是「允许小数值误差的线性性」：既然期望能以无限精度计算并不合理，那么只能在我们已计算到的有限精度内判定~$<$，也并不奇怪。
 
 要见~\eqref{eq:RD-linear-order} 成立，设 $x < y$。则仅存在 $q : \Q$ 使 $U_x(q)$ 与
 $L_y(q)$。由圆整性，仅存在 $r, s : \Q$ 使 $r < q < s$、$U_x(r)$
@@ -280,7 +280,7 @@ $L_y(q)$。由圆整性，仅存在 $r, s : \Q$ 使 $r < q < s$、$U_x(r)$
 若 $x \apart y$，则 $\lnot (x = y)$。
 反向在假设排中律时成立，但在构造性情形不可证。
 \index{mathematics!constructive}%
-实际上，若“$\lnot (x = y)$ 蕴含 $x\apart y$”，则可推出一点排中律；见 \cref{ex:reals-apart-neq-MP}。
+实际上，若「$\lnot (x = y)$ 蕴含 $x\apart y$」，则可推出一点排中律；见 \cref{ex:reals-apart-neq-MP}。
 
 \begin{thm} \label{RD-inverse-apart-0}
   一个实数可逆，当且仅当它与 $0$ 分离。
@@ -323,7 +323,7 @@ $L_y(q)$。由圆整性，仅存在 $r, s : \Q$ 使 $r < q < s$、$U_x(r)$
 \index{ordered field!archimedean}%
 \index{dense}%
 \indexsee{order-dense}{dense}%
-阿基米德原理有多种表述。我们认为最有启发的是“\Q 在 \RD 中稠密”的形式。
+阿基米德原理有多种表述。我们认为最有启发的是「\Q 在 \RD 中稠密」的形式。
 
 \begin{thm}[\RD 的阿基米德原理] \label{RD-archimedean}
   %
@@ -607,14 +607,14 @@ $<$ 是映射 ${<} : F \to F \to \Omega$。
 其思想是：Cauchy 实数应当是由~\Q 生成的\emph{自由完备度量空间}。\index{free!complete metric space}
 一般地，构造任意种类的自由对象，都需要把该对象的运算反复施加到生成元上许多次。
 例如，集合 $X$ 上自由群的元素不只是 $X$ 中元素做一次二元乘积与取逆，而是通过反复迭代乘积和取逆得到的词。
-因此，对于 Cauchy 完备化，我们自然也应有同样现象，其中相关“运算”就是“取一个 Cauchy 序列的极限”。
+因此，对于 Cauchy 完备化，我们自然也应有同样现象，其中相关「运算」就是「取一个 Cauchy 序列的极限」。
 （在这里，迭代必须是超限的，因为即使经过无穷多步，仍会出现新的 Cauchy 序列可取极限。）
 
 上文提到的论证表明：如果排中律或可数选择成立，则 Cauchy 完备化非常特殊；构造一个空间的完备化时，把该运算施加\emph{一步}就够了。
 这可类比于自由幺半群和自由群能用（约化）词给出显式描述这一事实。
 不过我们在 \cref{sec:free-algebras} 已见，高阶归纳类型允许我们\emph{直接}构造自由对象，而不必依赖是否存在显式描述。
 本节将说明，对 Cauchy 实数同样如此（类似技巧可构造任意度量空间的 Cauchy 完备化；见 \cref{ex:metric-completion}）。
-具体而言，高阶归纳类型允许我们\emph{同时}添加 Cauchy 序列的极限并对重合关系取商，从而避免“把实数序列提升为代表元序列”的问题。
+具体而言，高阶归纳类型允许我们\emph{同时}添加 Cauchy 序列的极限并对重合关系取商，从而避免「把实数序列提升为代表元序列」的问题。
 \index{completion!Cauchy|)}%
 
 
@@ -622,17 +622,17 @@ $<$ 是映射 ${<} : F \to F \to \Omega$。
 \label{sec:constr-cauchy-reals}
 
 把 $\RC$ 作为高阶归纳类型来构造，比 \cref{sec:free-algebras} 中自由代数结构的构造更微妙一些。
-我们希望加入一个“取极限”的构造子，其输入是一个实数的 Cauchy 序列；但“实数的 Cauchy 序列”这一概念依赖于某种“距离”测度。
+我们希望加入一个「取极限」的构造子，其输入是一个实数的 Cauchy 序列；但「实数的 Cauchy 序列」这一概念依赖于某种「距离」测度。
 一般而言，两实数之间的距离本身又是一个实数，这会导致潜在的循环定义问题。
 
-然而，对“实数的 Cauchy 序列”我们真正需要的并非一般“距离”概念，而是：对任意 $\epsilon:\Qp$，能够表述“两个实数之间的距离小于 $\epsilon$”。
+然而，对「实数的 Cauchy 序列」我们真正需要的并非一般「距离」概念，而是：对任意 $\epsilon:\Qp$，能够表述「两个实数之间的距离小于 $\epsilon$」。
 这可以由一族二元关系表示，记作 $\mathord{\close\epsilon} : \RC\to\RC\to \prop$。
 $x \close\epsilon y$ 的意图是 $|x - y| < \epsilon$；但由于我们此时还没有减法、绝对值或不等式的概念（毕竟我们正在定义 $\RC$ 本身），就必须在定义 $\RC$ 的同时定义这些关系 $\close\epsilon$。
 并且由于 $\close\epsilon$ 是以两个 $\RC$ 为索引的类型族，普通的互递（高阶）归纳定义不够用；我们需要的是\emph{高阶归纳-归纳定义}。
 \index{inductive-inductive type!higher}
 
 回忆 \cref{sec:generalizations}：普通归纳-归纳定义允许我们通过同时归纳，定义一个类型及其以该类型为索引的类型族。
-显然，“高阶”版本则允许类型与类型族都含有路径构造子以及点构造子。
+显然，「高阶」版本则允许类型与类型族都含有路径构造子以及点构造子。
 我们不打算在此建立高阶归纳-归纳定义的一般理论，但希望接下来对 $\RC$ 与 $\close\epsilon$ 的描述足以使其思想清晰。
 
 \begin{rmk}
@@ -691,7 +691,7 @@ $x \close\epsilon y$ 的意图是 $|x - y| < \epsilon$；但由于我们此时�
 \mentalpause
 
 $\RC$ 的第一个构造子说，任何有理数都可以视作实数。
-第二个构造子说，从任意一个实数的 Cauchy 近似都能得到一个新的实数，称其“极限”。
+第二个构造子说，从任意一个实数的 Cauchy 近似都能得到一个新的实数，称其「极限」。
 第三个构造子表达的是：若两个 Cauchy 近似重合，则它们的极限相等。
 
 $\closesym$ 的前四个构造子分别规定：何时两个有理数接近、何时有理数与极限接近、何时两个极限接近。
@@ -715,7 +715,7 @@ $\rceq : u = v$，而不是 $\rceq(u, v, p) : u = v$。这类记号滥用之所�
 \label{sec:induct-recurs-cauchy}
 
 当然，要对 $\RC$ 做任何有用的事情，我们都需要给出其归纳原理。
-与所有“同时归纳定义两个或更多对象”的情形一样，$\RC$ 与 $\closesym$ 的基本归纳原理需要对二者同时归纳。
+与所有「同时归纳定义两个或更多对象」的情形一样，$\RC$ 与 $\closesym$ 的基本归纳原理需要对二者同时归纳。
 因此可以预期：给定分别定义在 $\RC$ 与 $\closesym$ 上的两个类型族，以及与各构造子对应的数据，就能得到这两个类型族的截面。
 不过由于 $\closesym$ 以两个 $\RC$ 为索引，这两个类型族的精确依赖关系会稍微微妙。
 归纳原理将适用于任意如下类型族对：
@@ -729,8 +729,8 @@ $A$ 的类型显然；而 $B$ 的类型需要稍加思考。
 
 若看非依值情形（递归原理）这点会更清楚：此时 $A$ 是一个简单类型（而非类型族）。
 在这种情况下，我们会期望 $B$ 不再依赖 $x,y:\RC$ 或 $x\close\epsilon y$。
-但递归原理（及其对应的唯一性原理）应当表达：带 $\close\epsilon$ 的 $\RC$ 是某个范畴中的“初对象”，所以此时 $A$ 与 $B$ 的依赖结构应镜像 $\RC$ 与 $\close\epsilon$ 的结构，即应有 $B:A\to A\to \Qp \to \type$。
-把这一观察与“在依值情形下 $B$ 还必须依赖 $x,y:\RC$ 及 $x\close\epsilon y$”结合起来，就必然得到上面给出的 $B$ 的类型。
+但递归原理（及其对应的唯一性原理）应当表达：带 $\close\epsilon$ 的 $\RC$ 是某个范畴中的「初对象」，所以此时 $A$ 与 $B$ 的依赖结构应镜像 $\RC$ 与 $\close\epsilon$ 的结构，即应有 $B:A\to A\to \Qp \to \type$。
+把这一观察与「在依值情形下 $B$ 还必须依赖 $x,y:\RC$ 及 $x\close\epsilon y$」结合起来，就必然得到上面给出的 $B$ 的类型。
 
 \symlabel{RC-recursion}
 把 $B$ 看成在类型 $A(x)$ 与 $A(y)$ 之间按 $\epsilon$ 索引的一族关系会很有帮助。
@@ -923,13 +923,13 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
 \item 对所有满足 $\fall{\epsilon:\Qp} u\close\epsilon v$ 的 $u, v : \RC$，证明 $f(u) = f(v)$。\label{item:rcrec3}
 \end{enumerate}
 然而，在不知道 $f$ 如何作用于 $\epsilon$-接近 Cauchy 实数的情况下，一般很难证明~\ref{item:rcrec3}。
-增强版的 $(\RC,\closesym)$-递归正是为弥补此缺陷：它允许我们预先指定一个\emph{任意的}“$f$ 在 $\epsilon$-接近 Cauchy 实数上如何作用”的方式，再通过与定义 $f$ 同步进行的归纳来证明它确实成立。
+增强版的 $(\RC,\closesym)$-递归正是为弥补此缺陷：它允许我们预先指定一个\emph{任意的}「$f$ 在 $\epsilon$-接近 Cauchy 实数上如何作用」的方式，再通过与定义 $f$ 同步进行的归纳来证明它确实成立。
 这正是关系族 $\bsim$ 的角色。
 由于 $A$ 与 $\RC$ 无关，为简便起见可设 $\bsim$ 只依赖 $A$ 与 $\Qp$，于是写 $a\bsim_\epsilon b$ 而非 $(u,a) \bsim_\epsilon (v,b)$ 不会有歧义。
 在这种情形下，用 $(\RC,\closesym)$-递归定义 $f:\RC\to A$ 需要以下分支（以下采用模式匹配记法）。
 \begin{itemize}
 \item 对每个 $q : \Q$，构造 $f(\rcrat(q)) : A$。
-\item 对每个 Cauchy 近似 $x : \Qp \to \RC$，构造 $f(\rclim(x)) : A$；归纳假设对所有 $\epsilon : \Qp$，$f(x_\epsilon)$ 已定义，并且关于 $\bsim$ 形成一个“Cauchy 近似”，即 $\fall{\epsilon,\delta:\Qp} (f(x_\epsilon) \bsim_{\epsilon+\delta} f(x_\delta))$。
+\item 对每个 Cauchy 近似 $x : \Qp \to \RC$，构造 $f(\rclim(x)) : A$；归纳假设对所有 $\epsilon : \Qp$，$f(x_\epsilon)$ 已定义，并且关于 $\bsim$ 形成一个「Cauchy 近似」，即 $\fall{\epsilon,\delta:\Qp} (f(x_\epsilon) \bsim_{\epsilon+\delta} f(x_\delta))$。
 \item 证明关系族 $\bsim$ 是\emph{分离的}，即对任意 $a,b:A$，
   \indexdef{relation!separated family of}%
   \indexdef{separated family of relations}%
@@ -945,7 +945,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
 归纳假设是：对某些 $\delta,\eta:\Qp$，有 $x_\delta \close{\epsilon-\delta-\eta} y_\eta$ 且 $f(x_\delta) \bsim_{\epsilon-\delta-\eta} f(y_\eta)$，并且 $\theta\mapsto f(x_\theta)$ 与 $\theta\mapsto f(y_\theta)$ 都关于 $\bsim$ 为 Cauchy 近似。
 \end{itemize}
 注意，最后四项证明中，我们可以自由使用前两项中给出的 $f(\rcrat(q))$ 与 $f(\rclim(x))$ 的具体定义。
-但分离性的证明必须适用于 $A$ 的\emph{任意}两个元素，与 $f$ 无关：它是关系族 $\bsim$ 的一种“可接受性”条件。
+但分离性的证明必须适用于 $A$ 的\emph{任意}两个元素，与 $f$ 无关：它是关系族 $\bsim$ 的一种「可接受性」条件。
 因此，我们往往在定义好 $\bsim$ 后先验证它，再继续定义 $f(\rcrat(q))$ 与 $f(\rclim(x))$。
 
 在上述前提下，$(\RC,\closesym)$-递归给出函数 $f:\RC\to A$，并且 $f(\rcrat(q))$ 与 $f(\rclim(x))$ 与前两条中给出的定义在判断上相等。
@@ -1024,7 +1024,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
 到这里，在没有更好刻画 $\closesym$ 之前，我们能推进的基本都做完了。
 在 $\closesym$ 的构造子里，我们规定了两种不同形态的 Cauchy 实数在何种条件下应当 $\epsilon$-接近。
 但我们如何知道，在最终得到的归纳-归纳类型族中，这些就是该事实的\emph{全部}见证？
-我们已经看到，归纳类型族（如恒等类型，见 \cref{sec:identity-systems}）和高阶归纳类型常会“长出比放进去更多的内容”，因此这并非杞人忧天。
+我们已经看到，归纳类型族（如恒等类型，见 \cref{sec:identity-systems}）和高阶归纳类型常会「长出比放进去更多的内容」，因此这并非杞人忧天。
 
 为了更精确刻画 $\closesym$，我们将\emph{递归地}定义 $\RC$ 上的一族关系 $\approx_\epsilon$，使其在构造子上可计算，并证明这族关系与 $\close\epsilon$ 等价。
 
@@ -1068,7 +1068,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
   (u \approx_\epsilon v) \Rightarrow \exis{\delta : \Qp} (\delta < \epsilon) \land (u \approx_\delta v).
 \end{equation*}
 %
-条件~\eqref{eq:RC-sim-rtri} 与~\eqref{eq:RC-sim-ltri} 是三角不等式的两种形式，表示 $\approx$ 在左右两侧都是 $\closesym$ 的一个“模”。
+条件~\eqref{eq:RC-sim-rtri} 与~\eqref{eq:RC-sim-ltri} 是三角不等式的两种形式，表示 $\approx$ 在左右两侧都是 $\closesym$ 的一个「模」。
 
 \begin{proof}
   我们将用双重 $(\RC,\closesym)$-递归来定义 $\mathord\approx:\RC\to\RC\to\Qp\to\prop$。
@@ -1107,7 +1107,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
     则需给出 $A$ 的一个元素，记作 $(\rclim(x)\approx_{(\blank)} \blank)$。
   \end{itemize}
   在这两种情形中，我们都通过嵌套一次 $(\RC,\closesym)$-递归来给出定义，陪域取 $\Qp\to\prop$ 的子集，其中元素是纯命题的圆整族。
-  把这些命题看作二元关系的“零半边”，记作 $\epsilon \mapsto (\tap{\epsilon})$，符号 $\tapname$ 表示整族。
+  把这些命题看作二元关系的「零半边」，记作 $\epsilon \mapsto (\tap{\epsilon})$，符号 $\tapname$ 表示整族。
   于是内层递归的陪域可精确写为
   \begin{narrowmultline*}
     C \defeq
@@ -1205,7 +1205,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
 \end{proof}
 
 \index{encode-decode method}%
-稍微牵强地说，也可把 $\approx$ 看作 $\closesym$ 的一束“编码”纤维，上述证明的两个方向分别是 \encode 与 \decode。
+稍微牵强地说，也可把 $\approx$ 看作 $\closesym$ 的一束「编码」纤维，上述证明的两个方向分别是 \encode 与 \decode。
 由 $\approx$ 的定义以及 \cref{thm:RC-sim-characterization}，得到如下等价：
 \begin{align*}
   (\rcrat(q) \close\epsilon \rcrat(r))  &=
@@ -1238,7 +1238,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
 %   Thus, both properties follow from \cref{thm:RC-sim-characterization}.
 % \end{proof}
 
-有了三角不等式，我们可以证明：Cauchy 近似的“极限”确实按极限应有的方式工作。
+有了三角不等式，我们可以证明：Cauchy 近似的「极限」确实按极限应有的方式工作。
 
 \begin{lem}\label{thm:RC-sim-lim}
   对任意 $u:\RC$、Cauchy 近似 $y$ 与 $\epsilon,\delta:\Qp$，若 $u\close\epsilon y_\delta$，则 $u\close{\epsilon+\delta} \rclim(y)$。
@@ -1734,7 +1734,7 @@ $\sigma$-frame
   现在设可数选择成立。集合
   $S = \setof{ \pairr{q, r} \in \Q \times \Q | q <
     r }$
-  与 $\N$ 等价，因此可把可数选择应用于“$x$ 是可定位的”这一命题：
+  与 $\N$ 等价，因此可把可数选择应用于「$x$ 是可定位的」这一命题：
   %
   \begin{equation*}
     \fall{\pairr{q, r} : S} (q < x) \lor (x < r).
@@ -1773,14 +1773,14 @@ $[0,1]$ 的紧致性及其周边的几个定理。
 %
 \indexdef{compactness}%
 \begin{enumerate}
-\item \define{度量紧致：}“Cauchy 完备且全有界”，
+\item \define{度量紧致：}「Cauchy 完备且全有界」，
   \indexdef{metrically compact}%
   \indexdef{compactness!metric}%
-\item \define{Bolzano--Weierstra\ss{} 紧致：}“每个序列都有收敛子序列”，
+\item \define{Bolzano--Weierstra\ss{} 紧致：}「每个序列都有收敛子序列」，
   \index{compactness!Bolzano--Weierstrass@Bolzano--Weierstra\ss{}}%
   \indexsee{Bolzano--Weierstrass@Bolzano--Weierstra\ss{}}{compactness}%
   \index{sequence}%
-\item \define{Heine--Borel 紧致：}“每个开覆盖都有有限子覆盖”。
+\item \define{Heine--Borel 紧致：}「每个开覆盖都有有限子覆盖」。
   \index{compactness!Heine--Borel}%
   \indexsee{Heine--Borel}{compactness}%
 \end{enumerate}
@@ -1861,9 +1861,9 @@ $[0,1]$ 的紧致性及其周边的几个定理。
 
 注意，在全有界的定义里我们要求的是 $\epsilon$-网的纯存在，而不是仅仅存在。
 如此便得到一个函数，它给每个 $\epsilon : \Qp$ 指派一个具体的 $\epsilon$-网。
-这个函数可称为“全有界模”。
+这个函数可称为「全有界模」。
 一般而言，把经典度量概念迁移到同伦类型论时，应谨慎使用命题截断，通常是为了避免要求从 $\R$ 到 $\Q$ 或 $\N$ 的非常值映射。
-例如，下面是一致连续的“正确”定义。
+例如，下面是一致连续的「正确」定义。
 
 \begin{defn} \label{defn:uniformly-continuous}
   度量空间上的映射 $f : M \to \R$ 称为\define{一致连续}
@@ -2095,7 +2095,7 @@ $[\mathcal{F}(i_1), \ldots, \mathcal{F}(i_n)]$。
 
 若没有排中律，或不加入一点 Brouwer 式直觉主义，我们似乎就卡住了。
 不过，$[0,1]$ 的 Heine--Borel 紧致性\emph{确实可以}在构造性语境中恢复，而且仍与经典数学相容！
-为此我们需要重新审视“覆盖”的概念。
+为此我们需要重新审视「覆盖」的概念。
 \eqref{eq:cover-pointwise-truncated} 的问题在于：截断存在允许一种杂乱无章的覆盖方式，从计算上看，我们几乎不可能仅仅提取出一个有限子覆盖。
 去掉截断可得
 %
@@ -2106,24 +2106,24 @@ $[\mathcal{F}(i_1), \ldots, \mathcal{F}(i_n)]$。
 这也许有帮助，但它对覆盖的要求又过强。
 按这个定义，我们甚至无法证明 $(0,3)$ 与 $(2,5)$ 覆盖 $[1,4]$，因为那等价于构造一个非常值映射 $[1,4] \to \bool$，见
 \cref{ex:reals-non-constant-into-Z}。
-这里可以借鉴“无点拓扑”\index{pointfree topology}%
+这里可以借鉴「无点拓扑」\index{pointfree topology}%
 \index{topology!pointfree}%
 （即 locale 理论）\index{locale}%
 的思想：覆盖概念应当用开集来表达，而不诉诸点。
-这种对空间的“整体式”观点将允许我们分析覆盖概念，并恢复 Heine--Borel 紧致性。
+这种对空间的「整体式」观点将允许我们分析覆盖概念，并恢复 Heine--Borel 紧致性。
 locale 理论使用幂集，\index{power set}%
 若假设命题缩放即可获得；\index{propositional!resizing}%
 但我们也可以借用 locale 理论的直谓对应物中的思想，\index{mathematics!predicative}%
-即“形式拓扑”。\index{formal!topology}%
+即「形式拓扑」。\index{formal!topology}%
 
 \index{acceptance|(}
 
 设我们有一个族 $\pairr{I, \mathcal{F}}$ 与一个区间 $(a, b)$。
-如何在不引用点的前提下表达“$(a,b)$ 被该族覆盖”？
+如何在不引用点的前提下表达「$(a,b)$ 被该族覆盖」？
 一种方式是：若 $(a, b)$ 等于某个 $\mathcal{F}(i)$，则它被该族覆盖。
 另一种方式是：若 $(a,b)$ 被另一个族 $(J, \mathcal{G})$ 覆盖，且每个 $\mathcal{G}(j)$ 又被 $\pairr{I, \mathcal{F}}$ 覆盖，则 $(a,b)$ 被
 $\pairr{I, \mathcal{F}}$ 覆盖。
-注意我们是在列出可用来\emph{推导}“$\pairr{I, \mathcal{F}}$ 覆盖 $(a,b)$”的\emph{规则}。
+注意我们是在列出可用来\emph{推导}「$\pairr{I, \mathcal{F}}$ 覆盖 $(a,b)$」的\emph{规则}。
 我们应找到足够好的规则，并把它们变成归纳定义。
 
 \begin{defn} \label{defn:inductive-cover}
@@ -2258,7 +2258,7 @@ $\pairr{I, \mathcal{F}}$ 覆盖。
     若 $(a,b)
     \cover \pairr{I, \mathcal{F}}$ 由经 $\intfam{j}{J}{(s_j, t_j)}$ 的传递性得到，则由归纳假设仅仅存在 $j : J$ 使得 $s_j < x < t_j$；而又因 $(s_j, t_j) \cover \pairr{I, \mathcal{F}}$，再由归纳假设仅仅存在
     $i : I$ 使得 $q_i < x < r_i$。
-    其余情形同样“精彩”。
+    其余情形同样「精彩」。
 
   \item 设 $\intfam{i}{I}{(q_i, r_i)}$ 逐点覆盖 $(a, b)$。由
     \cref{defn:inductive-cover} 的 \cref{defn:inductive-cover-interval-2}
@@ -2286,10 +2286,10 @@ $\pairr{I, \mathcal{F}}$ 覆盖。
 \end{proof}
 
 上一条定理的要点是：就经典数学而言，逐点覆盖与归纳覆盖没有差别。
-特别地，由于在同伦类型论中假设排中律是一致的，我们无法给出“归纳覆盖但非逐点覆盖”的例子。
-换句话说，二者差异不在于覆盖了什么，而在于“覆盖成立”的\emph{证明}。
+特别地，由于在同伦类型论中假设排中律是一致的，我们无法给出「归纳覆盖但非逐点覆盖」的例子。
+换句话说，二者差异不在于覆盖了什么，而在于「覆盖成立」的\emph{证明}。
 
-若继续展开，这里又可以再写一本书；但我们就此打住，并希望上述内容已足以支持“分析学可以在同伦类型论中发展”这一主张。
+若继续展开，这里又可以再写一本书；但我们就此打住，并希望上述内容已足以支持「分析学可以在同伦类型论中发展」这一主张。
 感兴趣的读者可参见 \cref{ex:mean-value-theorem}，其中给出了介值定理的构造性版本。
 
 \index{acceptance|)}
@@ -2316,20 +2316,20 @@ Conway 把 $<$ 用 $\le$ 来定义，这在经典上合理，但在构造性语�
 \index{mathematics!constructive}%
 并且，若用负定义来定义 $<$，它将不能作为高阶归纳类型构造子的假设（见 \cref{sec:strictly-positive}）。
 
-其次，Conway 说 $\surr L R$ 中的 $L,R$ 应是“超现实数的集合”，但若把它朴素理解为谓词 $\NO\to\prop$，它并非正性的，因此不能作为归纳构造子的输入。
+其次，Conway 说 $\surr L R$ 中的 $L,R$ 应是「超现实数的集合」，但若把它朴素理解为谓词 $\NO\to\prop$，它并非正性的，因此不能作为归纳构造子的输入。
 然而，这样的理解本来也不是 Conway 原意的好类型论翻译，因为在集合论里超现实数形成一个真类，而 $L,R$ 是真正的（小）集合，而非 \NO 的任意子类。
 在类型论中，这意味着 \NO 将相对于某个宇宙 \UU 定义，但它自身属于下一层更高宇宙 $\UU'$，类似序数与基数的集合 \ord、\card，集合论累积层级 $V$，或在没有命题缩放时的 Dedekind 实数。
 \index{propositional!resizing}%
-于是我们会要求超现实数“集合” $L,R$ 是 \UU-小的，因此很自然地把它们表示为由某个 \UU-小类型索引的超现实数\emph{族}。
+于是我们会要求超现实数「集合」 $L,R$ 是 \UU-小的，因此很自然地把它们表示为由某个 \UU-小类型索引的超现实数\emph{族}。
 （这与我们在 \cref{sec:cumulative-hierarchy} 对累积层级所做的处理完全一致。）
 也就是说，超现实数构造子的类型将是
 \[ \prd{\LL,\RR:\UU} (\LL\to\NO) \to (\RR\to \NO) \to (\text{some condition}) \to \NO \]
 这确实是严格正性的。\index{strict!positivity}
 
 最后，在给出 \NO 及其序关系的互定义后，Conway 宣称：若 $x\le y$ 且 $y\le x$，则两个超现实数 $x,y$ \emph{相等}。
-这自然可读作：把“预超现实数”集合按某个等价关系取商。
+这自然可读作：把「预超现实数」集合按某个等价关系取商。
 %(In set-theoretic foundations, one has to us an additional trick to deal with large equivalence classes.)
-然而，在没有选择公理时，这种商与通常 Cauchy 实数构造中的商面临同样问题：我们不再能保证一对\emph{超现实数族}总能给出新的超现实数 $\surr L R$，因为不一定能把 $L,R$“提升”为预超现实数族。
+然而，在没有选择公理时，这种商与通常 Cauchy 实数构造中的商面临同样问题：我们不再能保证一对\emph{超现实数族}总能给出新的超现实数 $\surr L R$，因为不一定能把 $L,R$「提升」为预超现实数族。
 当然，我们可以像处理 Cauchy 实数时一样，用\emph{高阶}归纳-归纳定义来解决这个问题。
 
 \begin{defn}\label{defn:surreals}
@@ -2350,7 +2350,7 @@ Conway 把 $<$ 用 $\le$ 来定义，这在经典上合理，但在构造性语�
 
   路径构造子意味着不同切割可以定义同一个超现实数。
   因而，除非还知道某个超现实数 $x$ 由特定切割给出，否则谈论其左/右选项是没有意义的。
-  所以下文我们会说“给定一个定义超现实数 $x$ 的切割”，而不是仅说“给定一个超现实数 $x$”。
+  所以下文我们会说「给定一个定义超现实数 $x$ 的切割」，而不是仅说「给定一个超现实数 $x$」。
 
   关系 $\le$ 有以下构造子。
   \index{non-strict order}%
@@ -2380,7 +2380,7 @@ Conway 把 $<$ 用 $\le$ 来定义，这在经典上合理，但在构造性语�
 \item[-] $x=y$ 当且仅当（$x \ge y$ 且 $y\ge x$）。
 \item[-] $x>y$ 当且仅当（$x\ge y$ 且 $y\not\ge x$）。
 \end{itemize}
-若对象全是[超现实]数而非“博弈”\index{game!Conway}，则在 $x>y$ 的定义中包含 $x\ge y$ 是多余的。
+若对象全是[超现实]数而非「博弈」\index{game!Conway}，则在 $x>y$ 的定义中包含 $x\ge y$ 是多余的。
 因此 Conway 的 $<$ 只是其 $\ge$ 的否定，于是他对 $\surr L R$ 成为超现实数的条件与我们的条件相同。
 把 Conway 的 $\le$ 取否并消去双重否定，就得到我们的 $<$ 定义；随后可把他的 $\le$ 改写为不含否定、仅用 $<$ 的形式。
 
@@ -2517,7 +2517,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 这可与 Conway 的一段话对照：
 \begin{quote}\footnotesize
   一般地，当我们希望对所有数 $x$ 建立命题 $P(x)$ 时，我们将通过归纳来证明：由所有命题 $P(x^L)$ 与 $P(x^R)$ 的成立推出 $P(x)$。
-  我们认为“所有数都以这种方式构造”这句话足以说明这种做法的正当性。
+  我们认为「所有数都以这种方式构造」这句话足以说明这种做法的正当性。
 \end{quote}
 借助 \NO-归纳，我们可证明
 
@@ -2580,7 +2580,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
   \Big((x< y) \to (f(x)\blt f(y))\Big).
 \end{narrowmultline*}
 %
-和 Cauchy 实数的 $(\RC,\closesym)$-递归一样，这个递归原理对定义 \NO 上函数至关重要，因为我们无法先在“预超现实数”上定义函数，再事后证明它尊重相等关系。
+和 Cauchy 实数的 $(\RC,\closesym)$-递归一样，这个递归原理对定义 \NO 上函数至关重要，因为我们无法先在「预超现实数」上定义函数，再事后证明它尊重相等关系。
 
 \begin{eg}
   下面定义\emph{取负}函数 $\NO\to\NO$。
@@ -2615,7 +2615,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
   \begin{equation}\label{eq:NO-codes-unstrict}
     (x\prec y) \to (x\preceq y)
   \end{equation}
-  以及所有合理的传递性质，使得 $\prec$ 与 $\preceq$ 构成关于 $\le$ 与 $<$ 的一个“二模”\index{bimodule}：
+  以及所有合理的传递性质，使得 $\prec$ 与 $\preceq$ 构成关于 $\le$ 与 $<$ 的一个「二模」\index{bimodule}：
   \begin{equation}\label{eq:NO-codes-transitivity}
     \begin{array}{c@{\hspace{1cm}}c}
       (x \le y) \to (y\preceq z) \to (x\preceq z) &
@@ -2630,7 +2630,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 
 \begin{proof}
   我们对 $x,y$ 做双重 $(\NO,\le,<)$-归纳来定义 $\preceq$ 与 $\prec$。
-  第一层归纳是简单递归，其陪域是 $(\NO\to\prop)\times (\NO\to\prop)$ 的一个子集 $A$：其中元素是一对谓词，一个蕴含另一个，并满足“右传递性”，即~\eqref{eq:NO-codes-unstrict} 以及~\eqref{eq:NO-codes-transitivity} 右列（把 $(x\preceq \blank)$ 与 $(x\prec \blank)$ 替换为给定的两个谓词）。
+  第一层归纳是简单递归，其陪域是 $(\NO\to\prop)\times (\NO\to\prop)$ 的一个子集 $A$：其中元素是一对谓词，一个蕴含另一个，并满足「右传递性」，即~\eqref{eq:NO-codes-unstrict} 以及~\eqref{eq:NO-codes-transitivity} 右列（把 $(x\preceq \blank)$ 与 $(x\prec \blank)$ 替换为给定的两个谓词）。
   与 \cref{defn:RC-approx} 的证明一样，我们把这些谓词看作二元关系的一半，记为 $y\mapsto (\hle y)$ 与 $y\mapsto (\hlt y)$，并用 $\hlname$ 表示这对关系。
   % The precise definition of $A$ is
   % \begin{align*}
@@ -2653,7 +2653,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
     %\land \Big( (\hltb y) \to (\hlt y) \Big)
   \end{align*}
   注意 $\ble$ 是反对称的：若 $\hlname \ble \hlbname$ 且 $\hlbname \ble \hlname$，则对所有 $y$ 有 $(\hleb y) \Leftrightarrow (\hle y)$ 与 $(\hltb y) \Leftrightarrow (\hlt y)$，故由纯命题上的泛等与函数外延性得 $\hlname=\hlbname$。
-  另外，说函数 $\NO\to A$ 保持不等关系，恰好等价于说把它看作 \NO 上一对二元关系时满足“左传递性”（即~\eqref{eq:NO-codes-transitivity} 左列）。
+  另外，说函数 $\NO\to A$ 保持不等关系，恰好等价于说把它看作 \NO 上一对二元关系时满足「左传递性」（即~\eqref{eq:NO-codes-transitivity} 左列）。
 
   现在看外层递归的主子句：设给定由某切割定义的 $x$，并且对所有 $L,R$ 已有关系 $(x^L \prec \blank)$、$(x^R \prec \blank)$、$(x^L \preceq \blank)$、$(x^R \preceq \blank)$，其中严格者蕴含非严格者，满足右传递性，并且
   \begin{equation}\label{eq:NO-prec-outer-IH}
@@ -2677,7 +2677,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
   \end{align*}
   % (These are the type families $B$ and $C$ in the general induction principle.)
   同样地，$\bble$ 在适当意义下显然反对称。
-  此外，一个保持不等关系的函数 $\prd{y:\NO} A'(y)$，恰好是一对满足“严格蕴含非严格”、右传递性，以及相对于不等式 $x^L<x$ 与 $x<x^R$ 的左传递性的谓词。
+  此外，一个保持不等关系的函数 $\prd{y:\NO} A'(y)$，恰好是一对满足「严格蕴含非严格」、右传递性，以及相对于不等式 $x^L<x$ 与 $x<x^R$ 的左传递性的谓词。
   因而，这个内层归纳将给出完成外层递归主子句所需的一切。
 
   对内层归纳的主子句，再设给定由切割定义的 $y$，以及对所有 $L,R$ 的性质 $(x\prec y^L)$、$(x\prec y^R)$、$(x\preceq y^L)$、$(x\preceq y^R)$，其中严格者蕴含非严格者，且在 $x^L<x$ 与 $x<x^R$ 意义下左传递，并在 $y^L<y^R$ 意义下右传递。
@@ -2736,7 +2736,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
   因而，对任意由切割定义的 $x$，我们已由~\eqref{eq:NO-preceq-def} 与~\eqref{eq:NO-prec-def} 定义了 $(x\prec \blank)$ 与 $(x\preceq \blank)$，并且它们在右侧是传递的。
 
   为完成外层递归，还需验证这些定义在左侧也传递。
-  对 $z$ 再做一次 \NO-归纳后，会得到三个与上面“右传递”几乎完全相同的情形。
+  对 $z$ 再做一次 \NO-归纳后，会得到三个与上面「右传递」几乎完全相同的情形。
   因而略去。
 \end{proof}
 
@@ -2781,7 +2781,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 显然 $\ble$ 是反对称的。
 
 对递归主子句，设 $x$ 由某个切割定义，且函数 $(x^L+\blank)$ 与 $(x^R+\blank)$ 已定义、保持不等关系，并满足 $x^L+y<x^R+y$，我们需定义 $(x+\blank)$。
-与 \cref{defn:No-codes} 一样，这里不用内层递归，而用内层归纳到族 $A:\NO\to\type$，其中 $A(y)$ 是满足“每个 $x^L + y < z$ 且每个 $x^R + y > z$”的那些 $z:\NO$ 构成的子集。
+与 \cref{defn:No-codes} 一样，这里不用内层递归，而用内层归纳到族 $A:\NO\to\type$，其中 $A(y)$ 是满足「每个 $x^L + y < z$ 且每个 $x^R + y > z$」的那些 $z:\NO$ 构成的子集。
 给 $A$ 赋予由 \NO 诱导来的关系 $\le$ 与 $<$，于是反对称性显然。
 内层递归的主子句中，再设 $y$ 由某个切割定义，$x+y^L$ 与 $x+y^R$ 都已定义，并满足 $x^L+y^L < x+y^L$、$x^L+y^R < x+y^R$、$x+y^L < x^R + y^L$、$x+y^R < x^R+y^R$（这些来自对 $A(y)$ 元素施加的附加条件），另外还有 $x+y^L < x+y^R$（因为 $x+y^L$ 与 $x+y^R$ 在 $A(y)$ 中形成依值切割）。
 现在给出 Conway 的定义：
@@ -2792,13 +2792,13 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 \item 由外层归纳假设，$x^L+y < x^R+y$。
 \item $x^L+y < x^L + y^R < x + y^R$，前者因 $(x^L+\blank)$ 保持不等关系，后者因 $x+y^R : A(y^R)$。
 \item $x+y^L < x^R+ y^L < x^R + y$，前者因 $x+y^L : A(y^L)$，后者因 $(x^R+\blank)$ 保持不等关系。
-\item 由内层归纳假设（具体即“形成依值切割”这一事实），$x+y^L < x+y^R$。
+\item 由内层归纳假设（具体即「形成依值切割」这一事实），$x+y^L < x+y^R$。
 \end{itemize}
 还要证明如此定义的 $x+y$ 属于 $A(y)$，即 $x^L + y < x+y$ 且 $x+y < x^R + y$；这由 \cref{thm:NO-refl-opt}\ref{item:NO-lt-opt} 直接给出。
 
 接着要验证 $(x+\blank)$ 的定义保持不等关系：
 \begin{itemize}
-\item 若 $y\le z$ 来自“对所有 $L,R$ 有 $y^L<z$ 与 $y<z^R$”，则内层归纳假设给出 $x+y^L<x+z$ 与 $x+y < x+z^R$，外层归纳假设给出 $x^L+y \le x^L+z$ 与 $x^R+ y \le x^R+z$。
+\item 若 $y\le z$ 来自「对所有 $L,R$ 有 $y^L<z$ 与 $y<z^R$」，则内层归纳假设给出 $x+y^L<x+z$ 与 $x+y < x+z^R$，外层归纳假设给出 $x^L+y \le x^L+z$ 与 $x^R+ y \le x^R+z$。
   另外，由定义 $x^R+y$ 是 $x+y$ 的右选项，所以 $x+y < x^R+y$。
   同理，$x^L+z$ 是 $x+z$ 的左选项，因此 $x^L+z < x+z$。
   于是用传递性可得 $x^L+y < x+z$ 且 $x+y < x^R+z$；故由 $\le$ 的构造子推出 $x+y \le x+z$。
@@ -2811,19 +2811,19 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 
 \index{acceptance|(}%
 \index{mathematics!formalized}%
-在~\cite{conway:onag} Part Zero 的附录中，Conway 讨论了如何在 ZFC 集合论中形式化超现实数：要么沿序数迭代并在每个等价类中选取最低秩代表构成集合，要么用“符号展开”来表示数。
+在~\cite{conway:onag} Part Zero 的附录中，Conway 讨论了如何在 ZFC 集合论中形式化超现实数：要么沿序数迭代并在每个等价类中选取最低秩代表构成集合，要么用「符号展开」来表示数。
 随后他说：
 \begin{quote}\footnotesize
   这些构造令人惊讶的复杂性，与其说揭示了我们的数系本身，不如说更多揭示了 ZF 内部形式化的性质\dots
 \end{quote}
-并继续主张应建立一个关于“可允许构造方式”的一般理论，其中应包括
+并继续主张应建立一个关于「可允许构造方式」的一般理论，其中应包括
 \begin{enumerate}\footnotesize
 \item 对象可以由先前对象以任何合理构造性的方式生成。\label{item:conway1}
 \item 新生成对象之间的相等性可以取任意希望的等价关系。\label{item:conway2}
 \end{enumerate}
 \noindent
 条件~\ref{item:conway1} 很自然地可读作对\emph{归纳定义}一般原理的正当化，例如 \cref{sec:strictly-positive,sec:generalizations} 中给出的那些。
-特别地，构造子严格正性的条件可看作“合理构造性”这一说法的形式化。
+特别地，构造子严格正性的条件可看作「合理构造性」这一说法的形式化。
 条件~\ref{item:conway2} 则提示我们应把这点扩展到各种\emph{高阶}归纳定义，在其中可通过路径构造子，以任意合理方式把对象判等。
 例如 Conway 在下一段说：
 \begin{quote}\footnotesize
@@ -2833,18 +2833,18 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 \end{quote}
 引入由特定构造子生成、具有新名字的新对象的自由，正是我们在归纳定义理论中所拥有的。
 正如 \cref{sec:appetizer-univalence} 中自然数 $\nat$ 与 $\nat'$ 那样，若我们把笛卡尔积类型 $A\times B$ 的定义再原样写一遍，就会得到一个不同的积类型 $A\times' B$，其典范元素可以自由写作 $[x,y]$。
-而且我们可以通过加入合适路径构造子，把其中一个做成“无序对”类型。% (and perhaps 0-truncating).
+而且我们可以通过加入合适路径构造子，把其中一个做成「无序对」类型。% (and perhaps 0-truncating).
 
 当然，Conway 的本意并不是只批评 ZF，而是同时面向所有基础理论：
 \begin{quote}\footnotesize
   \dots 这个提议并不是要拿某个特定理论来替代 ZF\dots{}
   真正的提议是：我们应赋予自己自由，去创建这类任意的数学理论，同时证明一个元定理，彻底保证任何这类理论都可用任一标准基础理论来形式化。
 \end{quote}
-可以回应说：实际上，单值基础并不是 Conway 所设想“标准基础理论”之一，而更像是可在其中表达“创建新理论能力”并证明 Conway 元定理的\emph{元理论}。
-例如，超现实数正是 Conway 心目中的一种“数学理论”，而我们已看到它可在单值基础内部构造并获得正当化。
+可以回应说：实际上，单值基础并不是 Conway 所设想「标准基础理论」之一，而更像是可在其中表达「创建新理论能力」并证明 Conway 元定理的\emph{元理论}。
+例如，超现实数正是 Conway 心目中的一种「数学理论」，而我们已看到它可在单值基础内部构造并获得正当化。
 同样，Conway 更早还说过：
 \begin{quote}\footnotesize
-  \dots 集合论将是这样一种理论：集合由先前集合通过对应通常公理的过程构造出来，而相等关系就是“具有相同成员”。
+  \dots 集合论将是这样一种理论：集合由先前集合通过对应通常公理的过程构造出来，而相等关系就是「具有相同成员」。
 \end{quote}
 这种描述与 \cref{sec:cumulative-hierarchy} 中通过高阶归纳方式构造集合论累积层级高度吻合。
 Conway 的元定理则对应于我们多次提到的事实：可在 ZFC 内部构造单值基础的一个模型（这超出本书范围）。
@@ -2870,10 +2870,10 @@ Conway 的元定理则对应于我们多次提到的事实：可在 ZFC 内部�
 \index{real numbers!Escardo--Simpson@Escard\'o--Simpson}%
 检验这点是否确实成立将会很有意思。Escard{\'o}--Simpson 实数（更准确地说是对应闭区间）的概念很有意义，因为它可在任何带有限积的范畴中陈述。
 
-在加入“正则扩张公理”的构造性集合论中，也可以尝试通过超限迭代下对 Cauchy 序列极限封闭来定义 Cauchy 完备化。
+在加入「正则扩张公理」的构造性集合论中，也可以尝试通过超限迭代下对 Cauchy 序列极限封闭来定义 Cauchy 完备化。
 检验该构造是否与我们的构造一致，同样很有意思。
 
-在构造性数学中，Cauchy 实数与 Dedekind 实数重合需要依赖选择，这几乎是民间常识；而“可数选择已足够”则较少为人知。
+在构造性数学中，Cauchy 实数与 Dedekind 实数重合需要依赖选择，这几乎是民间常识；而「可数选择已足够」则较少为人知。
 回忆\define{依赖选择}
 \indexdef{axiom!of choice!dependent}%
 \index{axiom!of choice!countable}%
@@ -2938,7 +2938,7 @@ Setzer 与 Forsberg~\cite{forsbergfinite} 指出，超现实数及其不等关�
   设我们去掉 \cref{defn:dedekind-reals} 中的可定位性条件。
   则得到\define{区间域}
   \indexdef{interval!domain}%
-  $\mathbb{I}$，因为此时切割允许出现“空隙”，即区间。
+  $\mathbb{I}$，因为此时切割允许出现「空隙」，即区间。
   在 $\mathbb{I}$ 上定义偏序 $\sqsubseteq$：
   %
   \begin{narrowmultline*}
@@ -2949,7 +2949,7 @@ Setzer 与 Forsberg~\cite{forsbergfinite} 指出，超现实数及其不等关�
   \end{narrowmultline*}
   %
   相对于 $\mathbb{I}$，$\mathbb{I}$ 的极大元是什么？
-  定义“端点”运算，把区间域元素映到其下端点与上端点。
+  定义「端点」运算，把区间域元素映到其下端点与上端点。
   这些端点是实数、下实数还是上实数（见
   \cref{ex:RD-lower-cuts}）？
   对切割定义的哪些算术运算在区间域上仍有意义？
@@ -3049,7 +3049,7 @@ Setzer 与 Forsberg~\cite{forsbergfinite} 指出，超现实数及其不等关�
 
 \begin{ex} \label{ex:reals-apart-zero-divisors}
   \index{apartness}%
-  验证实数满足如下“无零因子”性质：
+  验证实数满足如下「无零因子」性质：
   $x y \apart 0 \Leftrightarrow x \apart 0 \land y \apart 0$。
 \end{ex}
 
@@ -3110,13 +3110,13 @@ Setzer 与 Forsberg~\cite{forsbergfinite} 指出，超现实数及其不等关�
 
 \begin{ex}\label{ex:pseudo-ordinals}
   定义：若某超现实数等于一个无右选项的切割 $\surr{x^L}{}$（但其左选项本身可有右选项），则称它为\define{伪序数}。\index{pseudo-ordinal}\index{ordinal!pseudo-}
-  证明命题“每个伪序数都是 plump 序数”等价于 \LEM{}。
+  证明命题「每个伪序数都是 plump 序数」等价于 \LEM{}。
 \end{ex}
 
 \begin{ex}\label{ex:double-No-recursion}
   注意 \cref{defn:No-codes} 与 \cref{eg:surreal-addition} 都使用了类似模式来定义函数 $\NO \to \NO \to B$：
   先做一个外层 \NO-递归，其陪域是保序函数 $\NO\to B$ 的集合；再做一个内层 \NO-归纳到族 $A:\NO\to\type$，其中 $A(y)$ 是 $B$ 的一个子集，用以确保不等式 $x^L<x$ 与 $x<x^R$ 也被保持。
-  试表述并证明一个一般性的“双重 \NO-递归”原理，以推广这些证明。
+  试表述并证明一个一般性的「双重 \NO-递归」原理，以推广这些证明。
 \end{ex}
 
 \index{real numbers|)}%

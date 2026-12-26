@@ -5,12 +5,6 @@
 % DOCUMENT CLASS
 \documentclass[\OPTfontsize]{book}
 
-% Localization flag (enabled in hott-book-cn.tex).
-\expandafter\ifx\csname ifOPTchinese\endcsname\relax
-\expandafter\newif\csname ifOPTchinese\endcsname
-\csname OPTchinesetrue\endcsname
-\fi
-
 \PassOptionsToPackage{table}{xcolor}
 
 \usepackage{etex} % We're running out of registers and dimensions, or some such
@@ -56,11 +50,12 @@
 \usepackage[utf8]{inputenc}
 
 % Chinese support for the XeLaTeX-based Chinese target.
-\ifOPTchinese
-\ifdefined\XeTeXrevision
 \usepackage{xeCJK}
-\fi
-\fi
+
+% 术语标注
+\usepackage{ruby}
+% 术语标注命令
+\newcommand{\term}[2]{\ruby{\bfseries\emph{#1}}{\tiny{#2}}}
 
 %%% For table {tab:theorems}
 \usepackage{pifont}
@@ -83,11 +78,9 @@
 \usepackage[scaled=0.95]{helvet}
 \usepackage{courier}
 \linespread{\OPTlinespread}
-\ifdefined\XeTeXrevision
 \setCJKmainfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
 \setCJKsansfont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
 \setCJKmonofont{Noto Sans CJK SC}[BoldFont=Noto Sans CJK SC Bold, AutoFakeSlant]
-\fi
 
 \setlength{\parindent}{\OPTparindent}
 
@@ -141,6 +134,11 @@
 %%%% Indexing
 \usepackage{makeidx}
 \makeindex
+\ifOPTchinese
+\renewcommand{\indexname}{索引}
+\renewcommand{\seename}{见}
+\renewcommand{\alsoname}{另见}
+\fi
 
 %%%% Header and footers
 \pagestyle{fancyplain}
@@ -300,21 +298,13 @@
 
 \cleartooddpage[\thispagestyle{empty}] % Needed for correct TOC
 \phantomsection % Needed for correct TOC also
-\ifOPTchinese
 \part*{附录}
-\else
-\part*{Appendix}
-\fi
 
 % We use magic to get the appendix look like Bibliography and Index
 
 \appendix
 
-\ifOPTchinese
 \renewcommand{\chaptermark}[1]{\markboth{\textsc{附录\thechapter. #1}}{}}
-\else
-\renewcommand{\chaptermark}[1]{\markboth{\textsc{Appendix. \thechapter. #1}}{}}
-\fi
 \renewcommand{\sectionmark}[1]{\markright{\textsc{\thesection\ #1}}}
 
 \include{formal}
@@ -327,10 +317,10 @@
 \bibliographystyle{halpha}
 \phantomsection % black magic to get TOC to point to correct page
 \addcontentsline{toc}{part}{\bibname}
-\markboth{}{\textsc{Bibliography}}
+\markboth{}{\textsc{参考文献}}
 {\renewcommand{\markboth}[2]{} % Prevent bibliography from resetting the header to something silly
 \OPTbibliographyfont
-\bibliography{references}}
+\bibliography{参考}}
 
 \cleartooddpage[\thispagestyle{empty}]
 
@@ -391,8 +381,8 @@
 
 % tell the index to get itself into the table of contents
 \phantomsection % black magic to get TOC to point to correct page
-\addcontentsline{toc}{part}{Index}
-\markboth{}{\textsc{Index}}
+\addcontentsline{toc}{part}{索引}
+\markboth{}{\textsc{索引}}
 \renewcommand{\markboth}[2]{}
 {\OPTindexfont
 \setlength{\columnsep}{\OPTindexcolumnsep}

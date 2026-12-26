@@ -14,7 +14,7 @@
 $p : [0,1] \to X$ 表示，其中 $p(0) = x$ 且 $p(1) = y$。
 \index{path!topological}
 \index{topological!path}
-这个函数可以理解为：在每一个“时刻”都给出 $X$ 中的一个点。对许多目的而言，路径的严格相等
+这个函数可以理解为：在每一个「时刻」都给出 $X$ 中的一个点。对许多目的而言，路径的严格相等
 （即按点相等的函数）是过细的概念。例如，
 可以定义路径拼接运算（若 $p$ 是从
 $x$ 到 $y$ 的路径，$q$ 是从 $y$ 到 $z$ 的路径，则拼接 $p
@@ -34,15 +34,15 @@ g(x)$。在路径 $p$ 与 $q$（从 $x$ 到 $y$）的特例中，同伦是
 使得对所有 $s\in [0,1]$ 有 $H(s,0) = p(s)$ 与 $H(s,1) = q(s)$。
 在这种情况下还要求对所有 $t\in [0,1]$ 有 $H(0,t) = x$ 且 $H(1,t)=y$，
 使得对每个 $t$，函数 $H(\blank,t)$ 仍是从 $x$ 到 $y$ 的路径；
-这种同伦称为 \emph{端点保持} 或 \emph{相对端点（rel endpoints）} 的同伦。
-在简单情形中，我们可以把 $H$ 对方形 $[0,1]\times [0,1]$ 的像想象成“填充”了 $p$ 与 $q$ 之间的区域，
+这种同伦称为 \emph{端点保持} 或 \term{相对端点}{Rel Endpoints} 的同伦。
+在简单情形中，我们可以把 $H$ 对方形 $[0,1]\times [0,1]$ 的像想象成「填充」了 $p$ 与 $q$ 之间的区域，
 尽管对一般 $X$ 这并不真正有意义；更好的理解是把 $H$ 视为将 $p$ 连续变形为 $q$、且不移动端点的过程。
 由于 $[0,1]\times [0,1]$ 是二维的，我们也把 $H$ 称为二维的\emph{路径之间的路径}。\index{path!2-}
 
 例如，因为
 $p \ct \opp p$ 是沿同一路线往返，你知道
 可以把 $p \ct \opp p$ 连续收缩为恒等
-路径，它不会例如被空间中的“洞”卡住。
+路径，它不会例如被空间中的「洞」卡住。
 同伦是等价关系，而拼接、取逆等运算都尊重同伦。此外，在某点 $x_0$ 处的回路\index{loop} 的同伦
 等价类（其中当回路 $p$
 与 $q$ 之间存在\emph{基点同伦}时将其视为相等；这指上述同伦 $H$ 还满足对所有 $t$ 有 $H(0,t) =
@@ -81,7 +81,7 @@ $\infty$-群胚保留了足够多的空间信息以开展同伦论：
 假设/定理}，
 \index{hypothesis!homotopy}%
 \index{homotopy!hypothesis}%
-因为它究竟是“假设”还是“定理”
+因为它究竟是「假设」还是「定理」
 取决于你如何定义 $\infty$-群胚）。例如，你可以
 轻易定义 $\infty$-群胚的基本群；若你
 计算某空间的基本 $\infty$-群胚的基本群，
@@ -134,7 +134,7 @@ $\infty$-群胚。\index{.infinity-groupoid@$\infty$-groupoid}
 \define{三维路径}
 \indexdef{path!3-}\indexsee{3-path}{path, 3-}\indexsee{3-dimensional path}{path, 3-}\indexsee{path!3-dimensional}{path, 3-}%
 所成的类型，依此类推。若
-类型 $A$ “类似集合”，如 \nat，则这些迭代恒等类型
+类型 $A$ 「类似集合」，如 \nat，则这些迭代恒等类型
 会很乏味（见 \cref{sec:basics-sets}）；但在
 一般情形下，它们可以刻画非平凡的同伦类型。
 
@@ -179,11 +179,11 @@ d & :\prd{a:A} D(a,a,\refl{a})
 通常，每次应用这条归纳规则时，我们要么并不关心被定义函数的具体形式，要么会立刻给它取另一个名字。
 
 非形式地说，恒等类型的归纳原理表示：若我们要构造一个对象（或证明一个命题），其依赖于恒等类型中某个居民 $p:\id[A]xy$，那么只需在特殊情形下完成构造（或证明）：$x$ 与 $y$ 判定相同，且 $p$ 是自反元素 $\refl{x}:x=x$（在判定相等意义下）。
-在非形式书写中，我们常用“由归纳，只需假设……”之类措辞表达这一点。
-把一般情形化约到“自反情形”，类似于自然数归纳证明中化约到“基例”和“归纳步”，也类似于对不交并或析取做分类讨论证明时化约到“左分支”和“右分支”。\index{induction principle!for identity type}%
+在非形式书写中，我们常用「由归纳，只需假设……」之类措辞表达这一点。
+把一般情形化约到「自反情形」，类似于自然数归纳证明中化约到「基例」和「归纳步」，也类似于对不交并或析取做分类讨论证明时化约到「左分支」和「右分支」。\index{induction principle!for identity type}%
 
 
-“转换规则”~\eqref{eq:Jconv} 在自然数归纳证明语境中不太常见，但在相关概念“递归定义”中有类似对应。
+「转换规则」~\eqref{eq:Jconv} 在自然数归纳证明语境中不太常见，但在相关概念「递归定义」中有类似对应。
 若一个序列\index{sequence} $(a_n)_{n\in \mathbb{N}}$ 通过给出 $a_0$ 并按 $a_n$ 指定 $a_{n+1}$ 来定义，那么所得序列的第 $0$ 项\emph{就是}给定的那一项，且给定的递推关系对所得序列确实成立。
 （这看似显然到无需陈述，但若把递归定义视作一个\index{algorithm} 计算序列值的算法，这正是执行该算法的过程。）
 规则~\eqref{eq:Jconv} 与此类似：它说，如果我们通过指定 $p$ 为 $\refl{x}:x=x$ 时的取值来定义所有 $p:x=y$ 上的对象 $f(p)$，那么我们指定的那个值确实就是 $f(\refl{x})$ 的值。
@@ -200,7 +200,7 @@ $\infty$-群胚的新方式。
 \index{path|(}%
 \index{.infinity-groupoid@$\infty$-groupoid!structure of a type|(}%
 现在我们从归纳原理推出高阶群胚结构的开端。
-先从相等性的对称性开始；用拓扑语言说，这意味着“路径可以反向”。
+先从相等性的对称性开始；用拓扑语言说，这意味着「路径可以反向」。
 
 \begin{lem}\label{lem:opp}
   对每个类型 $A$ 以及每个 $x,y:A$，存在函数
@@ -215,15 +215,15 @@ $\infty$-群胚的新方式。
   \index{symmetry!of equality}%
 \end{lem}
 
-这是我们第一次把命题写成“引理”或“定理”，先暂停说明其含义。
+这是我们第一次把命题写成「引理」或「定理」，先暂停说明其含义。
 回忆：命题（可被证明的陈述）与类型对应，而引理和定理（已被证明的陈述）与\emph{有居民}的类型对应。
 因此，引理或定理的陈述应当被翻译为一个类型，如 \cref{sec:pat} 所示；其证明应翻译为该类型的一个居民。
-按全称量词“对每个”的解释，\cref{lem:opp} 对应的类型是
+按全称量词「对每个」的解释，\cref{lem:opp} 对应的类型是
 \[ \prd{A:\UU}{x,y:A} (x= y)\to(y= x). \]
 \cref{lem:opp} 的证明将构造该类型的一个元素，即对某个 $f$ 推导判断
 \narrowequation{f:\prd{A:\UU}{x,y:A} (x= y)\to(y= x).}
 随后我们为该元素 $f$ 引入记号 $\opp{(\blank)}$，其中参数 $A$、$x$、$y$ 省略并由上下文推断。
-（如 \cref{sec:types-vs-sets} 所述，次要陈述“对每个 $x:A$，$\opp{\refl{x}}\jdeq\refl{x}$”应视为独立判断。）
+（如 \cref{sec:types-vs-sets} 所述，次要陈述「对每个 $x:A$，$\opp{\refl{x}}\jdeq\refl{x}$」应视为独立判断。）
 
 \begin{proof}[第一种证明]
   设给定 $A:\UU$，并令 $D:\prd{x,y:A}(x= y) \to \type$ 为类型族，定义为 $D(x,y,p)\defeq (y= x)$。
@@ -253,12 +253,12 @@ $\infty$-群胚的新方式。
   我们要为每个 $x,y:A$ 与 $p:x=y$ 构造元素 $\opp{p}:y=x$。
   由归纳，只需处理 $y$ 是 $x$ 且 $p$ 是 $\refl{x}$ 的情形。
   在这种情况下，$p$ 的类型 $x=y$ 与我们要构造 $\opp{p}$ 所在的类型 $y=x$ 都只是 $x=x$。
-  因此在“自反情形”下，可将 $\opp{\refl{x}}$ 直接定义为 $\refl{x}$。
+  因此在「自反情形」下，可将 $\opp{\refl{x}}$ 直接定义为 $\refl{x}$。
   一般情形由归纳原理推出，而转换规则 $\opp{\refl{x}}\jdeq\refl{x}$ 正是我们在自反情形给出的证明。
 \end{proof}
 
 接下来的几个证明我们都会写成这两种风格，以帮助读者熟悉后一种。
-下面证明相等性的传递性，等价地说，就是“拼接路径”。
+下面证明相等性的传递性，等价地说，就是「拼接路径」。
 
 \begin{lem}\label{lem:concat}
   对每个类型 $A$ 及每个 $x,y,z:A$，存在函数
@@ -323,7 +323,7 @@ $\infty$-群胚的新方式。
 事实上，在对 $p$ 归纳之后就可停止，因为此时我们要产生的是等式 $x=z$，而我们已经有这样的等式，即 $q$。
 为什么还要继续对 $q$ 再做一次归纳？
 
-答案是：如导言所述，我们在做的是\emph{与证明相关（proof-relevant）}的数学。
+答案是：如导言所述，我们在做的是\term{与证明相关}{Proof-Relevant}的数学。
 \index{mathematics!proof-relevant}%
 证明一个引理，就是在定义某个类型的一个居民；而在证明过程中定义出的\emph{具体}元素是什么，可能会有影响，不仅仅是它所居住的类型（即该引理的\emph{陈述}）。
 \cref{lem:concat} 有三种明显证明方式：对 $p$ 归纳、对 $q$ 归纳、或同时对两者归纳。
@@ -336,11 +336,11 @@ $\infty$-群胚的新方式。
 
 \index{mathematics!formalized}%
 在形式化数学中，不对称的计算规则有时更方便，因为它允许计算机自动化地化简更多表达式。
-然而在非形式数学里，甚至可说在形式化场景里也一样，拥有一个不对称行为的拼接运算并记住哪一侧是“特殊侧”会让人困惑。
+然而在非形式数学里，甚至可说在形式化场景里也一样，拥有一个不对称行为的拼接运算并记住哪一侧是「特殊侧」会让人困惑。
 对两侧一视同仁会让证明更稳健；这就是我们选择当前证明方式的原因。
 （当然，这在一定程度上是风格选择。）
 
-下表总结了到目前为止“相等性”“同伦”“高阶群胚”三种视角。
+下表总结了到目前为止「相等性」「同伦」「高阶群胚」三种视角。
 \begin{center}
   \medskip
   \begin{tabular}{ccc}
@@ -368,15 +368,15 @@ $\infty$-群胚的新方式。
   a &= b & \text{(由 $p$)}\\ &\jdeq c \\ &= d &\text{(由 $r$)}
 \end{align*}
 来表示构造 $p\ct r : (a=d)$。
-在这种记号中（“由 $p$”“由 $r$”），我们也遵循通常数学实践：
+在这种记号中（「由 $p$」「由 $r$」），我们也遵循通常数学实践：
 不要求给出的说明必须提供严格精确的见证，而允许它只指出构造该见证时最关键（或最不显然）的成分。
-例如，若“引理 A”陈述对所有 $x,y$ 有 $f(x)=g(y)$，那么在步骤 $f(a)=g(b)$ 的说明里可写“由引理 A”，并信任读者推知我们取的是 $x\defeq a$、$y\defeq b$。
+例如，若「引理 A」陈述对所有 $x,y$ 有 $f(x)=g(y)$，那么在步骤 $f(a)=g(b)$ 的说明里可写「由引理 A」，并信任读者推知我们取的是 $x\defeq a$、$y\defeq b$。
 若确信读者能自行判断，也可完全省略说明。
 
-现在，由于证明相关性，我们在证明相等性的“对称性”和“传递性”后还不能停止：
+现在，由于证明相关性，我们在证明相等性的「对称性」和「传递性」后还不能停止：
 我们还需要知道这些关于等式的\emph{运算}是良态的。
 （在集合论里这点不可见，因为对称性与传递性只是相等性的\emph{性质}，而非路径上的结构。）
-从同伦论观点看，拼接与取逆只是高阶群胚结构的“第一层”——我们还需要这些运算的相容性\index{coherence}定律，以及更高维中的对应运算。
+从同伦论观点看，拼接与取逆只是高阶群胚结构的「第一层」——我们还需要这些运算的相容性\index{coherence}定律，以及更高维中的对应运算。
 例如，我们需要知道拼接是\emph{结合}的，且取逆对拼接给出\emph{逆元}。
 
 \begin{lem}\label{thm:omg}%[The $\omega$-groupoid structure of types]
@@ -510,11 +510,11 @@ $\infty$-群胚的新方式。
 \index{globular operad}%
 \index{operad}%
 \index{groupoid!higher}%
-并且如此“一直向上到无穷”（这可用例如 globular operad 的概念精确化）。
+并且如此「一直向上到无穷」（这可用例如 globular operad 的概念精确化）。
 不过在大多数用途下，没有必要把整个无限维结构都显式写出。
 同伦类型论的一个优点是：所有这些结构都可以仅从恒等类型的归纳性质\emph{证明}出来，因此我们可以按需显式化其中的任意部分。
 
-特别地，在本书中我们不需要那些用于精确定义“所有高层上的一致结构”之类概念的复杂组合学。
+特别地，在本书中我们不需要那些用于精确定义「所有高层上的一致结构」之类概念的复杂组合学。
 除普通路径外，我们会使用路径之间的路径（即类型 $p =_{x=_A y} q$ 的元素），如前所述称其为\emph{2-路径}\index{path!2-} 或 \emph{二维路径}；偶尔还会用到路径之间的路径之间的路径（即类型 $r = _{p =_{x=_A y} q} s$ 的元素），称为\emph{3-路径}\index{path!3-} 或 \emph{三维路径}。
 可以定义一般的\emph{$n$-维路径}概念
 \indexdef{path!n-@$n$-}%
@@ -532,11 +532,11 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 
 由于 $\Omega A$ 中任意两个元素都有相同起点与终点，它们可进行拼接；
 因此存在运算 $\Omega A\times \Omega A\to \Omega A$。
-更一般地，$A$ 的高阶群胚结构使 $\Omega A$ 具有类似“高阶群”的结构。
+更一般地，$A$ 的高阶群胚结构使 $\Omega A$ 具有类似「高阶群」的结构。
 
 考虑 $A$ 的回路空间\index{loop space!iterated}\index{iterated loop space}的回路空间也很有用，它是基于 $a$ 的恒等回路上的二维回路空间。
 这记作 $\Omega^2(A,a)$，在类型论中由类型 $\id[({\id[A]{a}{a}})]{\refl{a}}{\refl{a}}$ 表示。
-虽然 $\Omega^2(A,a)$ 作为回路空间仍是“高阶群”，但由于其元素是 1 维回路之间的 2 维回路，它还具有额外结构。
+虽然 $\Omega^2(A,a)$ 作为回路空间仍是「高阶群」，但由于其元素是 1 维回路之间的 2 维回路，它还具有额外结构。
 
 \begin{thm}[Eckmann--Hilton]\label{thm:EckmannHilton}
   第二回路空间上的复合运算
@@ -574,7 +574,7 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
    {c}
  }
 \]
-分别复合上方与下方的 1-路径，得到两条路径 $p\ct r,\ q\ct s : a = c$，并据此有一个“水平复合”
+分别复合上方与下方的 1-路径，得到两条路径 $p\ct r,\ q\ct s : a = c$，并据此有一个「水平复合」
 %
 \begin{equation*}
   \alpha\hct\beta : p\ct r = q\ct s
@@ -629,7 +629,7 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 等等。
 从现在开始，我们将信任读者在需要时应用路径归纳来定义此类进一步运算并验证其性质。
 
-如该例所示，高阶路径类型的代数远比“每一层类似群胚的结构”复杂；不同层级之间的相互作用会产生更多运算和定律，正如同伦论中迭代回路空间的研究一样。
+如该例所示，高阶路径类型的代数远比「每一层类似群胚的结构」复杂；不同层级之间的相互作用会产生更多运算和定律，正如同伦论中迭代回路空间的研究一样。
 事实上，与经典同伦论中一样，我们可以做如下一般定义：
 
 \begin{defn} \label{def:pointedtype}
@@ -676,7 +676,7 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 现在我们要建立：函数 $f:A\to B$ 在路径上按函子方式作用。
 在传统类型论中，这等价于函数尊重相等性的陈述。
 \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
-从拓扑观点看，这对应于每个函数都是“连续”的，即保持路径。
+从拓扑观点看，这对应于每个函数都是「连续」的，即保持路径。
 
 \begin{lem}\label{lem:map}
   设 $f:A\to B$ 是一个函数。
@@ -740,7 +740,7 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 然而，这个陈述并不那么容易直接给出，因为若 $f:\prd{x:A} B(x)$ 且 $p:x=y$，则 $f(x):B(x)$ 与 $f(y):B(y)$ 分别属于不同的类型，因此\emph{先验地}我们甚至无法询问它们是否相等。
 缺失的关键在于：$p$ 本身提供了一种关联类型 $B(x)$ 与 $B(y)$ 的方式。
 
-我们在 \autoref{sec:identity-types} 中已经见过这一点，当时称其为“同一者不可分辨性”。
+我们在 \autoref{sec:identity-types} 中已经见过这一点，当时称其为「同一者不可分辨性」。
 \index{indiscernibility of identicals}%
 现在我们为其引入一个不同的名称与记号，并在后文中使用它。
 
@@ -772,7 +772,7 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 于是，传送引理表明 $P$ 尊重相等：若 $x$ 等于 $y$，则 $P(x)$ 成立当且仅当 $P(y)$ 成立。
 事实上，我们稍后将看到，若 $x=y$，则 $P(x)$ 与 $P(y)$ 实际上是\emph{等价}的。
 
-从拓扑角度看，传送引理可视为纤维化中的“路径提升”操作。
+从拓扑角度看，传送引理可视为纤维化中的「路径提升」操作。
 \index{fibration}%
 \indexdef{total!space}%
 我们将类型族 $P:A\to \type$ 视为一个以 $A$ 为底空间的\emph{纤维化}：$P(x)$ 是 $x$ 上的纤维，而 $\sm{x:A}P(x)$ 是该纤维化的\define{总空间}，其第一投影为 $\sm{x:A}(P(x))\to A$。
@@ -795,13 +795,13 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
   我们将在 \cref{sec:compute-sigma} 证明一个更一般的定理。
 \end{proof}
 
-在经典同伦论中，纤维化被定义为一种其路径提升\emph{存在}的映射；与之相对，我们刚刚证明了在类型论中，每个类型族都携带一个\emph{给定的}“路径提升函数”。
+在经典同伦论中，纤维化被定义为一种其路径提升\emph{存在}的映射；与之相对，我们刚刚证明了在类型论中，每个类型族都携带一个\emph{给定的}「路径提升函数」。
 这与构造性数学的理念一致：若不展示其对象，就不能证明某物存在。
 \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
-这也自动保证了路径提升的选择是“连续”的，因为正如我们所见，类型论中的所有函数都是“连续”的。
+这也自动保证了路径提升的选择是「连续」的，因为正如我们所见，类型论中的所有函数都是「连续」的。
 
 \begin{rmk}
-  尽管我们可以把类型族 $P:A\to \type$ 类比为纤维化，但通常不宜说“纤维化 $P:A\to\type$”，因为这听起来像是在谈论一个以 $\type$ 为底、以 $A$ 为总空间的纤维化。
+  尽管我们可以把类型族 $P:A\to \type$ 类比为纤维化，但通常不宜说「纤维化 $P:A\to\type$」，因为这听起来像是在谈论一个以 $\type$ 为底、以 $A$ 为总空间的纤维化。
   再强调一次：当类型族 $P:A\to \type$ 被视作纤维化时，其底空间是 $A$，总空间是 $\sm{x:A} P(x)$。
 
   在讨论类型族时，我们有时也会借用其他拓扑术语。
@@ -810,12 +810,12 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
   ，若某事对每个 $P(x)$ 都成立，则称其\define{逐纤维地}
   \indexdef{fiberwise}%
   成立。
-  例如，截面 $f:\prd{x:A} P(x)$ 表明 $P$ 是“逐纤维可居留”的。
+  例如，截面 $f:\prd{x:A} P(x)$ 表明 $P$ 是「逐纤维可居留」的。
 \end{rmk}
 
 \index{function!dependent|(}
 现在我们可以证明 \cref{lem:map} 的依值版本。
-拓扑直觉是：给定 $f:\prd{x:A} P(x)$ 与路径 $p:\id[A]xy$，我们应当能够将 $f$ 作用于 $p$，并得到 $P$ 的总空间中的一条“位于 $p$ 之上”的路径，如下图所示。
+拓扑直觉是：给定 $f:\prd{x:A} P(x)$ 与路径 $p:\id[A]xy$，我们应当能够将 $f$ 作用于 $p$，并得到 $P$ 的总空间中的一条「位于 $p$ 之上」的路径，如下图所示。
 
 \begin{center}
   \begin{tikzpicture}[yscale=.5,xscale=2]
@@ -833,13 +833,13 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 
 我们\emph{确实}可以由 \cref{lem:map} 得到这样的对象。
 给定 $f:\prd{x:A} P(x)$，可定义一个非依值函数 $f':A\to \sm{x:A} P(x)$，令 $f'(x)\defeq (x,f(x))$，再考虑 $\ap{f'}{p} : f'(x) = f'(y)$。
-由于 $\proj1 \circ f' \jdeq \idfunc[A]$，由 \cref{lem:ap-functor} 得 $\ap{\proj1}{\ap{f'}{p}} = p$；因此在这个意义下 $\ap{f'}{p}$ 的确“位于” $p$ 之上。
+由于 $\proj1 \circ f' \jdeq \idfunc[A]$，由 \cref{lem:ap-functor} 得 $\ap{\proj1}{\ap{f'}{p}} = p$；因此在这个意义下 $\ap{f'}{p}$ 的确「位于」 $p$ 之上。
 但是，仅从 $\ap{f'}{p}$ 的\emph{类型}并不明显看出它位于 $A$ 中某条特定路径（此处即 $p$）之上，而这有时很重要。
 
 解决办法是使用传送引理。
 由 \cref{thm:path-lifting}，我们有位于 $p$ 之上的规范路径 $\mathsf{lift}(u,p)$，它从 $(x,u)$ 到 $(y,\trans p u)$。
 因此，任何位于 $p$ 之上、从 $u:P(x)$ 到 $v:P(y)$ 的路径，都应当通过 $\mathsf{lift}(u,p)$（本质上唯一地）分解为一条完全位于纤维 $P(y)$ 内、从 $\trans p u$ 到 $v$ 的路径。
-所以，在等价意义下，把“位于 $p:x=y$ 之上、从 $u$ 到 $v$ 的路径”定义为 $P(y)$ 中的一条路径 $\trans p u = v$ 是合理的。
+所以，在等价意义下，把「位于 $p:x=y$ 之上、从 $u$ 到 $v$ 的路径」定义为 $P(y)$ 中的一条路径 $\trans p u = v$ 是合理的。
 并且我们确实可以证明依值函数会产生这样的路径。
 
 \begin{lem}[依值映射]\label{lem:mapdep}
@@ -873,7 +873,7 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
   它按判定相等成立。
 \end{proof}
 
-在这个意义下，我们将一般地把“位于其他路径之上”的路径称为\emph{依值路径}。
+在这个意义下，我们将一般地把「位于其他路径之上」的路径称为\emph{依值路径}。
 \indexsee{dependent!path}{path, dependent}%
 \index{path!dependent}%
 从 \cref{cha:hits} 开始，它们将发挥越来越重要的作用。
@@ -964,11 +964,11 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 \index{homotopy|(defstyle}%
 
 到目前为止，我们已经看到，恒等类型 $\id[A]xy$ 可以被看作类型 $A$ 中两个元素 $x$ 与 $y$ 之间的\emph{认同}、\emph{路径}或\emph{等价}的类型。
-现在我们考察\emph{函数}之间以及\emph{类型}之间合适的“认同”或“同一性”概念。
+现在我们考察\emph{函数}之间以及\emph{类型}之间合适的「认同」或「同一性」概念。
 在 \cref{sec:compute-pi,sec:compute-universe} 中我们将看到，同伦类型论允许把这些概念与恒等类型的实例对应起来；但在此之前，我们需要先独立理解它们。
 
 传统上，若两个函数在所有输入上取值相等，我们就认为它们相同。
-在“命题即类型”的解释下，这提示我们：若类型 $\prd{x:A} (f(x)=g(x))$ 可居留，则两个函数 $f$ 与 $g$（可以是依值类型的）应当视为相同。
+在「命题即类型」的解释下，这提示我们：若类型 $\prd{x:A} (f(x)=g(x))$ 可居留，则两个函数 $f$ 与 $g$（可以是依值类型的）应当视为相同。
 在同伦解释下，这个依值函数类型由\emph{连续}路径或\emph{函子性}等价组成，因此可看作\emph{同伦}或\emph{自然同构}的类型。\index{isomorphism!natural}
 我们将采用这一拓扑术语。
 
@@ -982,7 +982,7 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 \end{defn}
 
 注意，同伦并不等同于认同 $(f=g)$。
-不过在 \cref{sec:compute-pi} 中我们将引入一个公理，使同伦与认同“等价”。
+不过在 \cref{sec:compute-pi} 中我们将引入一个公理，使同伦与认同「等价」。
 
 下述证明留给读者。
 
@@ -1008,9 +1008,9 @@ $\Omega(A,a)$ 为类型 $\id[A]{a}{a}$。
 
 \index{functoriality of functions in type theory@``functoriality'' of functions in type theory}%
 \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
-正如类型论中的函数自动是“函子”一样，同伦也自动是
+正如类型论中的函数自动是「函子」一样，同伦也自动是
 \index{naturality of homotopies@``naturality'' of homotopies}%
-“自然变换”。
+「自然变换」。
 我们只对非依值函数 $f,g:A\to B$ 陈述并证明这一点；在 \cref{ex:dep-htpy-natural} 中我们请读者将其推广到依值函数。
 
 回忆：对 $f:A\to B$ 与 $p:\id[A]xy$，我们可写 $\ap f p$ 表示 $\apfunc{f} (p)$。
@@ -1112,13 +1112,13 @@ $\alpha:f\circ g\htpy \idfunc[B]$ 与 $\beta:g\circ f\htpy \idfunc[A]$ 是同伦
 \end{eg}
 
 \symlabel{basics-isequiv}\symlabel{basics:iso}
-一般而言，我们只在类型 $A$ 与 $B$“表现得像集合”时（见 \cref{sec:basics-sets}）使用\emph{同构}
+一般而言，我们只在类型 $A$ 与 $B$「表现得像集合」时（见 \cref{sec:basics-sets}）使用\emph{同构}
 \index{isomorphism!of sets}
 （以及类似词语如\emph{双射}，及相应记号 $A\cong B$）
 \index{bijection}
 一词。
 在这种情形下，类型 \eqref{eq:qinvtype} 没有问题。
-我们保留“\emph{等价}”一词给改进后的概念 $\isequiv (f)$，它应满足下列性质：%
+我们保留「\emph{等价}」一词给改进后的概念 $\isequiv (f)$，它应满足下列性质：%
 \begin{enumerate}
 \item 对每个 $f:A\to B$，存在函数 $\qinv(f) \to \isequiv (f)$。\label{item:be1}
 \item 同样地，对每个 $f$，有 $\isequiv (f) \to \qinv(f)$；因此两者在逻辑上等价（见 \cref{sec:pat}）。\label{item:be2}
@@ -1142,7 +1142,7 @@ $\alpha:f\circ g\htpy \idfunc[B]$ 与 $\beta:g\circ f\htpy \idfunc[A]$ 是同伦
 
 对该定义，性质 \ref{item:be3} 的证明也不太难，但它需要识别笛卡尔积类型与依值二元组类型的恒等类型，这将在 \cref{sec:compute-cartprod,sec:compute-sigma} 讨论。
 因此我们也将其推迟；见 \cref{sec:biinv}。
-此时最重要的结论是：存在一个行为良好的类型，可读作“$f$ 是一个等价”；并且只要给出一个拟逆，就能证明 $f$ 是等价。
+此时最重要的结论是：存在一个行为良好的类型，可读作「$f$ 是一个等价」；并且只要给出一个拟逆，就能证明 $f$ 是等价。
 在实践中，这是证明函数为等价的最常用方式。
 
 按照证明相关哲学，
@@ -1192,24 +1192,24 @@ $\alpha:f\circ g\htpy \idfunc[B]$ 与 $\beta:g\circ f\htpy \idfunc[A]$ 是同伦
   \eqv{\big((b,c)=(b',c')\big)}{\big((b=b')\times (c=c')\big)}.
 \end{equation}
 用更传统的语言说，两有序对相等当且仅当其分量分别相等（但等价式 \eqref{eq:prodeqv} 的内容比这更多）。
-恒等类型的高阶结构也可用这些等价来表达；例如，两条“对偶之间的相等”之拼接，对应于分量逐一拼接。
+恒等类型的高阶结构也可用这些等价来表达；例如，两条「对偶之间的相等」之拼接，对应于分量逐一拼接。
 
 类似地，当类型族 $P:A\to\type$ 逐纤维地由 \cref{cha:typetheory} 的类型构造规则搭建而成时，操作 $\transfib{P}{p}{\blank}$ 也可按构成 $P$ 的数据上的对应操作来刻画（到同伦为止）。
 例如，若 $P(x) \jdeq B(x)\times C(x)$，则有
 \[\transfib{P}{p}{(b,c)} = \big(\transfib{B}{p}{b},\transfib{C}{p}{c}\big).\]
 
 最后，类型构造规则本身也是函子性的；若函数 $f$ 是由这种函子性构造而来，则 $\apfunc f$ 与 $\apdfunc f$ 的操作可由构成 $f$ 的数据上的对应操作来计算。
-例如，若 $g:B\to B'$、$h:C\to C'$，并定义 $f:B\times C \to B'\times C'$ 为 $f(b,c)\defeq (g(b),h(c))$，则在等价式 \eqref{eq:prodeqv} 的意义下，可将 $\apfunc f$ 识别为“$(\apfunc g,\apfunc h)$”。
+例如，若 $g:B\to B'$、$h:C\to C'$，并定义 $f:B\times C \to B'\times C'$ 为 $f(b,c)\defeq (g(b),h(c))$，则在等价式 \eqref{eq:prodeqv} 的意义下，可将 $\apfunc f$ 识别为「$(\apfunc g,\apfunc h)$」。
 
 接下来的几节（\crefrange{sec:compute-cartprod}{sec:compute-nat}）将逐一针对每个基本类型构造子，陈述并证明这类定理。
 在这里我们会遇到当前可用类型论中的一个表面缺陷；
 正如后续章节将更清楚地展示的那样，若这些关于恒等类型、传送等的刻画是\emph{判定}\index{judgmental equality}等式，会更方便也更直观。
-然而，在 \cref{cha:typetheory} 给出的理论中，恒等类型由其归纳原理对所有类型统一定义，因此我们不能在不同类型处把它们“重定义”为不同对象。
+然而，在 \cref{cha:typetheory} 给出的理论中，恒等类型由其归纳原理对所有类型统一定义，因此我们不能在不同类型处把它们「重定义」为不同对象。
 所以，本章讨论的针对特定类型的刻画，大多是我们必须去发现并证明（若可能）的\emph{定理}。
 
 实际上，\cref{cha:typetheory} 的类型论不足以证明两类构造子的所需定理：$\Pi$-类型与宇宙。
-因此，我们不得不向类型论中引入公理，才能使那些“定理”成立。
-从类型论角度看，\emph{公理}（参见 \cref{sec:axioms}）是一个“原子”元素：它被声明为某指定类型的居留元，但除它所居留类型的一般规则外，并无额外行为规则。
+因此，我们不得不向类型论中引入公理，才能使那些「定理」成立。
+从类型论角度看，\emph{公理}（参见 \cref{sec:axioms}）是一个「原子」元素：它被声明为某指定类型的居留元，但除它所居留类型的一般规则外，并无额外行为规则。
 \index{axiom!versus rules}%
 
 \index{function extensionality}%
@@ -1221,7 +1221,7 @@ $\alpha:f\circ g\htpy \idfunc[B]$ 与 $\beta:g\circ f\htpy \idfunc[A]$ 是同伦
 \footnote{我们选择将这些原理作为公理引入，但也可能存在其他方式来表述一种使其成立的类型论。
   见本章注记。}
 
-需要强调的是，并非\emph{所有}恒等类型都能通过对类型构造的归纳来“确定”。
+需要强调的是，并非\emph{所有}恒等类型都能通过对类型构造的归纳来「确定」。
 反例包括大多数非平凡高阶归纳类型（见 \cref{cha:hits,cha:homotopy}）。
 例如，计算类型 $\Sn^n$ 的恒等类型（见 \cref{sec:circle}）等价于计算球面的高阶同伦群，而这在代数拓扑中是一个深刻且重要的研究领域。
 
@@ -1278,7 +1278,7 @@ $\alpha:f\circ g\htpy \idfunc[B]$ 与 $\beta:g\circ f\htpy \idfunc[A]$ 是同伦
 \]
 注意其特例给出了乘积类型的命题唯一性原理\index{uniqueness!principle, propositional!for product types}：$z = (\proj1(z),\proj2(z))$。
 
-将 \pairpath 视作 $\id x y$ 的一个\emph{构造子}或\emph{引入规则}会很有帮助，它类似于 $A\times B$ 自身的“配对”构造子：在给定 $a:A$ 与 $b:B$ 时引入有序对 $(a,b)$。
+将 \pairpath 视作 $\id x y$ 的一个\emph{构造子}或\emph{引入规则}会很有帮助，它类似于 $A\times B$ 自身的「配对」构造子：在给定 $a:A$ 与 $b:B$ 时引入有序对 $(a,b)$。
 从这个角度看，~\eqref{eq:path-prod} 的两个分量：
 \begin{align*}
   \projpath{1} &: (\id{x}{y}) \to (\id{\proj{1}(x)}{\proj{1} (y)})\\
@@ -1586,7 +1586,7 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
 \[
 \funext : \Parens{\prd{x:A} (\id{f(x)}{g(x)})} \to {(\id{f}{g})}.
 \]
-这个函数也称为“函数外延性”。
+这个函数也称为「函数外延性」。
 和我们在 \cref{sec:compute-cartprod} 中处理 $\pairpath$ 时一样，可以把 $\funext$ 视作类型 $\id f g$ 的一个\emph{引入规则}。
 从这个角度看，$\happly$ 是\emph{消去规则}，而见证 $\funext$ 是 $\happly$ 拟逆的同伦，则成为一个命题性计算规则\index{computation rule!propositional!for identities between functions}
 \[
@@ -1658,7 +1658,7 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
 \end{proof}
 
 一般来说，我们经常要处理由若干路径拼接而成的路径，其中每一段都来自先前证明的引理或假设对象；若像上面第二个断言那样给每一段都起名来描述，会相当繁琐。
-因此我们采用一个约定：把这类拼接写成熟悉的“带理由的等式链”数学风格，并允许省略读者可轻易补全的理由。
+因此我们采用一个约定：把这类拼接写成熟悉的「带理由的等式链」数学风格，并允许省略读者可轻易补全的理由。
 例如，\cref{thm:dpath-arrow} 中的路径 $i\ct j\ct k$ 可写成：
   \begin{align*}
     (\trans p f)(\trans p a)
@@ -1706,11 +1706,11 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
   \index{identity!function}%
   \index{function!identity}%
   注意恒等函数 $\idfunc[\type]:\type\to\type$ 可视为一个以宇宙 \type 为指标的类型族；它把每个类型 $X:\type$ 送到类型 $X$ 本身。
-  （若把它看作纤维化，其全空间就是“带点类型” $\sm{A:\type}A$；另见 \cref{sec:object-classification}。）
+  （若把它看作纤维化，其全空间就是「带点类型」 $\sm{A:\type}A$；另见 \cref{sec:object-classification}。）
   因此给定路径 $p:A =_\type B$，我们有一个转移函数\index{transport} $\transf{p}:A \to B$。
   我们声称 $\transf{p}$ 是一个等价。
   由归纳法，只需假设 $p$ 是 $\refl A$；此时 $\transf{p} \jdeq \idfunc[A]$，而它由 \cref{eg:idequiv} 知是等价。
-  因而我们可定义 $\idtoeqv(p)$ 为 $\transf{p}$（连同上述“它是等价”的证明）。
+  因而我们可定义 $\idtoeqv(p)$ 为 $\transf{p}$（连同上述「它是等价」的证明）。
 \end{proof}
 
 我们希望说 \idtoeqv 是一个等价。
@@ -1735,7 +1735,7 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
 除非另有说明（例如在 \cref{sec:univalence-implies-funext}），我们将假设\emph{所有}宇宙都是泛等的。
 
 \begin{rmk}
-  对泛等公理而言，一个关键点是：我们使用了 \cref{sec:basics-equivalences} 中所述“良好”的 $\isequiv$ 定义来定义 $\eqv AB$，而不是（例如）$\sm{f:A\to B} \qinv(f)$。
+  对泛等公理而言，一个关键点是：我们使用了 \cref{sec:basics-equivalences} 中所述「良好」的 $\isequiv$ 定义来定义 $\eqv AB$，而不是（例如）$\sm{f:A\to B} \qinv(f)$。
   见 \cref{ex:qinv-univalence}。
 \end{rmk}
 
@@ -1744,7 +1744,7 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
 %
 \symlabel{ua}
 \begin{itemize}
-\item {$(\id[\type]{A}{B})$} 的引入规则，记作 $\ua$（表示“泛等公理”）：
+\item {$(\id[\type]{A}{B})$} 的引入规则，记作 $\ua$（表示「泛等公理」）：
   \[
   \ua : ({\eqv A B}) \to (\id[\type]{A}{B}).
   \]
@@ -1791,7 +1791,7 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
 \label{sec:compute-paths}
 
 \index{type!identity|(}%
-正如类型 \id[A]{a}{a'} 只能在同构意义下被刻画，而且对每个 $A$ 都有各自的“定义”，我们也没有一个简单刻画来描述路径之间的路径类型 \id[{\id[A]{a}{a'}}]{p}{q}（其中 $p,q : \id[A]{a}{a'}$）。
+正如类型 \id[A]{a}{a'} 只能在同构意义下被刻画，而且对每个 $A$ 都有各自的「定义」，我们也没有一个简单刻画来描述路径之间的路径类型 \id[{\id[A]{a}{a'}}]{p}{q}（其中 $p,q : \id[A]{a}{a'}$）。
 不过，其他一般性的定理类别仍可扩展到恒等类型，例如它们保持等价这一事实。
 
 \begin{thm}\label{thm:paths-respects-equiv}
@@ -1899,7 +1899,7 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
   \[ \eqvspaced{ \big(\transfib{x\mapsto (x=x)}{p}{q} = r \big) }{ \big( q \ct p = p \ct r \big). } \]
 \end{thm}
 \begin{proof}
-  对 $p$ 作路径归纳，再利用“与单位等式 $q\ct 1 = q$ 及 $r = 1\ct r$ 复合”是等价这一事实。
+  对 $p$ 作路径归纳，再利用「与单位等式 $q\ct 1 = q$ 及 $r = 1\ct r$ 复合」是等价这一事实。
 \end{proof}
 
 还存在更多涉及函数作用的更一般等价，类似于 \cref{thm:transport-path,thm:transport-path2}。
@@ -1920,15 +1920,15 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
 
 现在我们考虑第一个\emph{正型}构造子的例子。
 \index{type!positive}\index{positive!type}%
-同样非形式地说，正型是通过某些构造子“给出”的类型，而这种给出的泛性质\index{presentation!of a positive type by its constructors}通过其消去规则来表达。
-（从范畴论角度说，正型具有“映出”的泛性质，而负型具有“映入”的泛性质。）
+同样非形式地说，正型是通过某些构造子「给出」的类型，而这种给出的泛性质\index{presentation!of a positive type by its constructors}通过其消去规则来表达。
+（从范畴论角度说，正型具有「映出」的泛性质，而负型具有「映入」的泛性质。）
 由于对给出的对象进行一般性计算在本质上是不可计算问题，对于正型我们不能总是指望得到恒等类型的直接刻画。
 不过在许多具体情形中，刻画或部分刻画确实存在，而且可以通过我们将在本例中引入的一般方法得到。
 
 （技术上说，我们对笛卡尔积和 $\Sigma$-类型所选用的给出方式也是正性的。
 不过，因为这些类型也承认一个只略有不同的负性给法，它们的恒等类型有一个不需要此处方法的直接刻画。）
 
-考虑余积类型 $A+B$，它由嵌入 $\inl:A\to A+B$ 与 $\inr:B\to A+B$“给出”。
+考虑余积类型 $A+B$，它由嵌入 $\inl:A\to A+B$ 与 $\inr:B\to A+B$「给出」。
 直观上我们期望 $A+B$ 不相交地包含 $A$ 和 $B$ 的精确副本，因此应有
 \begin{align}
   {(\inl(a_1)=\inl(a_2))}&\eqvsym {(a_1=a_2)} \label{eq:inlinj}\\
@@ -2018,14 +2018,14 @@ $\Sigma$-类型中路径的自反性、逆与复合的逐分量刻画
 \[ \encode(\inr(b), {\blank}) : (\inl(a_0)=\inr(b)) \to \emptyt. \]
 %
 第二个函数表述的是
-“$\inl(a_0)$ 不等于 $\inr(b)$”，即 \inl 与 \inr 的像互不相交。把恒等类型看作命题时，第一个函数的传统解读只是 \inl 的单射性。\cref{thm:path-coprod} 的完整同伦陈述给出更多信息：类型 $\inl(a_0)=\inl(a)$ 与
+「$\inl(a_0)$ 不等于 $\inr(b)$」，即 \inl 与 \inr 的像互不相交。把恒等类型看作命题时，第一个函数的传统解读只是 \inl 的单射性。\cref{thm:path-coprod} 的完整同伦陈述给出更多信息：类型 $\inl(a_0)=\inl(a)$ 与
 $a_0=a$ 实际上等价；同理，$\inr(b_0)=\inr(b)$ 与 $b_0=b$ 也等价。
 
 \begin{rmk}\label{rmk:true-neq-false}
 特别地，由于二元类型 $\bool$ 与 $\unit+\unit$ 等价，可得 $\bfalse\neq\btrue$。
 \end{rmk}
 
-此证明展示了一种描述路径空间的一般方法，我们会经常使用。要刻画一个路径空间，第一步是定义一个比较纤维化“$\code$”，为路径提供更显式的描述。证明该比较纤维化与路径等价的方法有若干种（在 \cref{sec:pi1-s1-intro} 中我们给出同一结论的几种证明）。
+此证明展示了一种描述路径空间的一般方法，我们会经常使用。要刻画一个路径空间，第一步是定义一个比较纤维化「$\code$」，为路径提供更显式的描述。证明该比较纤维化与路径等价的方法有若干种（在 \cref{sec:pi1-s1-intro} 中我们给出同一结论的几种证明）。
 我们这里使用的方法称为\define{编码-解码方法}：
 \indexdef{encode-decode method}
 核心思想是对纤维化的所有实例统一定义 $\decode$（即定义为函数 $\prd{x:A+B} \code(x) \to (\inl(a_0)=x)$），从而可用路径归纳分析 $\decode(x,\encode(x,p))$。
@@ -2120,7 +2120,7 @@ $a_0=a$ 实际上等价；同理，$\inr(b_0)=\inr(b)$ 与 $b_0=b$ 也等价。
 \begin{equation}\label{eq:zero-not-succ}
   \encode(\suc(m),0) : (\suc(m)=0) \to \emptyt
 \end{equation}
-这说明“$0$ 不是任何自然数的后继”。
+这说明「$0$ 不是任何自然数的后继」。
 我们还得到复合
 \begin{narrowmultline}\label{eq:suc-injective}
   (\suc(m)=\suc(n))
@@ -2143,7 +2143,7 @@ $a_0=a$ 实际上等价；同理，$\inr(b_0)=\inr(b)$ 与 $b_0=b$ 也等价。
 构造子之间的相互作用。引言中我们提到，泛等的一个
 优势是：两个同构对象可以互换，
 其意义是凡涉及其中一个的性质或构造同样
-适用于另一个。常见的“记号滥用”\index{abuse!of notation}在形式上变成了
+适用于另一个。常见的「记号滥用」\index{abuse!of notation}在形式上变成了
 真命题。泛等本身说明等价类型是相等的，
 因此可互换，这包含了例如把同构集合视为同一对象的常见做法。并且，当我们把其他
 数学对象定义为集合，甚至更一般地定义为带有结构或性质的类型时，
@@ -2153,7 +2153,7 @@ $a_0=a$ 实际上等价；同理，$\inr(b_0)=\inr(b)$ 与 $b_0=b$ 也等价。
 本节我们描述一个非常简单的、来自代数的例子。
 
 为简单起见，我们以\emph{半群}为例：
-半群是一个配备了结合“乘法”运算的类型。
+半群是一个配备了结合「乘法」运算的类型。
 同样的思想也适用于其他代数结构，如
 幺半群、群和环。
 回忆 \cref{sec:sigma-types,sec:pat}：某类数学结构的定义应解释为把该类结构的类型定义为某个迭代的 $\Sigma$-类型。
@@ -2186,7 +2186,7 @@ $a_0=a$ 实际上等价；同理，$\inr(b_0)=\inr(b)$ 与 $b_0=b$ 也等价。
 
 \index{lifting!equivalences}%
 在非形式化讨论中，人们可能会说，集合 $A$
-与 $B$ 之间的双射“显然”诱导出 $A$ 上半群
+与 $B$ 之间的双射「显然」诱导出 $A$ 上半群
 结构与 $B$ 上半群结构之间的同构。借助泛等，
 这件事确实显然，因为给定类型 $A$
 与 $B$ 之间的一个等价，我们可以自动从 $A$ 上的
@@ -2269,7 +2269,7 @@ $b_1,b_2,b_3 : B$ 送到由下列步骤给出的路径：
 \end{aligned}
 \end{equation}
 这些步骤使用了 $m$ 结合性的证明 $a$ 以及~$e$ 的逆律。
-从代数角度看，去研究“某个运算满足结合律”这一证明本身的恒等性，似乎有些奇怪；
+从代数角度看，去研究「某个运算满足结合律」这一证明本身的恒等性，似乎有些奇怪；
 但若把 $A$ 与 $B$ 看成一般空间（路径之间存在非平凡同伦），这就很自然。
 在 \cref{cha:logic} 中我们将引入\emph{集合}概念：它是仅有平凡同伦的类型；
 若考虑集合上的半群结构，则任意两个这样的结合性证明都会自动相等。
@@ -2314,10 +2314,10 @@ $a$ 与 $a'$ 的方程也可作类似重排。
 （同样见 \cref{cha:logic}），
 关联 $a$ 与 $a'$ 的方程是平凡成立的。
 并且在该情形下，集合之间的等价恰好就是双射。
-因此我们得到半群\emph{同构}的标准定义：\index{isomorphism!semigroup} 
+因此我们得到半群\emph{同构}的标准定义：\index{isomorphism!semigroup}
 底集合上的一个保持乘法运算的双射。
 也可以采用范畴论中的同构定义：把\emph{半群同态}\index{homomorphism!semigroup}定义为
-保持乘法的映射，并由此得到“半群相等”等价于“一对互逆同态”；
+保持乘法的映射，并由此得到「半群相等」等价于「一对互逆同态」；
 但这里不展开细节，见 \cref{sec:sip}。
 
 结论是：借助泛等，半群相等
@@ -2403,18 +2403,18 @@ $a$ 与 $a'$ 的方程也可作类似重排。
 \end{proof}
 
 \index{axiom!of choice!type-theoretic}
-这一点值得注意，因为~\eqref{eq:sigma-ump-map} 的“命题即类型”解读就是“选择公理”。
-若把 $\Sigma$ 读作“存在”、$\Pi$（有时）读作“对所有”，则可读成：
+这一点值得注意，因为~\eqref{eq:sigma-ump-map} 的「命题即类型」解读就是「选择公理」。
+若把 $\Sigma$ 读作「存在」、$\Pi$（有时）读作「对所有」，则可读成：
 \begin{itemize}
 \item $\prd{x:X} \sm{a:A(x)} P(x,a)$：对所有 $x:X$，存在 $a:A(x)$ 使得 $P(x,a)$；以及
 \item $\sm{g:\prd{x:X} A(x)} \prd{x:X} P(x,g(x))$：存在一个选择函数 $g:\prd{x:X} A(x)$，使得对所有 $x:X$ 都有 $P(x,g(x))$。
 \end{itemize}
-因此，\cref{thm:ttac} 不仅说选择公理“为真”，还说其前件与后件实际上等价。
+因此，\cref{thm:ttac} 不仅说选择公理「为真」，还说其前件与后件实际上等价。
 （另一方面，\index{mathematics!classical}古典数学家可能会觉得~\eqref{eq:sigma-ump-map} 并未承载选择公理的通常含义，因为我们已经给定了 $g$ 的取值，不再有选择需要作出。
 我们会在 \cref{sec:axiom-choice} 回到这一点。）
 
-上面的对类型泛性质属于“映入”方向，这与范畴论中的积概念一致。
-不过，对类型也有“映出”方向的泛性质，可能看起来不那么熟悉。
+上面的对类型泛性质属于「映入」方向，这与范畴论中的积概念一致。
+不过，对类型也有「映出」方向的泛性质，可能看起来不那么熟悉。
 在笛卡尔积情形下，其非依值版本只是表达
 笛卡尔闭伴随\index{adjoint!functor}：
 \[ \eqvspaced{\big((A\times B) \to C\big)}{\big(A\to (B\to C)\big)}.\]
@@ -2470,23 +2470,23 @@ $a$ 与 $a'$ 的方程也可作类似重排。
 \index{type theory!extensional}%
 \index{reflection rule}%
 正如 \cref{cha:typetheory} 的注释所述，我们的恒等类型属于\emph{内涵}型类型论，而非\emph{外延}型类型论。
-一般地，若某种相等会依据对象的具体定义来区分对象，则称其为“内涵的”；若不会区分具有相同“外延”或“可观察行为”的对象，则称其为“外延的”。
+一般地，若某种相等会依据对象的具体定义来区分对象，则称其为「内涵的」；若不会区分具有相同「外延」或「可观察行为」的对象，则称其为「外延的」。
 用 Frege 的术语说，内涵相等比较的是 \emph{sense}，而外延相等只比较 \emph{reference}。
-我们也会说一种相等比另一种“更外延”或“更内涵”，意指它分别考虑了更少或更多对象的内涵方面。
+我们也会说一种相等比另一种「更外延」或「更内涵」，意指它分别考虑了更少或更多对象的内涵方面。
 
-\emph{内涵}类型论之所以如此命名，是因为其\emph{判定}相等 $x\jdeq y$ 非常内涵：它本质上表示在展开函数定义方程后，$x$ 与 $y$ “有相同定义”。
+\emph{内涵}类型论之所以如此命名，是因为其\emph{判定}相等 $x\jdeq y$ 非常内涵：它本质上表示在展开函数定义方程后，$x$ 与 $y$ 「有相同定义」。
 相比之下，命题相等类型 $\id xy$ 更外延，即便在 \cref{cha:typetheory} 的无公理内涵类型论中亦如此：例如我们可由归纳证明对所有 $m,n:\N$ 有 $n+m=m+n$，但不能说对所有 $m,n:\N$ 都有 $n+m\jdeq m+n$，因为加法的\emph{定义}对其参数是非对称处理的。
 通过加入函数外延性（两个函数若在所有输入上的行为相同，则相等，不论定义方式）与泛等（可视为宇宙的外延性：若两个类型在所有上下文中行为相同，则相等）等公理，我们可以让内涵类型论中的恒等类型变得更外延。
-函数外延性公理，以及泛等在纯命题特例下的形式（“命题外延性”），在 Russell 与 Church 的早期类型论中就已出现。
+函数外延性公理，以及泛等在纯命题特例下的形式（「命题外延性」），在 Russell 与 Church 的早期类型论中就已出现。
 
-如前所述，\emph{外延}类型论还包含“反射规则”：若 $p:x=y$，则实际上 $x\jdeq y$。
+如前所述，\emph{外延}类型论还包含「反射规则」：若 $p:x=y$，则实际上 $x\jdeq y$。
 因此外延类型论得名于它\emph{不}允许任何纯粹\emph{内涵}的相等：反射规则迫使判定相等与更外延的恒等类型一致。
 并且由反射规则可推出函数外延性（至少在函数的判定唯一性原理存在时）。
 然而，反射规则还意味着所有高阶群胚结构都塌缩（见 \cref{ex:equality-reflection}），因而与泛等公理不相容（见 \cref{thm:type-is-not-a-set}）。
-因此，若把泛等视作一种外延性性质，则可说内涵类型论允许比外延类型论“更外延”的恒等类型。
+因此，若把泛等视作一种外延性性质，则可说内涵类型论允许比外延类型论「更外延」的恒等类型。
 
 相等的对称性（取逆）与传递性（拼接）证明在类型论中是众所周知的。
-这些结构使每个类型成为一个 1-群胚（直到同伦）这一事实，在~\cite{hs:gpd-typethy} 中被用于给出类型论的首个“同伦式”语义。
+这些结构使每个类型成为一个 1-群胚（直到同伦）这一事实，在~\cite{hs:gpd-typethy} 中被用于给出类型论的首个「同伦式」语义。
 
 把恒等类型解释为路径空间、把类型族解释为纤维化的真正同伦解释归功于 \cite{AW}，他们使用了 Quillen model categories 形式主义。一个在（严格）$\infty$-群胚\index{.infinity-groupoid@$\infty$-groupoid} 中的解释也见论文 \cite{mw:thesis}。
 关于在类型论中构造 $\infty$-群胚的\emph{全部}高阶运算与相容性，见~\cite{pll:wkom-type} 与~\cite{bg:type-wkom}。
@@ -2495,20 +2495,20 @@ $a$ 与 $a'$ 的方程也可作类似重排。
 诸如 $\transfib{P}{p}{\blank}$ 与 $\apfunc{f}$ 这样的操作，以及一个良好的等价概念，最早由 Voevodsky 借助证明助手 \Coq 在类型论中进行了系统研究。
 随后又发现了许多彼此等价的等价定义，比较见 \cref{cha:equivalences}。
 
-\cref{sec:computational} 中描述的恒等类型、运输等“计算性”解释由~\cite{lh:canonicity} 强调。
-他们还描述了一个“1-截断”类型论（见 \cref{cha:hlevels}），其中这些规则是判定相等。
+\cref{sec:computational} 中描述的恒等类型、运输等「计算性」解释由~\cite{lh:canonicity} 强调。
+他们还描述了一个「1-截断」类型论（见 \cref{cha:hlevels}），其中这些规则是判定相等。
 把这一点扩展到完整的非截断理论仍是当前研究主题。
 
 \index{function extensionality}%
-“若两个函数逐点相等，则它们相等”这一朴素形式的函数外延性，在类型论中是常见公理，最早可追溯到 \cite{PM2}。
+「若两个函数逐点相等，则它们相等」这一朴素形式的函数外延性，在类型论中是常见公理，最早可追溯到 \cite{PM2}。
 一些更强形式在~\cite{garner:depprod} 中被考虑。
 我们所使用的版本是：函数类型的恒等类型在等价意义下被识别；这一版本最先由 Voevodsky 研究，他还证明它可由朴素版本推出（也可由泛等推出；见 \cref{sec:univalence-implies-funext}）。
 
 \index{univalence axiom}%
 泛等公理同样归功于 Voevodsky。
 其最初动机来自单纯集合模型中的语义考量；见~\cite{klv:ssetmodel}。
-受群胚模型启发，Hofmann 与 Streicher~\cite{hs:gpd-typethy} 也提出了一个类似公理，称为“universe extensionality”。
-它使用拟逆~\eqref{eq:qinvtype} 而非良好的“等价”概念，因此仅在 1-类型宇宙中才正确（且等价于泛等）（见 \cref{defn:1type}）。
+受群胚模型启发，Hofmann 与 Streicher~\cite{hs:gpd-typethy} 也提出了一个类似公理，称为「universe extensionality」。
+它使用拟逆~\eqref{eq:qinvtype} 而非良好的「等价」概念，因此仅在 1-类型宇宙中才正确（且等价于泛等）（见 \cref{defn:1type}）。
 
 在本书使用的类型论中，函数外延性与泛等必须作为公理假设，即：断言某个元素属于某类型，但并非按该类型规则构造得到。
 这种做法虽然可用，但有一些缺点。
@@ -2516,14 +2516,14 @@ $a$ 与 $a'$ 的方程也可作类似重排。
 又例如，\crefrange{sec:compute-cartprod}{sec:compute-nat} 的定理仅是命题相等（路径）或等价，有时不便，因为我们每次跨越它们都要显式说明。
 同伦类型论当前研究的一个方向是：描述一种类型系统，使这些规则成为\emph{判定}相等，从而一次性解决这两个问题。
 目前这只在一些简单情形下完成，尽管~\cite{lh:canonicity} 等初步结果很有前景。
-还有其他可能途径可把泛等与函数外延性引入类型论，例如给出足够强的“高阶商”或“高阶归纳-递归类型”概念。
+还有其他可能途径可把泛等与函数外延性引入类型论，例如给出足够强的「高阶商」或「高阶归纳-递归类型」概念。
 
-\crefrange{sec:compute-coprod}{sec:compute-nat} 中的简单结论，如“$\inl$ 与 $\inr$ 是单射且互不相交”，在类型论中早已为人熟知，而构造函数 \encode 是证明它们的通常方式。
+\crefrange{sec:compute-coprod}{sec:compute-nat} 中的简单结论，如「$\inl$ 与 $\inr$ 是单射且互不相交」，在类型论中早已为人熟知，而构造函数 \encode 是证明它们的通常方式。
 我们所描述的更精细方法（把正型的整个恒等类型刻画到等价）则是较新的发展；见例如~\cite{ls:pi1s1}。
 
 \index{axiom!of choice!type-theoretic}%
 类型论中的选择公理~\eqref{eq:sigma-ump-map} 在 William Howard 关于命题即类型对应的原始论文~\cite{howard:pat} 中已被注意到，并在 Martin-L\"of 引入其依值类型论时得到进一步研究。
-它在 Bourbaki 的集合论 \cite{Bourbaki} 中被称作“分配律”。\index{Bourbaki}%
+它在 Bourbaki 的集合论 \cite{Bourbaki} 中被称作「分配律」。\index{Bourbaki}%
 
 关于同伦类型论中拉回与更一般同伦极限的更全面（且已形式化）讨论，见~\cite{AKL13}。
 有向图\index{graph}上的图式的极限\index{limit!of types}是最容易形式化的一般极限类型；而范畴（更一般地，$(\infty,1)$-范畴）上的图式则更困难
@@ -2578,7 +2578,7 @@ $a$ 与 $a'$ 的方程也可作类似重排。
 \end{ex}
 
 \begin{ex}\label{ex:sigma-assoc}
-  证明 $\Sigma$-类型是“结合的”，
+  证明 $\Sigma$-类型是「结合的」，
   \index{associativity!of Sigma-types@of $\Sigma$-types}%
   即对任意 $A:\UU$、族 $B:A\to\UU$ 与 $C:(\sm{x:A} B(x))\to\UU$，有
   \[\eqvspaced{\Parens{\sm{x:A}{y:B(x)} C(\pairr{x,y})}}{\Parens{\sm{p:\sm{x:A}B(x)} C(p)}}. \]

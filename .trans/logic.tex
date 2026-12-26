@@ -5,7 +5,7 @@
 但当我们用自然语言非形式地书写数学时，通常会使用熟悉的词语，特别是诸如 ``and'' 和 ``or'' 这样的逻辑联结词，以及诸如 ``for all'' 和 ``there exists'' 这样的逻辑量词。
 与集合论不同，类型论为我们提供了不止一种方式，把这些英文短语视为作用于类型的运算。
 这种潜在的歧义需要被消解：可以通过设定局部或全局约定、为非形式数学引入新的标注，或两者并用。
-这需要一些适应，但其代价被抵消了：正因为类型论允许对逻辑做这种更细致的分析，我们可以更忠实地表述数学，并比集合论基础中的做法更少诉诸“语言上的滥用”。
+这需要一些适应，但其代价被抵消了：正因为类型论允许对逻辑做这种更细致的分析，我们可以更忠实地表述数学，并比集合论基础中的做法更少诉诸「语言上的滥用」。
 本章将解释其中涉及的问题，并说明我们所作选择的理由。
 \section{集合与 \texorpdfstring{$n$}{n}-类型}
 \label{sec:basics-sets}
@@ -17,7 +17,7 @@
 从范畴论角度，我们可以考虑 \emph{离散}群胚：它由一个对象集合决定，且高阶态射只有恒等态射；从拓扑角度，我们可以考虑带离散拓扑的空间。\index{discrete!space}
 更一般地，我们可以考虑与此类对象\emph{等价}的群胚或空间；由于我们在类型论中所做的一切都只在同伦意义下成立，我们不能指望区分它们。
 
-直观上，在这个意义下，一个类型要“是集合”，应当意味着它不包含更高阶同伦信息：任意两条平行路径都相等（直到同伦），并且在所有维度上的平行高阶路径也同样如此。
+直观上，在这个意义下，一个类型要「是集合」，应当意味着它不包含更高阶同伦信息：任意两条平行路径都相等（直到同伦），并且在所有维度上的平行高阶路径也同样如此。
 幸运的是，由于同伦类型论中的一切自动具有函子性/连续性，
 \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
 \index{functoriality of functions in type theory@``functoriality'' of functions in type theory}%
@@ -32,8 +32,8 @@
 \[ \isset(A) \defeq \prd{x,y:A}{p,q:x=y} (p=q). \]
 
 正如 \cref{sec:types-vs-sets} 所述，
-同伦类型论中的集合并不像 ZF 集合论中的集合，因为这里没有全局的“隶属谓词” $\in$。
-它们更像结构数学与范畴论中使用的集合：其元素是“抽象点”，我们通过函数和关系在其上赋予结构。
+同伦类型论中的集合并不像 ZF 集合论中的集合，因为这里没有全局的「隶属谓词」 $\in$。
+它们更像结构数学与范畴论中使用的集合：其元素是「抽象点」，我们通过函数和关系在其上赋予结构。
 这已足够把它们用作大多数基于集合的数学之基础系统；我们将在 \cref{cha:set-math} 中看到一些例子。
 
 哪些类型是集合？
@@ -55,7 +55,7 @@
   我们将在 \cref{cha:hlevels} 中看到这一事实的另一种证明。
 \end{eg}
 
-到目前为止我们见过的大多数类型构造操作也都保持“集合性”。
+到目前为止我们见过的大多数类型构造操作也都保持「集合性」。
 
 \begin{eg}\label{thm:isset-prod}
   若 $A$ 与 $B$ 都是集合，则 $A\times B$ 也是集合。
@@ -147,10 +147,10 @@
 （因此，\cref{thm:isset-is1type} 也可等价理解为：一个集合的等同类型仍是集合。）
 这将成为我们在 \cref{cha:hlevels} 中给出的 $n$-类型递归定义的基础。
 
-我们还可以把这种刻画从集合向“下”扩展。
+我们还可以把这种刻画从集合向「下」扩展。
 也就是说，类型 $A$ 是集合，当且仅当对任意 $x,y:A$，$\id[A]xy$ 的任意两个元素都相等。
 既然集合等价地就是 $0$-类型，就自然把满足后一性质（其任意两个元素都相等）的类型称为 \emph{$(-1)$-类型}。
-这类类型可看作\emph{狭义命题}，而对它们的研究正是通常所说的“逻辑”；本章余下部分都将围绕这一点展开。
+这类类型可看作\emph{狭义命题}，而对它们的研究正是通常所说的「逻辑」；本章余下部分都将围绕这一点展开。
 
 \index{n-type@$n$-type|)}%
 \index{set|)}%
@@ -160,14 +160,14 @@
 \index{proposition!as types|(}%
 \index{logic!constructive vs classical|(}%
 \index{anger|(}%
-到目前为止，我们一直遵循 \cref{sec:pat} 中所述那种直接的“命题即类型”哲学：像“存在 $x:A$ 使得 $P(x)$”这样的英文语句，被解释为对应的类型 $\sm{x:A} P(x)$；而一个陈述的证明，则被看作对某个具体元素属于该类型的判定。
-然而，我们也已经看到：按这种解读得到的“逻辑”在一些方面对经典数学家而言并不熟悉。
+到目前为止，我们一直遵循 \cref{sec:pat} 中所述那种直接的「命题即类型」哲学：像「存在 $x:A$ 使得 $P(x)$」这样的英文语句，被解释为对应的类型 $\sm{x:A} P(x)$；而一个陈述的证明，则被看作对某个具体元素属于该类型的判定。
+然而，我们也已经看到：按这种解读得到的「逻辑」在一些方面对经典数学家而言并不熟悉。
 例如在 \cref{thm:ttac} 中我们看到如下陈述
 \index{axiom!of choice!type-theoretic}%
 \begin{equation}\label{eq:english-ac}
-  \parbox{\textwidth-2cm}{“若对所有 $x:X$ 都存在某个 $a:A(x)$ 使得 $P(x,a)$，则存在一个函数 $g:\prd{x:X} A(x)$，使得对所有 $x:X$ 都有 $P(x,g(x))$”，}
+  \parbox{\textwidth-2cm}{「若对所有 $x:X$ 都存在某个 $a:A(x)$ 使得 $P(x,a)$，则存在一个函数 $g:\prd{x:X} A(x)$，使得对所有 $x:X$ 都有 $P(x,g(x))$」，}
 \end{equation}
-它看起来像经典\index{mathematics!classical}的\emph{选择公理}，但在这种解读下总为真。这是命题即类型逻辑中一个值得注意且常常有用的特征；但它也说明了它与经典逻辑解释之间差异之大：在后者中，选择公理并非逻辑真理，而是额外的“公理”。
+它看起来像经典\index{mathematics!classical}的\emph{选择公理}，但在这种解读下总为真。这是命题即类型逻辑中一个值得注意且常常有用的特征；但它也说明了它与经典逻辑解释之间差异之大：在后者中，选择公理并非逻辑真理，而是额外的「公理」。
 
 另一方面，我们现在也能证明，与经典\emph{双重否定律}和\emph{排中律}对应的陈述与泛等公理并不相容。
 \index{univalence axiom}%
@@ -181,7 +181,7 @@
   我们也把 ``并非 \dots'' 读作算子 $\neg$。
   因而要证明该陈述，只需假设给定某个 $f:\prd{A:\UU} (\neg\neg A \to A)$，并构造出 $\emptyt$ 的一个元素。
 
-  下述证明的思路是：观察到 $f$ 与类型论中的任何函数一样，都是“连续”的。
+  下述证明的思路是：观察到 $f$ 与类型论中的任何函数一样，都是「连续」的。
   \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
   \index{functoriality of functions in type theory@``functoriality'' of functions in type theory}%
   由泛等可知，这意味着 $f$ 对类型等价是\emph{自然}的。
@@ -221,7 +221,7 @@
 \begin{rmk}
   \index{choice operator}%
   \indexsee{operator!choice}{choice operator}%
-  特别地，这意味着不可能存在 Hilbert 风格的“选择算子”，能够从每个非空类型中选出一个元素。
+  特别地，这意味着不可能存在 Hilbert 风格的「选择算子」，能够从每个非空类型中选出一个元素。
   要点在于：这样的算子不可能是\emph{自然}的；而在泛等公理下，所有作用于类型的函数都必须对等价保持自然性。
 \end{rmk}
 
@@ -245,7 +245,7 @@
 
 因此，若我们既要假设泛等公理（当然要假设），又希望保留采用经典\index{mathematics!classical}推理的选项（这同样可取），就不能用未经修改的命题即类型原则把\emph{所有}非形式数学陈述都解释进类型论，因为那样排中律将为假。
 但我们也不想完全抛弃命题即类型，因为它有许多优点（如简单性、构造性与可计算性）。
-下面我们讨论命题即类型的一种修正，它可以解决这些问题；在 \cref{subsec:when-trunc} 中我们将回到“何时使用哪种逻辑”的问题。
+下面我们讨论命题即类型的一种修正，它可以解决这些问题；在 \cref{subsec:when-trunc} 中我们将回到「何时使用哪种逻辑」的问题。
 \index{anger|)}%
 \index{proposition!as types|)}%
 \index{logic!constructive vs classical|)}%
@@ -256,17 +256,17 @@
 \index{mere proposition|(defstyle}%
 \indexsee{proposition!mere}{mere proposition}%
 我们已经看到，命题即类型逻辑同时具有优点与缺点。
-两者有共同原因：当把类型视为命题时，它们可能携带多于真假本身的信息，而所有对它们的“逻辑”构造都必须尊重这些附加信息。
+两者有共同原因：当把类型视为命题时，它们可能携带多于真假本身的信息，而所有对它们的「逻辑」构造都必须尊重这些附加信息。
 这提示我们：若只关注那些\emph{不}包含超过真值信息的类型，并且只把这些类型当作逻辑命题，就有可能得到一种更常规的逻辑。
 
-这样的类型 $A$ 在可住留时为“真”，而在其可住留会导出矛盾时为“假”（即当 $\neg A \jdeq (A\to\emptyt)$ 可住留时）。
+这样的类型 $A$ 在可住留时为「真」，而在其可住留会导出矛盾时为「假」（即当 $\neg A \jdeq (A\to\emptyt)$ 可住留时）。
 \index{inhabited type}%
-为了得到更传统的逻辑，我们要避免把如下类型当作逻辑命题：给出其一个元素所提供的信息，多于“该类型可住留”这一事实本身。
-例如，若给定 \bool 的一个元素，我们得到的信息多于“\bool 至少有一个元素”这一事实。
+为了得到更传统的逻辑，我们要避免把如下类型当作逻辑命题：给出其一个元素所提供的信息，多于「该类型可住留」这一事实本身。
+例如，若给定 \bool 的一个元素，我们得到的信息多于「\bool 至少有一个元素」这一事实。
 实际上，我们恰好多得到\emph{一位}信息
 \index{bit}%
 即我们知道得到的是 \bool 的\emph{哪个}元素。
-相反，若给定 \unit 的一个元素，我们并不会得到超出“\unit 有元素”这一事实之外的信息，因为 \unit 的任意两个元素彼此相等。
+相反，若给定 \unit 的一个元素，我们并不会得到超出「\unit 有元素」这一事实之外的信息，因为 \unit 的任意两个元素彼此相等。
 这引出如下定义。
 
 \begin{defn}\label{defn:isprop}
@@ -277,7 +277,7 @@
 注意，由于我们仍然是在类型论\emph{内部}做数学，这一定义也是类型论\emph{内部}的定义，这意味着它本身是一个类型，更准确地说是一个类型族。
 具体地，对任意 $P:\type$，类型 $\isprop(P)$ 定义为
 \[ \isprop(P) \defeq \prd{x,y:P} (x=y). \]
-因此，断言“$P$ 是纯命题”意味着给出 $\isprop(P)$ 的一个住留元，也即一个把 $P$ 的任意两元素用路径连接起来的依值函数。
+因此，断言「$P$ 是纯命题」意味着给出 $\isprop(P)$ 的一个住留元，也即一个把 $P$ 的任意两元素用路径连接起来的依值函数。
 该函数的连续性/自然性蕴含：不仅 $P$ 的任意两元素相等，而且 $P$ 也不包含更高阶同伦。
 
 \begin{lem}\label{thm:inhabprop-eqvunit}
@@ -285,7 +285,7 @@
 \end{lem}
 \begin{proof}
   定义 $f:P\to\unit$ 为 $f(x)\defeq \ttt$，并定义 $g:\unit\to P$ 为 $g(u)\defeq x_0$。
-  结论由下一条引理以及“\unit 是纯命题”（见 \cref{thm:path-unit}）这一事实立得。
+  结论由下一条引理以及「\unit 是纯命题」（见 \cref{thm:path-unit}）这一事实立得。
 \end{proof}
 
 \begin{lem}\label{lem:equiv-iff-hprop}
@@ -373,8 +373,8 @@
 \end{equation}
 也很容易看出二者彼此等价——见 \cref{ex:lem-ldn}——因此从现在起我们通常只讨论 \LEM{}。
 
-这种 \LEM{} 的表述避开了 \cref{thm:not-dneg,thm:not-lem} 中的“悖论”，因为 \bool 不是纯命题。
-为了将其与更一般的“命题即类型”表述区分开来，我们将后者重命名为：
+这种 \LEM{} 的表述避开了 \cref{thm:not-dneg,thm:not-lem} 中的「悖论」，因为 \bool 不是纯命题。
+为了将其与更一般的「命题即类型」表述区分开来，我们将后者重命名为：
 \symlabel{lem-infty}
 \begin{equation*}
   \LEM\infty \defeq \prd{A:\UU} (A + \neg A).
@@ -392,24 +392,24 @@
 我们在导言里讨论过其中的一些好处。
 
 例如，在经典\index{mathematics!classical}数学中，双重否定经常被不必要地使用。
-一个非常简单的例子是常见的假设“集合 $A$ 非空”，其字面意思是“$A$ 不含任何元素”这一断言\emph{不}成立。
+一个非常简单的例子是常见的假设「集合 $A$ 非空」，其字面意思是「$A$ 不含任何元素」这一断言\emph{不}成立。
 而在绝大多数情况下，真正想表达的是正面断言：$A$ \emph{确实}至少包含一个元素；去掉双重否定后，命题对 \LEM{} 的依赖也更弱。
 回忆一下：当我们把类型 $A$ 本身作为一个命题来断言时（即构造一个通常不命名的 $A$ 的元素），就称类型 $A$ 是\emph{可居留}
 \index{inhabited type}%
 的。
-因此，在把经典证明翻译为构造逻辑时，我们常常将“非空”替换为“可居留”（当然，有时必须替换为“merely inhabited”；见 \cref{subsec:prop-trunc}）。
+因此，在把经典证明翻译为构造逻辑时，我们常常将「非空」替换为「可居留」（当然，有时必须替换为「merely inhabited」；见 \cref{subsec:prop-trunc}）。
 
 类似地，在经典数学中也不罕见不必要的反证法。
 \index{proof!by contradiction}%
 当然，经典形式的反证法通过双重否定律进行：先假设 $\neg A$ 并导出矛盾，从而得到 $\neg \neg A$，再由双重否定律推出 $A$。
-但很多时候，把“由 $\neg A$ 导出矛盾”的推导稍作改写，就可以直接给出 $A$ 的证明，从而无需 \LEM{}。
+但很多时候，把「由 $\neg A$ 导出矛盾」的推导稍作改写，就可以直接给出 $A$ 的证明，从而无需 \LEM{}。
 
-还要注意，如果目标是证明一个\emph{否定}\index{negation}，那么“反证法”并不涉及 \LEM{}。
+还要注意，如果目标是证明一个\emph{否定}\index{negation}，那么「反证法」并不涉及 \LEM{}。
 事实上，由于 $\neg A$ 按定义是类型 $A\to\emptyt$，因此按定义证明 $\neg A$ 就是在假设 $A$ 下证明矛盾（\emptyt）。
 类似地，双重否定律对否定命题确实成立：$\neg\neg\neg A \to \neg A$。
 经过练习，人们会更仔细地区分被否定与未被否定的命题，并能识别何时使用了 \LEM{}、何时没有使用。
 
-因此，与表面印象相反，以“构造性”方式做数学通常并不意味着放弃重要定理，而是要找到表述定义的最佳方式，使重要定理能够被构造性地证明。
+因此，与表面印象相反，以「构造性」方式做数学通常并不意味着放弃重要定理，而是要找到表述定义的最佳方式，使重要定理能够被构造性地证明。
 也就是说，在最初研究某个主题时我们可以自由使用 \LEM{}；但当该主题理解得更充分后，我们就有希望精炼其定义与证明，以避免该公理。
 % For instance, the theory of ordinal numbers, which classically makes heavy use of \LEM{}, works quite well constructively once we choose the correct definition of ``ordinal''; see \cref{sec:ordinals}.
 在\emph{同伦}类型论中，这一点更加明显：泛等与高阶归纳类型这两种强有力工具，使我们能够以构造性方式处理许多在传统上需要经典\index{mathematics!classical}推理的问题。
@@ -503,7 +503,7 @@ $\sm{x:A} P(x)$ 的一个居留元当然是一对 $(x,p)$，其中 $x:A$ 且 $p$
 \indexdef{inclusion!of subsets}%
 $Q$，并记作 $P\subseteq Q$。
 
-作为子类型的进一步例子，我们可定义宇宙 \UU 中“集合子宇宙”和“纯命题子宇宙”：
+作为子类型的进一步例子，我们可定义宇宙 \UU 中「集合子宇宙」和「纯命题子宇宙」：
 \symlabel{setU}\symlabel{propU}
 \begin{align*}
   \setU &\defeq \setof{A:\UU | \isset(A) },\\
@@ -532,14 +532,14 @@ $\setU$ 的一个元素是类型 $A:\UU$ 及其证据 $s:\isset(A)$，$\propU$ �
 \end{axiom}
 
 我们将该公理称为\define{命题缩放}，
-因为它意味着：宇宙 $\UU_{i+1}$ 中任意纯命题都可“缩放”为较小宇宙 $\UU_i$ 中与之等价的一个命题。
+因为它意味着：宇宙 $\UU_{i+1}$ 中任意纯命题都可「缩放」为较小宇宙 $\UU_i$ 中与之等价的一个命题。
 若 $\UU_{i+1}$ 满足 \LEM{}（见 \cref{ex:lem-impred}），该结论会自动成立。
 一般而言我们不会默认此公理，尽管在某些地方会把它作为显式假设使用。
 它是纯命题层面的一种\emph{非直谓性}，而避免使用它时，类型论就称为保持\emph{直谓}。
 \indexsee{impredicativity!for mere propositions}{propositional resizing}%
 \indexdef{mathematics!predicative}%
 
-在实践中，我们更常需要的是一个略有不同的断言：当前考虑的某个宇宙 \UU 中包含一个“分类所有纯命题”的类型。
+在实践中，我们更常需要的是一个略有不同的断言：当前考虑的某个宇宙 \UU 中包含一个「分类所有纯命题」的类型。
 换言之，我们希望有一个类型 $\Omega:\UU$，连同一个由 $\Omega$ 索引的纯命题族，使其在等价意义下覆盖每一个纯命题。
 若 \UU 不是最小宇宙 $\UU_0$，则该断言可由上述命题缩放推出，因为这时可定义 $\Omega\defeq \prop_{\UU_0}$。
 
@@ -566,7 +566,7 @@ $\setU$ 的一个元素是类型 $A:\UU$ 及其证据 $s:\isset(A)$，$\propU$ �
 \begin{eg}
   若 $P$ 与 $Q$ 都是纯命题，则 $P\times Q$ 也是纯命题。
   这可由乘积类型中的路径刻画轻松证明，与 \cref{thm:isset-prod} 类似但更简单。
-  因此，联结词“且”保持纯命题性。
+  因此，联结词「且」保持纯命题性。
 \end{eg}
 
 \begin{eg}\label{thm:isprop-forall}
@@ -577,19 +577,19 @@ $\setU$ 的一个元素是类型 $A:\UU$ 及其证据 $s:\isset(A)$，$\propU$ �
   特别地，若 $P$ 是纯命题，则无论 $A$ 是什么，$A\to P$ 都是纯命题。
   更特别地，由于 \emptyt 是纯命题，所以 $\neg A \jdeq (A\to\emptyt)$ 也是纯命题。
   \index{quantifier!universal}%
-  因此，联结词“蕴含”“非”以及量词“对所有”都保持纯命题性。
+  因此，联结词「蕴含」「非」以及量词「对所有」都保持纯命题性。
 \end{eg}
 
 另一方面，有些类型构造子并不保持纯命题性。
 即使 $P$ 与 $Q$ 都是纯命题，$P+Q$ 一般也不是纯命题。
 例如，\unit 是纯命题，但 $\bool=\unit+\unit$ 不是。
-从逻辑上说，$P+Q$ 表达的是一种“纯构造性”的“或”：其见证额外包含了\emph{哪一个}析取支为真的信息。
-这在某些场合非常有用；但若我们想要一种更经典、且保持纯命题性的“或”，就需要一种方式把该类型“截断”为纯命题，忘掉这些额外信息。
+从逻辑上说，$P+Q$ 表达的是一种「纯构造性」的「或」：其见证额外包含了\emph{哪一个}析取支为真的信息。
+这在某些场合非常有用；但若我们想要一种更经典、且保持纯命题性的「或」，就需要一种方式把该类型「截断」为纯命题，忘掉这些额外信息。
 
 \index{quantifier!existential}%
 同样的问题也出现在 $\Sigma$-类型 $\sm{x:A} P(x)$ 中，其中 $A$ 是任意类型。
-这是对“存在某个 $x:A$ 使得 $P(x)$ 成立”的一种纯构造性解释，它会记住见证 $x$，因此即使每个类型 $P(x)$ 都是纯命题，它一般也不是纯命题。
-（回忆我们在 \cref{subsec:prop-subsets} 中指出：$\sm{x:A} P(x)$ 也可看作“所有满足 $P(x)$ 的 $x:A$ 所成的子集”。）
+这是对「存在某个 $x:A$ 使得 $P(x)$ 成立」的一种纯构造性解释，它会记住见证 $x$，因此即使每个类型 $P(x)$ 都是纯命题，它一般也不是纯命题。
+（回忆我们在 \cref{subsec:prop-subsets} 中指出：$\sm{x:A} P(x)$ 也可看作「所有满足 $P(x)$ 的 $x:A$ 所成的子集」。）
 
 \section{命题截断}
 \label{subsec:prop-trunc}
@@ -599,7 +599,7 @@ $\setU$ 的一个元素是类型 $A:\UU$ 及其证据 $s:\isset(A)$，$\propU$ �
 \indexsee{squash type}{truncation, propositional}%
 \indexsee{bracket type}{truncation, propositional}%
 \indexsee{type!bracket}{truncation, propositional}%
-\emph{命题截断}（也称为\emph{$(-1)$-截断}、\emph{括号类型}或\emph{压缩类型}）是一种额外的类型构造子，它将一个类型“压缩”或“截断”为纯命题，除了该类型有元素这一事实之外，忘却其元素所携带的全部信息。
+\emph{命题截断}（也称为\emph{$(-1)$-截断}、\emph{括号类型}或\emph{压缩类型}）是一种额外的类型构造子，它将一个类型「压缩」或「截断」为纯命题，除了该类型有元素这一事实之外，忘却其元素所携带的全部信息。
 
 更精确地说，对任意类型 $A$，都有一个类型 $\brck{A}$。
 它有两个构造子：
@@ -622,8 +622,8 @@ $\brck A$ 的递归原理表明：
 在 \cref{ex:lem-brck,ex:impred-brck,sec:hittruncations} 中，我们将说明若干用更一般构造来构造 $\brck{A}$ 的方法。
 现在我们只把它当作与 \cref{cha:typetheory} 各条规则并列的一条附加规则。
 
-借助命题截断，我们可以把“纯命题的逻辑”扩展到析取与存在量词。
-具体地，$\brck{A+B}$ 是“$A$ 或 $B$”的纯命题版本，它不“记住”到底哪个析取支为真。
+借助命题截断，我们可以把「纯命题的逻辑」扩展到析取与存在量词。
+具体地，$\brck{A+B}$ 是「$A$ 或 $B$」的纯命题版本，它不「记住」到底哪个析取支为真。
 
 截断的递归原理蕴含：当我们试图证明纯命题时，仍可对 $\brck{A+B}$ 做分类讨论。
 也就是说，设我们有假设 $u:\brck{A+B}$，并且正在证明一个纯命题 $Q$。
@@ -631,13 +631,13 @@ $\brck A$ 的递归原理表明：
 由于 $Q$ 是纯命题，由命题截断的递归原理可知，构造一个函数 $A+B\to Q$ 即可。
 而这时我们就可以对 $A+B$ 做分类讨论。
 
-类似地，对于类型族 $P:A\to\type$，可考虑 $\brck{\sm{x:A} P(x)}$，它是“存在某个 $x:A$ 使得 $P(x)$”的纯命题版本。
+类似地，对于类型族 $P:A\to\type$，可考虑 $\brck{\sm{x:A} P(x)}$，它是「存在某个 $x:A$ 使得 $P(x)$」的纯命题版本。
 与析取情形一样，结合截断与 $\Sigma$-类型的归纳原理，若我们有类型 $\brck{\sm{x:A} P(x)}$ 的假设，则在试图证明纯命题时，可以引入新假设 $x:A$ 与 $y:P(x)$。
 换言之，若我们知道存在某个 $x:A$ 使 $P(x)$ 成立，但手头没有具体这样的 $x$，则只要我们不试图构造任何可能依赖该 $x$ 具体取值的对象，就可以自由使用这样的 $x$。
 要求余域是纯命题，正表达了结论对见证的这种独立性，因为此类类型中的任意可能元素都必须相等。
 
 在 \cref{cha:real-numbers,cha:set-math} 的集合层次数学中，
-我们主要处理集合与纯命题，因此只用“命题截断逻辑”的意义来使用传统逻辑记号会更方便。
+我们主要处理集合与纯命题，因此只用「命题截断逻辑」的意义来使用传统逻辑记号会更方便。
 
 \begin{defn} \label{defn:logical-notation}
   我们按如下方式用截断定义\define{传统逻辑记号}：
@@ -686,7 +686,7 @@ $\brck A$ 的递归原理表明：
   A \setminus \setof{x:A | P(x)}
   &\defeq \setof{x:A | \neg P(x)}.
 \end{align*}
-当然，在没有 \LEM{} 的情况下，后者并非通常意义上的“补集”：对于 $A$ 的每个子集 $B$，未必有 $B \cup (A\setminus B) = A$。
+当然，在没有 \LEM{} 的情况下，后者并非通常意义上的「补集」：对于 $A$ 的每个子集 $B$，未必有 $B \cup (A\setminus B) = A$。
 
 \index{truncation!propositional|)}%
 \index{mere proposition|)}%
@@ -720,7 +720,7 @@ $\choice{}$ 断言在这些假设下，
   \to
   \Brck{\sm{g:\prd{x:X} A(x)} \prd{x:X} P(x,g(x))}.
 \end{equation}
-当然，这只是对~\eqref{eq:english-ac} 的直接翻译：我们把“存在 $x:A$ 使得 $B(x)$”读作 $\brck{\sm{x:A}B(x)}$，因此也可用熟悉的逻辑记号写成
+当然，这只是对~\eqref{eq:english-ac} 的直接翻译：我们把「存在 $x:A$ 使得 $B(x)$」读作 $\brck{\sm{x:A}B(x)}$，因此也可用熟悉的逻辑记号写成
 \begin{narrowmultline*}
   \textstyle
   \Big(\fall{x:X}\exis{a:A(x)} P(x,a)\Big)
@@ -743,12 +743,12 @@ $\choice{}$ 断言在这些假设下，
   \end{equation}
 \end{lem}
 
-这对应于经典\index{mathematics!classical}选择公理一个著名的等价形式，即“一族非空集合的笛卡尔积非空”。
+这对应于经典\index{mathematics!classical}选择公理一个著名的等价形式，即「一族非空集合的笛卡尔积非空」。
 
 \begin{proof}
   由 \cref{thm:ttac}，~\eqref{eq:ac} 的余域等价于
   \[\Brck{\prd{x:X} \sm{a:A(x)} P(x,a)}.\]
-  因而，~\eqref{eq:ac} 等价于~\eqref{eq:epis-split} 在 
+  因而，~\eqref{eq:ac} 等价于~\eqref{eq:epis-split} 在
   \narrowequation{Y(x) \defeq \sm{a:A(x)} P(x,a).}
   这一取值下的特例。
   （由 \cref{thm:isset-prod,thm:prop-set}，它是集合。）
@@ -859,22 +859,22 @@ $\choice{}$ 断言在这些假设下，
 然而，令人意外的是，\emph{非形式}数学的实际做法往往更准确地由未截断形式来刻画。
 
 \index{prime number}%
-例如，考虑“每个素数要么是 $2$，要么是奇数”这样的断言。
+例如，考虑「每个素数要么是 $2$，要么是奇数」这样的断言。
 从事研究的数学家在使用这一事实时，完全不会只把它用于证明关于素数的\emph{定理}，也会把它用于对素数进行\emph{构造}：在 $2$ 的情形做一件事，在奇素数的情形做另一件事。
 这类构造的最终结果并不只是某个命题的真值，而是一段可能依赖该素数奇偶性的数据。
 因此，从类型论视角看，这样的构造自然应当表述为使用余积类型 ``$(p=2)+(p\text{ is odd})$'' 的归纳原理，而不是其命题截断。
 
 诚然，这并非理想例子，因为 ``$p=2$'' 与 ``$p$ is odd'' 互斥，所以 $(p=2)+(p\text{ is odd})$ 实际上本就已经是 纯命题，因而与其截断等价（见 \cref{ex:disjoint-or}）。
 更有说服力的例子来自存在量词。
-我们常常先证明“存在某个 $x$ 使得 \dots”这一类定理，随后又提到“定理 Y 中构造出的那个 $x$”（注意这里使用定冠词）。
-此外，在继续推导该 $x$ 的性质时，也会说“根据定理 Y 证明里对 $x$ 的构造”。
+我们常常先证明「存在某个 $x$ 使得 \dots」这一类定理，随后又提到「定理 Y 中构造出的那个 $x$」（注意这里使用定冠词）。
+此外，在继续推导该 $x$ 的性质时，也会说「根据定理 Y 证明里对 $x$ 的构造」。
 
-一个非常常见的例子是“$A$ 与 $B$ 同构”，其严格含义仅是 $A$ 与 $B$ 之间存在\emph{某个}同构。
+一个非常常见的例子是「$A$ 与 $B$ 同构」，其严格含义仅是 $A$ 与 $B$ 之间存在\emph{某个}同构。
 但几乎总是如此：在证明这类陈述时，人们会给出一个具体同构，或证明某个已知映射是同构；并且在后续论证中，究竟给出了哪一个同构往往是重要的。
 
-受集合论训练的数学家对这类“语言滥用”常会有一丝负疚感。\index{abuse!of language}
+受集合论训练的数学家对这类「语言滥用」常会有一丝负疚感。\index{abuse!of language}
 我们可能尝试为其辩解、在定稿中删去它们，或用诸如 ``canonical'' 这样的含混词语来回避。
-问题还因以下事实而加剧：在形式化集合论里，严格来说根本无法“构造”对象，我们只能证明具有某些性质的对象存在。
+问题还因以下事实而加剧：在形式化集合论里，严格来说根本无法「构造」对象，我们只能证明具有某些性质的对象存在。
 因此，类型论中的未截断逻辑能够捕捉非形式数学中的一些常见实践，而集合论式重建会掩盖这些实践。
 （这与泛等公理使一种常见但形式上并无正当性的做法合法化是类似的：把同构对象直接认同起来。）
 
@@ -887,7 +887,7 @@ $\choice{}$ 断言在这些假设下，
 在这种情况下，在论文开头加一段说明，告知读者本文采用的语言约定，或许就足够了。
 然而，即便选定了一个总体约定，另一类逻辑通常也会偶尔出现，因此我们需要一种方式来指称它。
 更一般地，人们还可以考虑用与命题截断行为相似的其他类型运算来替代它，例如双重否定运算 $A\mapsto \neg\neg A$，或将在 \cref{cha:hlevels} 中讨论的 $n$-截断。
-作为一种行文实验，下面我们有时会用\emph{副词}\index{adverb}来表示施加这类“模态”（如命题截断）。
+作为一种行文实验，下面我们有时会用\emph{副词}\index{adverb}来表示施加这类「模态」（如命题截断）。
 
 例如，若未截断逻辑是默认约定，我们可以使用副词 \define{merely}
 \indexdef{merely}%
@@ -902,7 +902,7 @@ $\choice{}$ 断言在这些假设下，
 \indexdef{inhabited type!merely}%
 意即其命题截断 $\brck A$ 可居留（即我们有其某个未命名元素）。
 请注意，这是对副词 ``merely'' 在非形式数学英语中用法的\emph{定义}\index{definition!of adverbs}，其地位与我们赋予诸如 ``group''、``ring'' 这类名词\index{noun}以及 ``regular''、``normal'' 这类形容词\index{adjective}精确数学含义是一样的。
-我们并不是声称词典里 ``merely'' 的定义就是命题截断；选择这个词只是为了提醒数学读者：纯命题“仅仅”包含真值信息，而无更多数据。
+我们并不是声称词典里 ``merely'' 的定义就是命题截断；选择这个词只是为了提醒数学读者：纯命题「仅仅」包含真值信息，而无更多数据。
 
 另一方面，如果当前默认约定是截断逻辑，我们可以使用诸如 \define{purely}
 \indexdef{purely}%
@@ -916,10 +916,10 @@ $\choice{}$ 断言在这些假设下，
 在本书中，我们将继续采用未截断逻辑作为默认约定，理由如下。
 \begin{enumerate}[label=(\arabic*)]
 \item 我们希望鼓励初学者尝试这种做法，而不是仅因截断逻辑更熟悉就停留在后者。
-\item 在类型论里把截断逻辑设为默认，会遭遇与集合论基础同类的“语言滥用”\index{abuse!of language}问题，而未截断逻辑可避免此问题。
+\item 在类型论里把截断逻辑设为默认，会遭遇与集合论基础同类的「语言滥用」\index{abuse!of language}问题，而未截断逻辑可避免此问题。
   例如，我们把 ``$\eqv A B$'' 定义为 $A$ 与 $B$ 之间等价所成的类型，而非其命题截断；这意味着证明形如 ``$\eqv A B$'' 的定理在字面上就是构造一个特定等价。
   这个具体等价随后就能被继续引用。
-\item 我们希望强调：“纯命题”这一概念并非类型论的基础组成部分。
+\item 我们希望强调：「纯命题」这一概念并非类型论的基础组成部分。
   正如将在 \cref{cha:hlevels} 中看到的，纯命题 只是无穷阶梯上的第二级；此外还有许多根本不在这条阶梯上的模态。
 \item 在经典上属于 纯命题 的许多陈述，在同伦类型论中不再如此。
   其中最突出的当然是相等性。
@@ -957,14 +957,14 @@ $\choice{}$ 断言在这些假设下，
 
 换言之，类型 $\iscontr(A)$ 定义为
 \[ \iscontr(A) \defeq \sm{a:A} \prd{x:A}(a=x). \]
-注意在通常的“命题即类型”解读下，$\iscontr(A)$ 可读作“$A$ 恰有一个元素”，更精确地说是“$A$ 含有一个元素，且 $A$ 的每个元素都等于该元素”。
+注意在通常的「命题即类型」解读下，$\iscontr(A)$ 可读作「$A$ 恰有一个元素」，更精确地说是「$A$ 含有一个元素，且 $A$ 的每个元素都等于该元素」。
 
 \begin{rmk}
-  从更拓扑的角度，$\iscontr(A)$ 也可读作“存在一点 $a:A$，使得对任意 $x:A$，都存在一条从 $a$ 到 $x$ 的路径”。
+  从更拓扑的角度，$\iscontr(A)$ 也可读作「存在一点 $a:A$，使得对任意 $x:A$，都存在一条从 $a$ 到 $x$ 的路径」。
   注意在经典语境下，这听起来更像 \emph{连通性} 的定义，而不是可缩性。
   \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
   \index{functoriality of functions in type theory@``functoriality'' of functions in type theory}%
-  关键在于该句中 “there exists” 的含义是连续/自然的。
+  关键在于该句中 「there exists」 的含义是连续/自然的。
 
   表达连通性更好的方式是 $\sm{a:A}\prd{x:A} \brck{a=x}$。
   若假设 $A$ 带基点，这确实正确（见 \cref{thm:connected-pointed} 后的注记）；但一般而言，类型可以连通而不带基点。
@@ -1085,8 +1085,8 @@ $\choice{}$ 断言在这些假设下，
   类型 $A$ 是 纯命题，当且仅当对所有 $x,y:A$，类型 $\id[A]xy$ 可缩。
 \end{lem}
 \begin{proof}
-  对“若”方向，只需注意任意可缩类型都是可居留的。
-  对“仅若”方向，我们在 \cref{subsec:hprops} 已观察到每个 纯命题 都是集合，因此每个类型 $\id[A]xy$ 都是 纯命题。
+  对「若」方向，只需注意任意可缩类型都是可居留的。
+  对「仅若」方向，我们在 \cref{subsec:hprops} 已观察到每个 纯命题 都是集合，因此每个类型 $\id[A]xy$ 都是 纯命题。
   但它也可居留（因为 $A$ 是纯命题），故由 \cref{thm:contr-unit}\ref{item:contr-inhabited-prop}，它可缩。
 \end{proof}
 
@@ -1105,7 +1105,7 @@ $\choice{}$ 断言在这些假设下，
 \index{Hedberg's theorem}%
 \index{theorem!Hedberg's}%
 我们将在 \cref{sec:hedberg} 中证明它。
-Mart\'\i n Escard\'o 在 \Agda 邮件列表上观察到：\LEM{} 的“命题即类型”形式会与泛等相矛盾。
+Mart\'\i n Escard\'o 在 \Agda 邮件列表上观察到：\LEM{} 的「命题即类型」形式会与泛等相矛盾。
 我们给出的 \cref{thm:not-dneg} 证明则归功于 Thierry Coquand。
 
 命题截断最早由 Constable 在 1983 年引入到
@@ -1123,7 +1123,7 @@ Voevodsky~\cite{Universe-poly} 提出了与 \cref{subsec:prop-subsets} 所讨论
 将 ``purely'' 用作指称未截断逻辑的副词，是在借用编程语言中以单子模态建模效应的用法；见 \cref{sec:modalities} 及 \cref{cha:hlevels} 的注记。
 
 相对于类型论，逻辑可被处理的方式有很多。
-例如，除 \cref{sec:pat} 所述朴素“命题即类型”逻辑以及 \cref{subsec:logic-hprop} 所述仅使用 纯命题 的替代方案外，还可以引入一个与类型相似但不与类型认同的独立命题“sort”。
+例如，除 \cref{sec:pat} 所述朴素「命题即类型」逻辑以及 \cref{subsec:logic-hprop} 所述仅使用 纯命题 的替代方案外，还可以引入一个与类型相似但不与类型认同的独立命题「sort」。
 这正是逻辑增强类型论~\cite{aczel2002collection}、某些拓扑斯\index{topos}及相关范畴内部语言的表述（例如~\cite{jacobs1999categorical,elephant}）以及证明助手 \Coq 所采用的方法。\index{proof!assistant!Coq@\textsc{Coq}}
 这种方法更一般，但能力较弱。
 例如，唯一选择原理（\cref{sec:unique-choice}）在 \Coq 中所谓 setoid 的范畴~\cite{Spiwack}、逻辑增强类型论~\cite{aczel2002collection} 以及最小类型论~\cite{maietti2005toward} 中都不成立。\index{setoid}
@@ -1213,7 +1213,7 @@ Martin-L\"of~\cite{martin2006100} 讨论了选择公理的历史。
   因而在 \LEM{} 下，命题截断可以被定义，而无需作为独立类型构造子引入。
 \end{ex}
 
-\begin{ex}\label{ex:impred-brck}\ 
+\begin{ex}\label{ex:impred-brck}\
   \index{propositional!resizing}%
   \begin{enumerate}
   \item 证明：对任意 $A : \UU$，类型

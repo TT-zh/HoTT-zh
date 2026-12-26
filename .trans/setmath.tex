@@ -8,18 +8,18 @@
 对于许多数学目的而言，同伦论意义下的集合与
 Zermelo--Fraenkel 意义下的集合同样好用，但二者也存在重要差异。
 
-本章首先在 \cref{sec:piw-pretopos} 证明：范畴 $\uset$ 具有（大部分）通常“集合范畴”所具备的性质。
+本章首先在 \cref{sec:piw-pretopos} 证明：范畴 $\uset$ 具有（大部分）通常「集合范畴」所具备的性质。
 \index{mathematics!constructive}%
 \index{mathematics!predicative}%
-在构造性、直谓、泛等基础中，它是一个“$\Pi\mathsf{W}$-预拓扑斯”；若再假设命题缩放
+在构造性、直谓、泛等基础中，它是一个「$\Pi\mathsf{W}$-预拓扑斯」；若再假设命题缩放
 \index{propositional!resizing}%
 （\cref{subsec:prop-subsets}），则它是一个初等拓扑斯，\index{topos}；若再假设 \LEM{} 与 \choice{}，则它是 Lawvere 的\emph{集合范畴初等理论}\index{Lawvere} 的一个模型。
 \index{Elementary Theory of the Category of Sets}%
 这些结果足以保证：同伦类型论中的集合，其行为与大多数非集合论数学家所使用的集合一致。
 
-本章余下部分讨论一些传统上属于“集合论”的主题。
+本章余下部分讨论一些传统上属于「集合论」的主题。
 在 \cref{sec:cardinals,sec:ordinals,sec:wellorderings} 中，我们研究基数与序数。
-在传统集合论中，它们通常借助全局隶属关系定义；但我们将看到，泛等公理使一种同样便利、且更“结构化”的做法成为可能。
+在传统集合论中，它们通常借助全局隶属关系定义；但我们将看到，泛等公理使一种同样便利、且更「结构化」的做法成为可能。
 
 最后，在 \cref{sec:cumulative-hierarchy} 中，我们考虑是否能在同伦类型论\emph{内部}构造一个集合的累积层级，并配备一个类似 Zermelo--Fraenkel 集合论的二元隶属关系。
 这结合了高阶归纳类型与代数集合论中的思想。
@@ -135,7 +135,7 @@ $\fall{a,a':A} (f(a) = f(a')) \Rightarrow (a=a')$，等价地，当且仅当它�
   条件~\ref{item:mono1} 与~\ref{item:mono4} 的等价性是标准范畴论结论。
   现在考虑集合间函数 $(f\circ \blank ):\hom_A(x,a) \to \hom_A(x,b)$。
   条件~\ref{item:mono1} 说它是单射，而~\ref{item:mono2} 说它的纤维是纯命题；因此两者等价。
-  又取 $k\defeq f\circ g$，并回忆“有元素的纯命题是可缩的”，可得~\ref{item:mono2} 蕴含~\ref{item:mono3}。
+  又取 $k\defeq f\circ g$，并回忆「有元素的纯命题是可缩的」，可得~\ref{item:mono2} 蕴含~\ref{item:mono3}。
   最后，~\ref{item:mono3} 蕴含~\ref{item:mono1}：若 $p:f\circ g= f\circ h$，则 $(g,\refl{})$ 与 $(h,p)$ 都落在~\ref{item:mono3} 的类型里，故二者相等，从而 $g=h$。
 \end{proof}
 
@@ -283,7 +283,7 @@ $g,h:B\to C$，满足 $g\circ f = h\circ f$。由于假设 $f$
 \end{proof}
 
 \indexdef{image!of a subset}
-\uset 是正则范畴的一个推论是：我们有对子集的“像”运算。
+\uset 是正则范畴的一个推论是：我们有对子集的「像」运算。
 即给定 $f:A\to B$，任一子集 $P:\power A$（即一个直谓 $P:A\to \prop$）都有一个\define{像}，它是 $B$ 的子集。
 可直接定义为 $\setof{ y:B | \exis{x:A} f(x)=y \land P(x)}$，也可间接定义为复合函数
 \[ \setof{ x:A | P(x) } \to A \xrightarrow{f} B.\]
@@ -475,13 +475,13 @@ $\proj1,\proj2:(\sm{x,y:A} f(x)= f(y))\to A$ 的余等化子。
 --- 即一个局部笛卡尔闭范畴
 \index{locally cartesian closed category}%
 \index{category!locally cartesian closed}%
-并且具有不交有限余积、有效等价关系以及多项式自函子的初始代数 --- 旨在成为“直谓”
+并且具有不交有限余积、有效等价关系以及多项式自函子的初始代数 --- 旨在成为「直谓」
 \index{mathematics!predicative}%
-意义下的拓扑斯概念，即“直谓集合”的范畴；它在构造数学\index{mathematics!constructive}%
+意义下的拓扑斯概念，即「直谓集合」的范畴；它在构造数学\index{mathematics!constructive}%
 中的作用，类似于通常集合范畴在经典\index{mathematics!classical}%
 数学中的作用。
 
-通常在构造性类型论里，人们会诉诸外部构造“setoid”——即正合完备化——来得到具有此类闭包性质的范畴。
+通常在构造性类型论里，人们会诉诸外部构造「setoid」——即正合完备化——来得到具有此类闭包性质的范畴。
 \index{setoid}\index{completion!exact}%
 特别地，许多通常涉及（非构造性的）幂集的数学构造，都需要行为良好的商。值得注意的是，泛等基础能\emph{内部地}（通过高阶归纳类型）提供这些构造，而无需这种外部构造。正如后续例子将展示的，这体现了我们方法的重要优势。
 
@@ -492,7 +492,7 @@ $\proj1,\proj2:(\sm{x,y:A} f(x)= f(y))\to A$ 的余等化子。
 \begin{proof}
   我们有初对象
   \index{initial!set}%
-  $\emptyt$ 与有限不交和 $A+B$。这些在拉回下稳定，仅因为拉回有一个右伴随\index{adjoint!functor}。事实上，\uset 是局部笛卡尔闭的：对任意集合间映射 $f:A\to B$，其“纤维化替换”\index{fibrant replacement} $\sm{a:A}f(a)=b$（在 $B$ 上）与 $A$ 等价，并且我们对该替换有依值函数类型。
+  $\emptyt$ 与有限不交和 $A+B$。这些在拉回下稳定，仅因为拉回有一个右伴随\index{adjoint!functor}。事实上，\uset 是局部笛卡尔闭的：对任意集合间映射 $f:A\to B$，其「纤维化替换」\index{fibrant replacement} $\sm{a:A}f(a)=b$（在 $B$ 上）与 $A$ 等价，并且我们对该替换有依值函数类型。
 我们刚刚证明了 \uset 是正则的（\cref{thm:set_regular}），且商是有效的（\cref{lem:sets_exact}）。因此我们得到一个局部笛卡尔闭预拓扑斯。最后，由 \cref{ex:ntypes-closed-under-wtypes}，$n$-类型在构造 $W$-类型下封闭；又由 \cref{thm:w-hinit}，$W$-类型是多项式自函子的初始代数。故 \uset 是一个 $\Pi\mathsf{W}$-预拓扑斯。
 \end{proof}
 
@@ -507,7 +507,7 @@ $\proj1,\proj2:(\sm{x,y:A} f(x)= f(y))\to A$ 的余等化子。
 一个带点对象，用来分类（等价类意义下的）单态射\index{monomorphism}。（实际上，在有子对象
 分类器时，事情会更简单：只需笛卡尔闭就能得到余极限。）
 在同伦类型论中，泛等蕴含类型 $\prop \defeq \sm{X:\UU}\isprop(X)$ 确实分类单态射（论证与 \cref{sec:object-classification} 类似），但一般而言它与环境宇宙 $\UU$ 同样大。
-因此它在“是一个 $0$-类型”这个意义下是“集合”，但在“是 \UU 内对象（即 \uset 的对象）”这个意义下并不“小”。
+因此它在「是一个 $0$-类型」这个意义下是「集合」，但在「是 \UU 内对象（即 \uset 的对象）」这个意义下并不「小」。
 不过，若我们假设适当形式的命题缩放（见 \cref{subsec:prop-subsets}），就能找到一个小版本的 $\prop$，从而 \uset 成为一个初等拓扑斯。
 
 \begin{thm}\label{thm:settopos}
@@ -516,7 +516,7 @@ $\proj1,\proj2:(\sm{x,y:A} f(x)= f(y))\to A$ 的余等化子。
 \end{thm}
 \index{topos|)}
 
-一个充分条件是排中律（即我们称作 \LEM{} 的“纯命题形式”）；因为此时有 $\prop = \bool$，它\emph{确实}是小的，并且也分类所有纯命题。
+一个充分条件是排中律（即我们称作 \LEM{} 的「纯命题形式」）；因为此时有 $\prop = \bool$，它\emph{确实}是小的，并且也分类所有纯命题。
 此外，在拓扑斯理论中，一个众所周知的 \LEM{} 的充分条件是选择公理；而在经典\index{mathematics!classical}集合论中它当然也常作为公理被假设。
 下一节中，我们将简要考察这些条件在我们语境下的关系。
 
@@ -562,7 +562,7 @@ P(\south,\south) & \defeq \unit.
   P(\north, \north) \eqvsym P(\north, \south) \eqvsym P(\south, \north) \eqvsym P(\south, \south).
 \end{equation*}
 %
-泛等公理把这些等价转成所需相等。另外，$P(x,y)$ 对所有 $x,y : \susp(A)$ 都是纯命题，这可由对 $x,y$ 的归纳以及“是纯命题”本身也是纯命题这一事实得到。
+泛等公理把这些等价转成所需相等。另外，$P(x,y)$ 对所有 $x,y : \susp(A)$ 都是纯命题，这可由对 $x,y$ 的归纳以及「是纯命题」本身也是纯命题这一事实得到。
 
 注意 $P$ 是自反关系。
 因此可应用 \cref{thm:h-set-refrel-in-paths-sets}，于是只需
@@ -832,7 +832,7 @@ $\pairr{\bfalse,\refl{\north}} : \hfiber{f}{\north}$
   \[ \inj(A,B) \to \inj(B,A) \to (A\cong B) \]
 \end{thm}
 \begin{proof}
-  通常的“来回构造”论证可在几乎不作修改的情况下应用。
+  通常的「来回构造」论证可在几乎不作修改的情况下应用。
   注意它实际上构造出一个同构 $A\cong B$（需假设排中律，以判定给定元素属于环、无限链、从 $A$ 开始的链，还是从 $B$ 开始的链）。
 \end{proof}
 
@@ -976,7 +976,7 @@ P(a,\acc_<(a,h)),
   最熟悉的良基关系大概是 \nat 上通常的严格序。
   要证明其良基性，需证明每个 $n:\nat$ 都可达。
   \index{strong!induction}%
-  这正是由 \nat 上普通归纳证明“强归纳”的标准证明。
+  这正是由 \nat 上普通归纳证明「强归纳」的标准证明。
 
   具体地，对 $n:\nat$ 归纳，证明所有满足 $k\le n$ 的 $k$ 都可达。
   基础步是 $0$ 可达；这是平凡成立的，因为没有元素严格小于 $0$。
@@ -1030,7 +1030,7 @@ P(a,\acc_<(a,h)),
 下文中，称子集 $B: \power A$ 为\define{非空}
 \indexdef{nonempty subset}
 若它不等于空子集 $(\lam{x}\bot) : \power X$。
-我们把“在排中律下这等价于仅仅可居留，即条件 $\exis{x:A} x\in B$”留给读者验证。
+我们把「在排中律下这等价于仅仅可居留，即条件 $\exis{x:A} x\in B$」留给读者验证。
 
 \begin{lem}\label{thm:wfmin}
   \index{excluded middle}%
@@ -1063,9 +1063,9 @@ P(a,\acc_<(a,h)),
 \end{defn}
 
 注意，由于 $A$ 是集合，外延性是纯命题。
-这里的“外延性”既不同于函数外延性，也不同于恒等类型的外延性。
+这里的「外延性」既不同于函数外延性，也不同于恒等类型的外延性。
 \index{axiom!of extensionality}%
-它更像是经典集合论外延公理的一种“局部”对应。
+它更像是经典集合论外延公理的一种「局部」对应。
 
 \begin{thm}
   外延良基关系的类型是集合。
@@ -1111,7 +1111,7 @@ P(a,\acc_<(a,h)),
   对偶方向完全对称。
 \end{proof}
 
-特别地，这意味着在 \cref{def:simulation}\ref{item:sim2} 中，“merely”一词可去掉而不改变含义。
+特别地，这意味着在 \cref{def:simulation}\ref{item:sim2} 中，「merely」一词可去掉而不改变含义。
 
 \begin{cor}
   若 $f:A\to B$ 是模拟，则对所有 $a:A$ 与 $b:B$，若 $b<f(a)$，则\emph{纯粹地}存在某个 $a'<a$ 使 $f(a')=b$。
@@ -1129,7 +1129,7 @@ P(a,\acc_<(a,h)),
 
 \begin{thm}
   对集合 $A$，令 $P(A)$ 表示 $A$ 上外延良基关系的类型。
-  若 $\mathord{<_A} : P(A)$、$\mathord{<_B} : P(B)$ 且 $f:A\to B$，令 $H_{\mathord{<_A}\mathord{<_B}}(f)$ 表示“$f$ 是模拟”这一纯命题。
+  若 $\mathord{<_A} : P(A)$、$\mathord{<_B} : P(B)$ 且 $f:A\to B$，令 $H_{\mathord{<_A}\mathord{<_B}}(f)$ 表示「$f$ 是模拟」这一纯命题。
   则 $(P,H)$ 是 \cref{sec:sip} 意义下 \uset 上的标准结构概念。
 \end{thm}
 \begin{proof}
@@ -1151,7 +1151,7 @@ P(a,\acc_<(a,h)),
 \end{lem}
 \begin{proof}
   设 $f,g:A\to B$ 都是模拟。
-  由于“是模拟”是纯性质，只需证明 $\fall{a:A}(f(a)=g(a))$。
+  由于「是模拟」是纯性质，只需证明 $\fall{a:A}(f(a)=g(a))$。
   对 $<$ 归纳，可设对所有 $a'<a$ 都有 $f(a')=g(a')$。
   又由 $B$ 的外延性，要证明 $f(a)=g(a)$，只需证明 $\fall{b:B}(b<f(a)) \Leftrightarrow (b<g(a))$。
 
@@ -1241,7 +1241,7 @@ P(a,\acc_<(a,h)),
 
 在 \cref{thm:ordsucc} 的证明中构造的序数 $B$ 称为 $A$ 的\define{后继}\indexdef{successor!of an ordinal}。
 
-这个引理展示了用 \UU 表示任意未指明宇宙时“通常含混”\index{typical ambiguity}风格的一个潜在陷阱。
+这个引理展示了用 \UU 表示任意未指明宇宙时「通常含混」\index{typical ambiguity}风格的一个潜在陷阱。
 考虑其下述另一种证明。
 
 \begin{proof}[\cref{thm:ordsucc} 的另一种候选证明]
@@ -1251,7 +1251,7 @@ P(a,\acc_<(a,h)),
 \end{proof}
 
 若我们以通常含混风格陈述 \cref{thm:ordsucc}，则第二个证明将是有效的。
-但那样得到的引理可用性更差，因为第二个证明会迫使引理陈述中的第二个“\ord”比第一个处在更高宇宙层级。
+但那样得到的引理可用性更差，因为第二个证明会迫使引理陈述中的第二个「\ord」比第一个处在更高宇宙层级。
 第一个证明则允许两个宇宙相同。
 
 类似评论也适用于下一个引理；它也可通过观察任意 $A:\ord$ 都满足 $A\le \ord$ 来得到一种可用性较差的证明。
@@ -1320,7 +1320,7 @@ P(a,\acc_<(a,h)),
 \begin{proof}
   若 $A$ 是序数，则由 \cref{thm:wfmin}，每个非空子集仅仅有一个极小元。
   但三歧律蕴含任一极小元都是最小元。
-  另外，最小元一旦存在便唯一，所以“仅仅存在一个”与“给定一个”效果相同。
+  另外，最小元一旦存在便唯一，所以「仅仅存在一个」与「给定一个」效果相同。
 
   反之，若每个非空子集都有最小元，则由 \cref{thm:wfmin}，$A$ 是良基的。
   也有三歧律，因为对任意 $a,b$，子集
@@ -1442,7 +1442,7 @@ P(a,\acc_<(a,h)),
 \label{sec:cumulative-hierarchy}
 
 \index{bargaining|(}%
-我们可以把给定宇宙 $\UU$ 中所有集合的累积层级 $V$ 定义为一个高阶归纳类型，使得 $V$ 仍是一个集合（位于更大的宇宙 $\UU'$ 中），并配备一个二元“成员关系” $x\in y$，且满足集合论通常的规律。
+我们可以把给定宇宙 $\UU$ 中所有集合的累积层级 $V$ 定义为一个高阶归纳类型，使得 $V$ 仍是一个集合（位于更大的宇宙 $\UU'$ 中），并配备一个二元「成员关系」 $x\in y$，且满足集合论通常的规律。
 
 \begin{defn}\label{defn:V}
   相对于类型宇宙 $\UU$ 的\define{累积层级}
@@ -1471,7 +1471,7 @@ P(a,\acc_<(a,h)),
 层级 $V$ 是
 从空映射 $\rec\emptyt(V) : \emptyt \to V$ 起步构造的，它给出空集 $\emptyset = \vset(\emptyt,\rec\emptyt(V))$。
 随后单元集 $\{\emptyset\}$ 通过 $\unit \to V$（定义为 $\ttt \mapsto \emptyset$）进入 $V$，依此类推。
-（该定义也可通过额外增加一个点构造子，改造为包含任意一组“atoms”或“urelements”。）
+（该定义也可通过额外增加一个点构造子，改造为包含任意一组「atoms」或「urelements」。）
 类型 $V$ 与其底层宇宙 $\UU$ 处于同一宇宙中。
 
 $V$ 的第二个构造子有一种我们此前未见过的形式：它不仅涉及 $V$ 中的路径（我们在 \cref{sec:hittruncations} 中说过这有些可疑），还涉及这些路径之和类型的截断。
@@ -1491,7 +1491,7 @@ $V$ 的第二个构造子有一种我们此前未见过的形式：它不仅涉�
 \end{enumerate}
 第二条是在检查：所定义的映射必须尊重 \eqref{eq:V-path} 中引入的路径。
 和我们用模式匹配陈述高阶归纳原理时常见的情形一样，这看上去似乎同义反复，其实不是。
-关键在于“$h(f(a))$”本质上是一个我们无法窥视内部的形式符号，而 $h(\vset(A,f))$ 必须以它为基础来定义。
+关键在于「$h(f(a))$」本质上是一个我们无法窥视内部的形式符号，而 $h(\vset(A,f))$ 必须以它为基础来定义。
 因此在第二条中，我们在适当处假设这些形式符号相等，并验证由第一条构造得到的元素也相等。
 当然，若 $P$ 是纯命题族，则第二条自动成立。
 
@@ -1544,17 +1544,17 @@ $x\subseteq y$ 在 $V$ 上照常定义为
 因此，为了在没有命题缩放
 \index{propositional!resizing}%
 \index{resizing}%
-时得到表现良好的理论，引入恒等关系的一个 $\UU$-小“缩放版”会更方便，可按如下方式归纳定义。
+时得到表现良好的理论，引入恒等关系的一个 $\UU$-小「缩放版」会更方便，可按如下方式归纳定义。
 
 \begin{defn}\label{def:bisimulation}
   通过关系
   \define{互模拟}
   \indexdef{bisimulation}%
-  
+
   \begin{equation*}
     \mathord\bisim : V \times V \longrightarrow \prop_{\UU}
   \end{equation*}
-  
+
   在 $V$ 上做双重归纳定义：对 $\vset(A,f)$ 与 $\vset(B,g)$，令
   \begin{narrowmultline*}
     \vset(A,f)  \bisim \vset(B,g) \defeq \narrowbreak
@@ -1605,7 +1605,7 @@ $x\subseteq y$ 在 $V$ 上照常定义为
   对 $u:V$，刚构造出的单态表示 $m_u: A_u \mono V$（满足 $u = \vset(A_u, m_u)$）可称为 $u$ 的\define{成员类型}
   \indexdef{type!of members}%
   ，记作 $m_u : [u] \mono V$，或简写为 $[u] \mono V$。
-  可把 $[u]$ 理解为“由 $u$ 的成员组成的 $V$ 的子类”。
+  可把 $[u]$ 理解为「由 $u$ 的成员组成的 $V$ 的子类」。
 \end{defn}
 
 \begin{thm}\label{thm:VisCST}
@@ -1673,12 +1673,12 @@ $x\subseteq y$ 在 $V$ 上照常定义为
   \[
  r: ([u]\to [v])\ \longrightarrow\ V
   \]
-   满足“$r(f) = \setof{ \pairr{x, f(x)} | x : [u] }$”。但要使其有意义，必须先定义有序对 $\pairr{x, y}$，然后取映射 $r': x \mapsto \pairr{x, f(x)}$，再令 $r(f)\defeq \vset([u], r')$。而有序对可照常由无序配对定义。
+   满足「$r(f) = \setof{ \pairr{x, f(x)} | x : [u] }$」。但要使其有意义，必须先定义有序对 $\pairr{x, y}$，然后取映射 $r': x \mapsto \pairr{x, f(x)}$，再令 $r(f)\defeq \vset([u], r')$。而有序对可照常由无序配对定义。
 
   \item $\in$-归纳：设 $C : V \to \prop$ 是一类，且当对所有 $x\in a$ 有 $C(x)$ 时推出 $C(a)$，再任取 $v=\vset(B,g)$。要用归纳证明 $C(v)$，只需假设对所有 $b:B$ 有 $C(g(b))$。对每个 $x\in v$，仅仅存在某个 $b:B$ 使得 $x = g(b)$，故有 $C(x)$。于是 $C(v)$。
 
   \item 替代：令 $C$ 表示所讨论的类。
-    命题“$C$ 是一个 $V$-集合”是纯命题，所以可按如下方式归纳。
+    命题「$C$ 是一个 $V$-集合」是纯命题，所以可按如下方式归纳。
     设 $x$ 是 $\vset(A, f)$，我们断言 $w
     \defeq \vset(A, r \circ f)$ 就是所求集合。若 $C(y)$，则仅仅存在
     $z : V$ 与 $a : A$，使 $z = f(a)$ 且 $y = r(z)$，因此 $y \in w$。
@@ -1701,7 +1701,7 @@ $x\subseteq y$ 在 $V$ 上照常定义为
 \end{proof}
 
 给出一个严格句法的可分离性判据也很方便，这样可以从一个类的表达式直接看出它产生一个 $V$-集合。
-一个熟悉的条件是“$\Delta_0$”：即表达式由等式 $x=_V y$ 与成员关系 $x\in y$ 构成，只使用纯命题联结词 $\neg$, $\land$, $\lor$, $\Rightarrow$ 以及对特定集合的量词 $\forall$, $\exists$，即形如 $\exists(x\in a)$ 与 $\forall(y\in b)$（称为\define{有界}量词\index{bounded!quantifier}\index{quantifier!bounded}）。\indexdef{separation!.Delta0@$\Delta_0$}%
+一个熟悉的条件是「$\Delta_0$」：即表达式由等式 $x=_V y$ 与成员关系 $x\in y$ 构成，只使用纯命题联结词 $\neg$, $\land$, $\lor$, $\Rightarrow$ 以及对特定集合的量词 $\forall$, $\exists$，即形如 $\exists(x\in a)$ 与 $\forall(y\in b)$（称为\define{有界}量词\index{bounded!quantifier}\index{quantifier!bounded}）。\indexdef{separation!.Delta0@$\Delta_0$}%
 
 \begin{cor}\label{cor:Delta0sep}
 若类 $C: V \to \prop$ 在上述意义下是 $\Delta_0$ 的，则它是可分离的。
@@ -1739,7 +1739,7 @@ $\UU$ 在纯命题运算（及 $(-1)$-截断）下封闭也很清楚，因此只
 $\prd{x:V}(x\bin a \to P(x))$ 的情形同理，使用 $\prd{x:V}(x\bin a \to P(x)) = \prd{x:[a]}P(x)$。
 \end{proof}
 
-我们已经表明：在带有宇宙 $\UU$ 的类型论中，累积层级 $V$ 是一种“构造性集合论”
+我们已经表明：在带有宇宙 $\UU$ 的类型论中，累积层级 $V$ 是一种「构造性集合论」
 \index{constructive!set theory}%
 模型，并满足许多标准公理。
 不过据我们所知，它缺少 \CZF{}~\cite{AczelCZF} 中包含的
@@ -1953,7 +1953,7 @@ Wilander 在~\cite{Wilander2010} 中给出了 setoid 的直谓证明。
 \end{ex}
 
 \begin{ex}\label{ex:not-plump}
-  证明 \LEM{} 等价于命题“所有序数都是 plump”。
+  证明 \LEM{} 等价于命题「所有序数都是 plump」。
 \end{ex}
 
 \begin{ex}\label{ex:plump-successor}
@@ -1969,11 +1969,11 @@ Wilander 在~\cite{Wilander2010} 中给出了 setoid 的直谓证明。
 \begin{ex}\label{ex:ZF-algebras}
   相对于宇宙 $\UU_i$，\define{ZF-代数}~\cite{JoyalMoerdijk1995}
   \index{ZF-algebra}%
-  是一个偏序集（见 \cref{ct:orders}）$V:\UU_{i+1}$，它具有所有由 $\UU_i$ 中类型索引的上确界，并配备一个“后继”函数 $s:V\to V$（不要求以任何方式保持 $\le$）。
+  是一个偏序集（见 \cref{ct:orders}）$V:\UU_{i+1}$，它具有所有由 $\UU_i$ 中类型索引的上确界，并配备一个「后继」函数 $s:V\to V$（不要求以任何方式保持 $\le$）。
   \begin{enumerate}
   \item 证明累积层级 $(V_{\UU_i},\subseteq,s)$ 是始 ZF-代数，其中 $s(x)$ 是单元集 $\setof{x}$。
-  \item 证明 $(\ord_{\UU_i},\le,s)$ 是满足“对所有 $x$ 有 $x\le s(x)$”这一性质的始 ZF-代数，其中 $s(A)=A+\unit$ 是 \cref{thm:ordsucc} 中的后继\index{successor!of an ordinal}。
-  \item 假设命题缩放，证明 $\Parens{\setof{A:\ord_{\UU_i} | \mathsf{isPlump}(A) },\le,t}$ 是满足“对所有 $x,y$，$(x\le y) \Rightarrow (t(x)\le t(y))$”这一性质的始 ZF-代数，其中 $t$ 是 \cref{ex:plump-successor} 中的 plump 后继。
+  \item 证明 $(\ord_{\UU_i},\le,s)$ 是满足「对所有 $x$ 有 $x\le s(x)$」这一性质的始 ZF-代数，其中 $s(A)=A+\unit$ 是 \cref{thm:ordsucc} 中的后继\index{successor!of an ordinal}。
+  \item 假设命题缩放，证明 $\Parens{\setof{A:\ord_{\UU_i} | \mathsf{isPlump}(A) },\le,t}$ 是满足「对所有 $x,y$，$(x\le y) \Rightarrow (t(x)\le t(y))$」这一性质的始 ZF-代数，其中 $t$ 是 \cref{ex:plump-successor} 中的 plump 后继。
   \end{enumerate}
 \end{ex}
 

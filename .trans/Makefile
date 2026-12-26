@@ -92,8 +92,8 @@ $(PDFLATEXTOPPDFFILES) : %.pdf : %.tex $(TEXFILES) references.bib cover-lores-fr
 	     xelatex -halt-on-error $< ;\
 	     echo "HINT: If you think this took a long time you should install latexmk." ;\
 	fi
-	python3 scripts/translate_index_cn.py \
-		$(patsubst %.tex,%.ind,$<) TERMINOLOGY_CN.md $(patsubst %.tex,%.ind,$<) && \
+	python3 .trans/scripts/translate_index.py \
+		$(patsubst %.tex,%.ind,$<) GLOSSARY.md $(patsubst %.tex,%.ind,$<) && \
 		xelatex -halt-on-error -interaction=batchmode $< 2>&1 >/dev/null ;\
 
 $(TOPDVIFILES) : %.dvi : %.tex $(TEXFILES) references.bib cover-lores-front.png cover-lores-back.png

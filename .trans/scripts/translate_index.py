@@ -4,7 +4,7 @@ r"""Translate makeindex output (.ind) terms into Chinese for hott-book-cn.
 Strategy:
 - Parse visible index terms from `\item/\subitem/\subsubitem` lines.
 - Translate terms using:
-  1) strict terminology mapping from TERMINOLOGY_CN.md
+  1) strict terminology mapping from GLOSSARY.md
   2) curated extra phrase mappings
   3) fallback word-level mapping
 - Preserve TeX commands/math and page-reference payloads.
@@ -31,7 +31,7 @@ def load_term_table(md: Path) -> Dict[str, str]:
             continue
         en = m.group(1).strip().strip("`")
         zh = m.group(2).strip().strip("`")
-        if not en or en in {"English term", "---"}:
+        if not en or en in {"English", "---"}:
             continue
         if not re.search(r"[A-Za-z]", en):
             continue
@@ -178,7 +178,7 @@ WORD: Dict[str, str] = {
     "from": "从",
     "into": "到",
     "as": "作",
-    "and": "和",
+    "and": "与",
     "or": "或",
     "not": "非",
     "a": "",
@@ -928,6 +928,8 @@ def cleanup_cjk_spacing(text: str) -> str:
 
 
 def translate_term(term: str, phrase_patterns: List[Tuple[re.Pattern[str], str]]) -> str:
+    # Strip TeX discretionary hyphens (e.g. archi\-mede\-an, Cau\-chy) before lookup.
+    term = term.replace(r"\-", "")
     normalized_term = normalize_key(term)
     if normalized_term in EXACT_TERM:
         return EXACT_TERM[normalized_term]
@@ -959,11 +961,37 @@ def translate_term(term: str, phrase_patterns: List[Tuple[re.Pattern[str], str]]
 
 
 def translate_see_targets(rest: str, phrase_patterns: List[Tuple[re.Pattern[str], str]]) -> str:
-    def sub(m: re.Match[str]) -> str:
-        kind, body = m.group(1), m.group(2)
-        return f"\\{kind}" + "{" + translate_term(body, phrase_patterns) + "}"
-
-    return re.sub(r"\\(see|seealso)\{([^}]*)\}", sub, rest)
+    # Use balanced-brace scanning so nested TeX groups (e.g. \mathsf{W}) are preserved.
+    pat = re.compile(r"\\(seealso|see)\{")
+    out: List[str] = []
+    pos = 0
+    while True:
+        m = pat.search(rest, pos)
+        if not m:
+            out.append(rest[pos:])
+            break
+        out.append(rest[pos:m.start()])
+        kind = m.group(1)
+        body_start = m.end()
+        depth = 1
+        i = body_start
+        while i < len(rest) and depth > 0:
+            ch = rest[i]
+            if ch == "\\" and i + 1 < len(rest):
+                i += 2
+                continue
+            if ch == "{":
+                depth += 1
+            elif ch == "}":
+                depth -= 1
+            i += 1
+        if depth != 0:
+            out.append(rest[m.start():])
+            break
+        body = rest[body_start:i - 1]
+        out.append(f"\\{kind}{{{translate_term(body, phrase_patterns)}}}")
+        pos = i
+    return "".join(out)
 
 
 def translate_ind_content(content: str, phrase_patterns: List[Tuple[re.Pattern[str], str]]) -> str:
@@ -991,6 +1019,8 @@ def translate_ind_content(content: str, phrase_patterns: List[Tuple[re.Pattern[s
                 if m and "\\hyper" not in line:
                     pre, term = m.groups()
                     line = pre + translate_term(term, phrase_patterns)
+                elif "\\see{" in line or "\\seealso{" in line:
+                    line = translate_see_targets(line, phrase_patterns)
         out.append(line)
 
     return "\n".join(out) + "\n"

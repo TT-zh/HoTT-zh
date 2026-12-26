@@ -4,7 +4,7 @@
 \chapter*{符号索引}
 
 % Shorthand for \pageref, we have lots of these.
-\newcommand{\pg}[1]{第~\pageref{#1}页}
+\newcommand{\pg}[1]{第~\pageref{#1}~页}
 % In the next macro whitespace matters, so be careful
 \newcommand{\symbolindex}[2]{\hbox{\makebox[0.2\textwidth][s]{#1\hfill}\hspace*{2.5em}\parbox[t]{0.65\textwidth}{#2\hfill}}\\[1.5pt]}
 
@@ -44,7 +44,7 @@
 \symbolindex{$\izero$, $\ione$	}{区间 $\interval$ 的点构造子, \pg{sec:interval}}
 %%%%%%%%%% A %%%%%%%%%%
 \symbolindex{$\choice{}$	}{选择公理, \pg{eq:ac}}
-\symbolindex{$\choice{\infty}$	}{“类型论的选择公理”, \pg{thm:ttac}}
+\symbolindex{$\choice{\infty}$	}{「类型论的选择公理」, \pg{thm:ttac}}
 \symbolindex{$\acc(a)$	}{可达性谓词, \pg{defn:accessibility}}
 \symbolindex{$P \land Q$	}{逻辑合取（且）, \pg{defn:logical-notation}}
 \symbolindex{$\apfunc{f}(p)$ or $\ap{f}{p}$	}{将 $f:A\to B$ 作用于 $p:\id[A]xy$, \pg{lem:map}}
@@ -154,7 +154,7 @@
 \symbolindex{$\lam{x} b(x)$	}{$\lambda$-抽象, \pg{eq:lambda-abstraction}}
 \symbolindex{$\lcoh{f}{g}{\eta}$	}{左伴随相干数据的类型, \pg{defn:lcoh-rcoh}}
 \symbolindex{$\LEM{}$	}{排中律, \pg{eq:lem}}
-\symbolindex{$\LEM{\infty}$	}{不相容的“命题即类型” \LEM{}, \pg{thm:not-lem} 和 \pg{lem-infty}}
+\symbolindex{$\LEM{\infty}$	}{不相容的「命题即类型」 \LEM{}, \pg{thm:not-lem} 和 \pg{lem-infty}}
 \symbolindex{$x < y$	}{自然数、序数、柯西实数、超现实数等上的严格不等式, \pg{leq-nat}, \pg{sec:ordinals}, \pg{lt-RC}, \pg{defn:surreals}}
 \symbolindex{$x \le y$	}{自然数、柯西实数、超现实数等上的非严格不等式, \pg{leq-nat}, \pg{leq-RC}, \pg{defn:surreals}}
 \symbolindex{$\preceq$, $\prec$	}{超现实数上 $\le$ 和 $<$ 的递归版本, \pg{defn:No-codes}}
@@ -276,7 +276,7 @@
 %%%%%%%%%% Z %%%%%%%%%%
 \symbolindex{$\Z$	}{整数类型, \pg{defn-Z}}}
 
-%%% Local Variables: 
+%%% Local Variables:
 %%% mode: latex
 %%% TeX-master: "hott-online"
-%%% End: 
+%%% End:

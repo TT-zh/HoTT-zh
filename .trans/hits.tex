@@ -10,7 +10,7 @@
 \index{generation!of a type, inductive|(}
 
 与我们在 \cref{cha:induction} 讨论的一般归纳类型一样，\emph{高阶归纳类型}是一种用于定义新类型的一般模式：这些新类型由若干构造子生成。
-但与普通归纳类型不同的是，在定义高阶归纳类型时，我们允许“构造子”不仅生成该类型中的\emph{点}，还生成该类型中的\emph{路径}以及更高阶路径。
+但与普通归纳类型不同的是，在定义高阶归纳类型时，我们允许「构造子」不仅生成该类型中的\emph{点}，还生成该类型中的\emph{路径}以及更高阶路径。
 \index{type!circle}%
 \indexsee{circle type}{type,circle}%
 例如，可以考虑高阶归纳类型 $\Sn^1$，它由下列数据生成：
@@ -29,8 +29,8 @@
 \item 一个函数 $\suc:\nat\to\nat$
 \end{itemize}
 生成。
-如果把类型看作高阶群胚，那么这种更一般的“生成”概念就非常自然：
-由于高阶群胚是一个包含点、路径及更高阶路径的“多类对象”，我们理应允许在所有维度上给出“生成元”。
+如果把类型看作高阶群胚，那么这种更一般的「生成」概念就非常自然：
+由于高阶群胚是一个包含点、路径及更高阶路径的「多类对象」，我们理应允许在所有维度上给出「生成元」。
 
 我们把普通意义下的构造子（如 $\base$）称为\define{点构造子}
 \indexdef{constructor!point}%
@@ -52,22 +52,22 @@
 关于这一推广，有几点重要说明。
 
 \index{free!generation of an inductive type}%
-首先，“生成”一词应当被严格理解，其含义与“一个群由某个集合自由生成”中的“生成”相同。
-特别地，由于高阶群胚自带路径与更高阶路径上的\emph{运算}，当这样的对象由若干构造子“生成”时，这些运算会产生一些并非直接来自构造子本身的路径。
-例如，在高阶归纳类型 $\Sn^1$ 中，构造子 $\lloop$ 并不是从 $\base$ 到 $\base$ 的唯一非平凡路径；我们还有“$\lloop\ct\lloop$”“$\lloop\ct\lloop\ct\lloop$”等等，以及 $\opp{\lloop}$ 等，它们彼此不同。
-这看起来也许不言自明，但它确实不同于“普通”归纳类型的行为：在普通归纳类型中，人们通常期待除了构造子直接“放进去”的内容外，不会再有别的结构。
+首先，「生成」一词应当被严格理解，其含义与「一个群由某个集合自由生成」中的「生成」相同。
+特别地，由于高阶群胚自带路径与更高阶路径上的\emph{运算}，当这样的对象由若干构造子「生成」时，这些运算会产生一些并非直接来自构造子本身的路径。
+例如，在高阶归纳类型 $\Sn^1$ 中，构造子 $\lloop$ 并不是从 $\base$ 到 $\base$ 的唯一非平凡路径；我们还有「$\lloop\ct\lloop$」「$\lloop\ct\lloop\ct\lloop$」等等，以及 $\opp{\lloop}$ 等，它们彼此不同。
+这看起来也许不言自明，但它确实不同于「普通」归纳类型的行为：在普通归纳类型中，人们通常期待除了构造子直接「放进去」的内容外，不会再有别的结构。
 
-其次，这种生成确实是\emph{自由}生成：高阶归纳类型在技术上并不允许我们直接施加“公理”，例如强制“$\lloop\ct\lloop$”等于 $\refl{\base}$。
+其次，这种生成确实是\emph{自由}生成：高阶归纳类型在技术上并不允许我们直接施加「公理」，例如强制「$\lloop\ct\lloop$」等于 $\refl{\base}$。
 然而，在 $\infty$-群胚的语境中，%
 \index{.infinity-groupoid@$\infty$-groupoid}
-“自由生成”与“呈示”之间差别很小，
+「自由生成」与「呈示」之间差别很小，
 \index{presentation!of an infinity-groupoid@of an $\infty$-groupoid}%
 \index{generation!of an infinity-groupoid@of an $\infty$-groupoid}%
 因为我们可以通过加入一个新的二维生成元，使两条路径\emph{在同伦意义下}相等（例如，加入一条路径 $\lloop\ct\lloop = \refl{\base}$，其位于 $\base=\base$ 中）。
-当然，接下来我们又需要关心这个新生成元是否还应满足它自己的“公理”，等等；但原则上，任何“呈示”都可通过把公理改写为构造子而转化为“自由”形式。
-正如我们将看到的，加入“截断构造子”后，高阶归纳类型还能表达诸如群的呈示这类经典概念。
+当然，接下来我们又需要关心这个新生成元是否还应满足它自己的「公理」，等等；但原则上，任何「呈示」都可通过把公理改写为构造子而转化为「自由」形式。
+正如我们将看到的，加入「截断构造子」后，高阶归纳类型还能表达诸如群的呈示这类经典概念。
 
-第三，尽管高阶归纳类型包含会生成该类型\emph{内部路径}的“构造子”，它依然是对\emph{单一}类型的归纳定义。
+第三，尽管高阶归纳类型包含会生成该类型\emph{内部路径}的「构造子」，它依然是对\emph{单一}类型的归纳定义。
 特别地，正如我们将看到的，具有泛性质（通常仍由归纳原理表达）的，是高阶归纳类型本身，而\emph{不是}它的恒等类型。
 高阶归纳类型的恒等类型仍然只具备任意恒等类型都有的归纳原理（即路径归纳），并不会自动获得新的归纳原理。
 
@@ -78,12 +78,12 @@
 同伦类型论为这类问题提供了新的强有力视角，但它也要求类型论本身的复杂度足以承载这些问题的答案。
 
 \index{dimension!of path constructors}%
-第四，构造子的“维度”（即它输出点、路径、路径之间的路径等）与最终类型在哪些维度上具有非平凡同伦，并不存在直接对应关系。
-一个简单例子是：若归纳类型 $B$ 有构造子 $A\to B$，那么 $A$ 中的任意路径与更高阶路径都会在 $B$ 中诱导出路径与更高阶路径，尽管该构造子本身完全不是“高阶”构造子。
+第四，构造子的「维度」（即它输出点、路径、路径之间的路径等）与最终类型在哪些维度上具有非平凡同伦，并不存在直接对应关系。
+一个简单例子是：若归纳类型 $B$ 有构造子 $A\to B$，那么 $A$ 中的任意路径与更高阶路径都会在 $B$ 中诱导出路径与更高阶路径，尽管该构造子本身完全不是「高阶」构造子。
 对高阶构造子也同样如此：若有构造子 $A\to (\id[B]xy)$，这不仅意味着 $A$ 的点给出从 $x$ 到 $y$、位于 $B$ 中的路径，也意味着 $A$ 中的路径给出这些路径之间的路径，依此类推。
 正如我们将看到的，这一可能性正是高阶归纳类型强大能力的重要来源。
 
-另一方面，即使输入中\emph{不含}高阶类型的构造子，也可能生成“出乎意料”的高阶路径。
+另一方面，即使输入中\emph{不含}高阶类型的构造子，也可能生成「出乎意料」的高阶路径。
 例如，二维球面 $\Sn^2$ 由
 \symlabel{s2a}
 \index{type!2-sphere}%
@@ -106,7 +106,7 @@
 
 当我们把圆这类高阶归纳类型描述为由若干构造子生成时，就必须像 \cref{cha:typetheory} 中对基本类型构造子所做的那样，明确给出其规则并解释这一定义的含义。
 构造子本身给出了\emph{引入}规则；但要说明\emph{消去}规则（即归纳与递归原理）则需要更多思考。
-本书不尝试给出“什么才算一个高阶归纳定义”以及“如何从该定义提取消去规则”的一般形式化方案 --- 这确实是一个微妙问题，也是当前研究主题。
+本书不尝试给出「什么才算一个高阶归纳定义」以及「如何从该定义提取消去规则」的一般形式化方案 --- 这确实是一个微妙问题，也是当前研究主题。
 我们将依赖一些一般性的非形式讨论与大量例子。
 
 \index{type!circle}%
@@ -146,7 +146,7 @@
 回忆普通归纳类型：我们把递归定义函数的计算规则看作不仅是判断相等，更是\emph{定义相等}，因此可记作 $\defeq$。
 例如，截断前驱\index{predecessor!function, truncated}函数 $p:\nat\to\nat$ 由 $p(0)\defeq 0$ 与 $p(\suc(n))\defeq n$ 定义。
 对高阶归纳类型而言，这种记号用于点构造子仍是合理的（例如 $f(\base)\defeq b$）；但用于路径构造子则可能误导，因为如 $\ap f \lloop = \ell$ 这样的等式并非判断相等。
-因此我们采用混合记号，写作 $\ap f \lloop \defid \ell$，表示这种“按定义成立的直谓相等”。
+因此我们采用混合记号，写作 $\ap f \lloop \defid \ell$，表示这种「按定义成立的直谓相等」。
 \end{rmk}
 \index{computation rule!for higher inductive types|)}%
 \index{computation rule!propositional|)}%
@@ -154,23 +154,23 @@
 \index{type!circle|(}%
 \index{induction principle!for S1@for $\Sn^1$}%
 接下来讨论归纳原理（依值消去子）。
-回忆：对普通归纳类型 $W$，若要用归纳法证明 $\prd{x:W} P(x)$，就必须为 $W$ 的每个构造子给出作用在 $P$ 上的一个操作，该操作作用于该构造子在 $W$ 中“上方”的纤维。
+回忆：对普通归纳类型 $W$，若要用归纳法证明 $\prd{x:W} P(x)$，就必须为 $W$ 的每个构造子给出作用在 $P$ 上的一个操作，该操作作用于该构造子在 $W$ 中「上方」的纤维。
 例如，当 $W$ 是自然数 \nat 时，要归纳证明 $\prd{x:\nat} P(x)$，需要给出：
 \begin{itemize}
 \item 元素 $b:P(0)$，它位于构造子 $0:\nat$ 上方的纤维中，以及
 \item 对每个 $n:\nat$，一个函数 $P(n) \to P(\suc(n))$。
 \end{itemize}
-第二项可看作函数“$P\to P$”，它\emph{位于}构造子 $\suc:\nat\to\nat$ 之上，这推广了 $b:P(0)$ 位于构造子 $0:\nat$ 之上的情形。
+第二项可看作函数「$P\to P$」，它\emph{位于}构造子 $\suc:\nat\to\nat$ 之上，这推广了 $b:P(0)$ 位于构造子 $0:\nat$ 之上的情形。
 
 类比之下，要证明 $\prd{x:\Sn^1} P(x)$，我们应给出：
 \begin{itemize}
 \item 元素 $b:P(\base)$，它位于构造子 $\base:\Sn^1$ 上方的纤维中，以及
-\item 一条从 $b$ 到 $b$、“位于构造子 $\lloop:\base=\base$ 之上”的路径。
+\item 一条从 $b$ 到 $b$、「位于构造子 $\lloop:\base=\base$ 之上」的路径。
 \end{itemize}
 注意，尽管 $\Sn^1$ 中有除了 $\lloop$ 之外的路径（如 $\refl{\base}$ 与 $\lloop\ct\lloop$），我们只需给出位于该构造子\emph{本身}之上的路径。
-这体现了 $\Sn^1$ 由其构造子“自由生成”的直觉。
+这体现了 $\Sn^1$ 由其构造子「自由生成」的直觉。
 
-问题在于：一条路径“位于另一条路径之上”到底是什么意思？
+问题在于：一条路径「位于另一条路径之上」到底是什么意思？
 它当然\emph{不是}简单地指一条路径 $b=b$，因为那只是纤维 $P(\base)$ 中的一条路径（拓扑上说，这是位于 $\base$ 处\emph{常值}路径之上的路径）。
 事实上我们已在 \cref{cha:basics} 回答过这个问题：在 \cref{lem:mapdep} 前的讨论中，我们得出：从 $u:P(x)$ 到 $v:P(y)$、位于 $p:x=y$ 之上的路径，可由路径 $\trans p u = v$ 来表示，而它位于纤维 $P(y)$ 中。
 本章会大量用到这种\define{依值路径}
@@ -183,7 +183,7 @@
 \begin{rmk}
 依值路径还有其他定义方式。
 例如，除了 $\trans p u = v$，也可考虑 $u = \trans{(\opp p)}{v}$。
-也可以把它看作更一般“异质相等”的特例，
+也可以把它看作更一般「异质相等」的特例，
 \index{heterogeneous equality}%
 \index{equality!heterogeneous}%
 或者直接把它定义为一个归纳类型族。
@@ -200,9 +200,9 @@
 与非依值情形一样，我们说定义 $f$，其方式是 $f(\base)\defeq b$ 且 $\apd f \lloop \defid \ell$。
 
 \begin{rmk}\label{rmk:varies-along}
-  在非形式地描述该归纳原理的应用时，我们把目标“对所有 $x:\Sn^1$ 证明 $P(x)$”拆成两个情形；对应地有时会用“当 $x$ 是 $\base$”与“当 $x$ 沿 $\lloop$ 变化”之类的说法来引入论证。
+  在非形式地描述该归纳原理的应用时，我们把目标「对所有 $x:\Sn^1$ 证明 $P(x)$」拆成两个情形；对应地有时会用「当 $x$ 是 $\base$」与「当 $x$ 沿 $\lloop$ 变化」之类的说法来引入论证。
   \index{vary along a path constructor}%
-  “沿路径变化”并无额外的特定数学定义；它只是用来提示证明中对应部分的开始。示例见 \cref{thm:S1-autohtpy}。
+  「沿路径变化」并无额外的特定数学定义；它只是用来提示证明中对应部分的开始。示例见 \cref{thm:S1-autohtpy}。
 \end{rmk}
 
 从拓扑上看，$\Sn^1$ 的归纳原理可视化如 \cref{fig:topS1ind}。
@@ -344,7 +344,7 @@
 
 \index{type!circle|)}%
 
-与 \cref{sec:htpy-inductive} 一样，我们可证明 \cref{thm:S1ump} 的结论等价于“存在一个带直谓计算规则的归纳原理”。
+与 \cref{sec:htpy-inductive} 一样，我们可证明 \cref{thm:S1ump} 的结论等价于「存在一个带直谓计算规则的归纳原理」。
 其他高阶归纳类型也满足与 \cref{thm:S1rec,thm:S1ump} 类似的引理；其证明我们一般留给读者。
 下面继续看更多例子。
 \section{区间}
@@ -391,7 +391,7 @@
   \end{alignat*}
   还需定义 $\apd{f}\seg$，其类型必须是 $\seg =_\seg^{\lam{x} x=_\interval\ione}\refl \ione$。
   按定义该类型即 $\trans\seg\seg=_{\ione=_\interval\ione}\refl\ione$，又等价于 $\rev\seg\ct\seg=\refl\ione$。
-  而该类型有一个规范元素：即“路径逆确为逆”的证明。
+  而该类型有一个规范元素：即「路径逆确为逆」的证明。
 \end{proof}
 
 不过，从类型论角度看，区间仍有一些有趣特征，这一点与经典同伦论中的拓扑区间类似。
@@ -473,7 +473,7 @@
   由泛等，\type 中的类型 $\Sn^1=\Sn^1$ 等价于 $\Sn^1$ 的自同构类型 $\eqv{\Sn^1}{\Sn^1}$，故只需证明 $\eqv{\Sn^1}{\Sn^1}$ 不是集合。
   \index{automorphism!of S1@of $\Sn^1$}%
   为此，只需证明其恒等类型 $\id[(\eqv{\Sn^1}{\Sn^1})]{\idfunc[\Sn^1]}{\idfunc[\Sn^1]}$ 不是纯命题。
-  由于“是等价”本身是纯命题，该类型等价于 $\id[(\Sn^1\to\Sn^1)]{\idfunc[\Sn^1]}{\idfunc[\Sn^1]}$。
+  由于「是等价」本身是纯命题，该类型等价于 $\id[(\Sn^1\to\Sn^1)]{\idfunc[\Sn^1]}{\idfunc[\Sn^1]}$。
   再由函数外延性，它等价于 $\prd{x:\Sn^1} (x=x)$，而我们在 \cref{thm:S1-autohtpy} 已见该类型含有两个不相等元素。
 \end{proof}
 
@@ -489,7 +489,7 @@
 \end{itemize}
 \index{recursion principle!for S2@for $\Sn^2$}%
 $\Sn^2$ 的递归原理不难陈述：给定 $B$ 及 $b:B$ 与 $s:\refl b = \refl b$，则有 $f:\Sn^2\to B$，满足 $f(\base)\jdeq b$ 且 $\aptwo f \surf = s$。
-这里“$\aptwo f \surf$”表示把 $f$ 的函子作用扩展到二维路径，其精确定义如下。
+这里「$\aptwo f \surf$」表示把 $f$ 的函子作用扩展到二维路径，其精确定义如下。
 
 \begin{lem}\label{thm:ap2}
   给定 $f:A\to B$、$x,y:A$、$p,q:x=y$ 以及 $r:p=q$，可得路径 $\aptwo f r : \ap f p = \ap f q$。
@@ -499,7 +499,7 @@ $\Sn^2$ 的递归原理不难陈述：给定 $B$ 及 $b:B$ 与 $s:\refl b = \ref
   此时定义 $\aptwo f {\refl p} \defeq \refl{\ap f p}$ 即可。
 \end{proof}
 
-为了陈述一般归纳原理，我们需要该引理的依值函数版本，而这又需要“依值二维路径”的概念。
+为了陈述一般归纳原理，我们需要该引理的依值函数版本，而这又需要「依值二维路径」的概念。
 与之前一样，这种对象有多种定义方式；其中一种是通过二维版传送给出。
 
 \begin{lem}\label{thm:transport2}
@@ -541,7 +541,7 @@ $n$-球面 $\Sn^n$ 定义为由下列数据生成的高阶归纳类型
 \item 一个点 $\base:\Sn^n$，以及
 \item 一个 $n$-环路 $\lloop_n : \Omega^n(\Sn^n,\base)$。
 \end{itemize}
-要为这种表示写出归纳原理，我们需要定义“依值 $n$-环路\indexdef{loop!dependent n-@dependent $n$-}”的概念，以及依值函数在 $n$-环路上的作用。
+要为这种表示写出归纳原理，我们需要定义「依值 $n$-环路\indexdef{loop!dependent n-@dependent $n$-}」的概念，以及依值函数在 $n$-环路上的作用。
 这部分留给读者（见 \cref{ex:nspheres}）；下一节我们将讨论另一种有时更易处理的球面定义方式。
 \section{悬挂}
 \label{sec:suspension}
@@ -556,7 +556,7 @@ $n$-球面 $\Sn^n$ 定义为由下列数据生成的高阶归纳类型
 \item 一个点 $\south:\susp A$，以及
 \item 一个函数 $\merid:A \to (\id[\susp A]\north\south)$。
 \end{itemize}
-这些名称意在提示一种“球体”图像：有一个北极点、一个南极点，以及一族由 $A$ 参数化的子午线
+这些名称意在提示一种「球体」图像：有一个北极点、一个南极点，以及一族由 $A$ 参数化的子午线
 \indexdef{pole}%
 \indexdef{meridian}%
 将两极连接起来。
@@ -749,10 +749,10 @@ $\susp A$ 的递归原理表明：给定类型 $B$ 以及
 \item 一个点 $b':P(b)$，
 \item 一条路径 $p' : \dpath P p {b'} {b'}$，
 \item 一条路径 $q' : \dpath P q {b'} {b'}$，以及
-\item 一条位于 $t$ 之上的 2-路径 $t'$，连接“复合”后的 $p'\ct q'$ 与 $q'\ct p'$。
+\item 一条位于 $t$ 之上的 2-路径 $t'$，连接「复合」后的 $p'\ct q'$ 与 $q'\ct p'$。
 \end{itemize}
 要使最后一项有意义，我们需要先定义依值路径的复合运算，不过这并不困难。
-随后归纳原理给出函数 $f:\prd{x:T^2} P(x)$，满足 $f(b)\jdeq b'$、$\apd f {p} = p'$、$\apd f {q} = q'$，以及类似“$\apdtwo f t = t'$”的条件。
+随后归纳原理给出函数 $f:\prd{x:T^2} P(x)$，满足 $f(b)\jdeq b'$、$\apd f {p} = p'$、$\apd f {q} = q'$，以及类似「$\apdtwo f t = t'$」的条件。
 然而按当前写法它并不良类型：首先，等式 $\apd f {p} = p'$ 与 $\apd f {q} = q'$ 不是判定等式；其次，$\apdfunc f$ 仅在同伦意义下保持路径连接。
 细节留给读者（见 \cref{ex:torus}）。
 
@@ -772,9 +772,9 @@ $\susp A$ 的递归原理表明：给定类型 $B$ 以及
 在拓扑中，人们通常说通过沿其 $(n-1)$ 维边界球粘附 $n$ 维圆盘来构造 CW 复形。
 \index{attaching map}%
 但还有另一种表述：粘入一个 $(n-1)$ 维球面的\emph{锥}\index{cone!of a sphere}。
-也就是说，可把一个圆盘\index{disc}看作由一个锥点（“轮毂”）和一族子午线
+也就是说，可把一个圆盘\index{disc}看作由一个锥点（「轮毂」）和一族子午线
 \index{meridian}%
-（“辐条”）组成，这些辐条连续地把该点连接到边界上的每个点，如 \cref{fig:hub-and-spokes} 所示。
+（「辐条」）组成，这些辐条连续地把该点连接到边界上的每个点，如 \cref{fig:hub-and-spokes} 所示。
 
 \begin{figure}
   \centering
@@ -866,7 +866,7 @@ $\susp A$ 的递归原理表明：给定类型 $B$ 以及
 
 \begin{rmk}
   \index{computation rule!propositional}%
-  还需注意，这种把高维路径“翻译”为 1-路径的方法，不保留这些路径的判定计算规则，但保留其命题计算规则。
+  还需注意，这种把高维路径「翻译」为 1-路径的方法，不保留这些路径的判定计算规则，但保留其命题计算规则。
 \end{rmk}
 
 \index{cell complex|)}%
@@ -890,7 +890,7 @@ $\susp A$ 的递归原理表明：给定类型 $B$ 以及
 由于我们的全部构造都同伦不变，所有余极限必然都是\emph{同伦余极限}；为简洁起见，下文省略这一形容词。
 
 本节讨论\emph{推出}，它也许是最简单且最有用的余极限之一。
-确实，人们期望所有有限余极限（在某个合适的同伦意义下的“有限”）都可由推出与有限余积构造。
+确实，人们期望所有有限余极限（在某个合适的同伦意义下的「有限」）都可由推出与有限余积构造。
 也可以直接用高阶归纳类型构造更一般的余极限，但这在技术上较繁琐，而且也并不完全令人满意，因为我们尚无一个良好的、完全一般的同伦相干图表概念。
 
 \indexsee{type!pushout of}{pushout}%
@@ -1023,7 +1023,7 @@ $\mathsf{s}(\composecocone{t}c_\sqcup)=t$。
 我们将在 \cref{cha:hlevels,cha:homotopy} 进一步讨论推出。
 
 \begin{rmk}
-  如 \cref{subsec:prop-trunc} 所述，记号 $\wedge$ 与 $\vee$（分别用于有基点空间的 smash 积与楔和）在逻辑中也常表示“与”和“或”。
+  如 \cref{subsec:prop-trunc} 所述，记号 $\wedge$ 与 $\vee$（分别用于有基点空间的 smash 积与楔和）在逻辑中也常表示「与」和「或」。
   由于同伦类型论中的类型既可能像空间也可能像直谓，技术上确有潜在冲突；但它们很少同时扮演这两种角色，通常可由上下文消歧。
   此外，smash 积与楔和只作用于\emph{有基点}空间，而唯一的有基点纯命题是 $\top\jdeq\unit$；并且无论 $\wedge$、$\vee$ 取哪种含义，都有 $\unit\wedge \unit = \unit$ 与 $\unit\vee\unit=\unit$。
 \end{rmk}
@@ -1033,7 +1033,7 @@ $\mathsf{s}(\composecocone{t}c_\sqcup)=t$。
 \begin{rmk}
   注意余极限一般不保持截断性。
   例如，$\Sn^0$ 与 \unit 都是集合，但 $\unit \leftarrow \Sn^0 \to \unit$ 的推出是 $\Sn^1$，后者不是集合。
-  因而若我们关心 $n$-类型范畴中的余极限（特别是集合范畴），就需要以某种方式对余极限做“截断”。
+  因而若我们关心 $n$-类型范畴中的余极限（特别是集合范畴），就需要以某种方式对余极限做「截断」。
   我们将在 \cref{sec:hittruncations,cha:hlevels,cha:set-math} 回到这一点。
 \end{rmk}
 
@@ -1052,7 +1052,7 @@ $\mathsf{s}(\composecocone{t}c_\sqcup)=t$。
 \item 对每个 $x,y:\brck A$，一条路径 $x=y$。
 \end{itemize}
 注意，第二个构造子按定义就是断言 $\brck A$ 是一个纯命题。
-因此，$\brck A$ 的定义可解释为：$\brck A$ 由一个函数 $A\to\brck A$ 与“它是纯命题”这一事实自由生成。
+因此，$\brck A$ 的定义可解释为：$\brck A$ 由一个函数 $A\to\brck A$ 与「它是纯命题」这一事实自由生成。
 
 这个高阶归纳定义的递归原理很容易写出：它说，给定任意类型 $B$ 及
 \begin{itemize}
@@ -1087,7 +1087,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 \item 一个函数 $\tprojf0 : A \to \trunc0 A$，以及
 \item 对每个 $x,y:\trunc0A$ 和每个 $p,q:x=y$，一条路径 $p=q$。
 \end{itemize}
-于是 $\trunc0A$ 由一个函数 $A\to \trunc0A$ 与“$\trunc0A$ 是集合”这一断言自由生成。
+于是 $\trunc0A$ 由一个函数 $A\to \trunc0A$ 与「$\trunc0A$ 是集合」这一断言自由生成。
 其自然归纳原理可表述为：给定 $B:\trunc0 A \to \type$ 及
 \begin{itemize}
 \item 一个函数 $g:\prd{a:A} B(\tproj0a)$，以及
@@ -1115,7 +1115,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
   \[ \eqvspaced{(\trunc0A\to B)}{(A\to B)}. \]
 \end{lem}
 \begin{proof}
-  在 $B$ 为常值族时，\cref{thm:trunc0-ind} 的特例给出从右到左的映射，它是从左到右“与 $\tprojf0$ 复合”函数的右逆。
+  在 $B$ 为常值族时，\cref{thm:trunc0-ind} 的特例给出从右到左的映射，它是从左到右「与 $\tprojf0$ 复合」函数的右逆。
   为证明它也是左逆，取 $h:\trunc0A\to B$，并将 \cref{thm:trunc0-ind} 应用于复合 $a\mapsto h(\tproj0a)$，定义 $h':\trunc0A\to B$。
   于是 $h'(\tproj0a)=h(\tproj0a)$。
 
@@ -1152,7 +1152,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 一般来说，直接处理像我们给出的 $\trunc0A$ 第二个构造子这样的情形较为棘手，因为其\emph{输入}不仅涉及被定义类型的元素，还涉及其中的路径。
 
 但这可以比较容易地绕开。
-回忆在 \cref{sec:bool-nat} 中我们提到：若一个归纳类型 $W$ 的构造子需要“无限多个参数”（类型为 $W$），可改为接受一个类型为 $\nat\to W$ 的单参数。
+回忆在 \cref{sec:bool-nat} 中我们提到：若一个归纳类型 $W$ 的构造子需要「无限多个参数」（类型为 $W$），可改为接受一个类型为 $\nat\to W$ 的单参数。
 这背后有一条一般原则：若构造子输入形式古怪，可使用一个辅助归纳类型（如 \nat）来参数化，从而把输入化为定义域为归纳类型的简单函数。
 
 对于 $0$-截断，我们可以考虑辅助\emph{高阶}归纳类型 $S$，它由两个点 $a,b:S$ 和两条路径 $p,q:a=b$ 生成。
@@ -1167,7 +1167,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 \index{truncation!set|)}%
 \index{truncation!n-truncation@$n$-truncation}%
 然而，我们当前对 $0$-截断的定义还有一个更严重的问题：它不易推广。
-若我们希望对所有 $n:\nat$ 统一描述“到 $n$-类型的 $n$-截断”定义方式，那么这种做法不可行，因为第二个构造子的参数个数会随 $n$ 增长。
+若我们希望对所有 $n:\nat$ 统一描述「到 $n$-类型的 $n$-截断」定义方式，那么这种做法不可行，因为第二个构造子的参数个数会随 $n$ 增长。
 因此在 \cref{sec:truncations} 中，我们将采用不同思路来构造这些截断，基于上面引入的类型 $S$ 与圆 $\Sn^1$ 等价这一观察。
 该构造将 $0$-截断作为特例，并满足 \cref{thm:trunc0-ind,thm:trunc0-lump} 的广义版本。
 
@@ -1190,8 +1190,8 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 \item $0$-截断构造子：对所有 $x,y:A/R$ 和 $r,s:x=y$，有 $r=s$。
 \end{itemize}
 我们有时把这个高阶归纳类型 $A/R$ 称为 $A$ 关于 $R$ 的\define{集合商}，以强调它按定义产出一个集合。
-（同伦理论中还有更一般的“商”概念，但大多超出本书范围。
-不过在 \cref{sec:rezk} 中，我们会考虑类型按一个 $1$-群胚取“商”，这是比集合商高一层的情形。）
+（同伦理论中还有更一般的「商」概念，但大多超出本书范围。
+不过在 \cref{sec:rezk} 中，我们会考虑类型按一个 $1$-群胚取「商」，这是比集合商高一层的情形。）
 
 \begin{rmk}\label{rmk:quotient-of-non-set}
   实际上，在集合商的定义及其多数性质中，并不需要 $A$ 本身是集合。
@@ -1248,7 +1248,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 
 按等价关系取商也可用其他方式构造。
 集合论做法是把等价类看作 $A$ 的幂集\index{power set}的一个子集。
-在类型论中我们也可模仿这种“impredicative”构造。
+在类型论中我们也可模仿这种「impredicative」构造。
 \index{impredicative!quotient}
 
 \begin{defn}
@@ -1381,7 +1381,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 %
 （即使在构造性语境下这也是良定义的，因为 \N 上关系 $\geq$ 是可判定的。）
 因此，非负整数可规范表示为 $(k, 0)$，非正整数可规范表示为 $(0, m)$，其中 $k,m:\N$。
-这种分情形给出下面关于整数的“归纳原理”，它将在 \cref{cha:homotopy} 中有用。
+这种分情形给出下面关于整数的「归纳原理」，它将在 \cref{cha:homotopy} 中有用。
 \index{natural numbers}%
 （照例，我们把自然数 $n$ 与对应非负整数同一，即与 $(n,0):\N\times\N$ 在 \Z 中的像同一。）
 \end{rmk}
@@ -1433,7 +1433,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
   f(\suc(n)) &\defid d_+(n,f(n))\\
   f(-\suc(n)) &\defid d_-(n,f(-n))
 \end{align*}
-这里使用 $\defid$ 而非 $\defeq$（就像我们处理高阶归纳类型路径构造子时那样），以表明 \cref{thm:sign-induction} 所蕴含的“计算”规则只是命题等式。
+这里使用 $\defid$ 而非 $\defeq$（就像我们处理高阶归纳类型路径构造子时那样），以表明 \cref{thm:sign-induction} 所蕴含的「计算」规则只是命题等式。
 例如，用这种方式可对任意整数 $n$ 定义环路的 $n$ 次连接。
 
 \begin{cor}\label{thm:looptothe}
@@ -1495,10 +1495,10 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 
 \begin{rmk}\label{rmk:infty-group}
 注意我们要求群是集合。
-我们也可考虑更一般的“$\infty$-群”%
+我们也可考虑更一般的「$\infty$-群」%
 \index{.infinity-group@$\infty$-group}
 概念，它不必是集合，但这会把讨论带离当前主题。
-按我们现在的定义，预期得到的“群论”会与集合论数学中的群论相似（但须注意：除非假设 \LEM{}，它将是“构造性”群论）。\index{mathematics!constructive}
+按我们现在的定义，预期得到的「群论」会与集合论数学中的群论相似（但须注意：除非假设 \LEM{}，它将是「构造性」群论）。\index{mathematics!constructive}
 \end{rmk}
 
 \begin{eg}
@@ -1509,7 +1509,7 @@ $\brck A$ 也有归纳原理：给定任意 $B:\brck A \to \type$ 以及
 
 \begin{eg}\label{thm:homotopy-groups}
   我们在 \cref{sec:equality} 中实际上已观察到：若 $(A,a)$ 是带点类型，则其环路空间\index{loop space} $\Omega(A,a)\defeq (\id[A]aa)$ 具有群的全部结构，只是一般并非集合。
-  它应当是 \cref{rmk:infty-group} 所说意义下的“$\infty$-群”，但我们也可通过截断把它变成一个群。
+  它应当是 \cref{rmk:infty-group} 所说意义下的「$\infty$-群」，但我们也可通过截断把它变成一个群。
   具体地，我们定义 $A$ 在基点 $a:A$ 处的\define{基本群}
   \indexsee{group!fundamental}{fundamental group}%
   \indexdef{fundamental!group}%
@@ -1618,7 +1618,7 @@ $\lst A$ 上的幺半群运算是列表连接，按递归定义为
 值得退一步看看我们刚做了什么。
 我们在\emph{没有}给出自由群显式构造的情况下，证明了任意集合上的自由群存在。
 本质上我们所做的几乎只是写下它应满足的泛性质。
-在集合论里，我们可借助伴随函子定理\index{adjoint!functor theorem}之类“黑箱”得到类似结论；而类型论把这类构造直接内置到数学基础中。
+在集合论里，我们可借助伴随函子定理\index{adjoint!functor theorem}之类「黑箱」得到类似结论；而类型论把这类构造直接内置到数学基础中。
 
 当然，给出自由代数结构的具体描述有时也有用。
 对自由群而言，我们可借助商给出一个。
@@ -1724,7 +1724,7 @@ $H*K$，即群范畴中的余积。
 \index{presentation!of a group}%
 注意由\emph{表示}定义的群可视为余极限的特例。
 设给定集合（更一般可为类型）$A$，以及一对函数 $R\rightrightarrows \freegroup{A}$。
-我们把 $R$ 看作“关系”类型，这两个函数给每条关系指定其所要等同的两个字。
+我们把 $R$ 看作「关系」类型，这两个函数给每条关系指定其所要等同的两个字。
 例如在表示 $\langle a \mid a^2 = e \rangle$ 中，可取 $A\defeq \unit$ 且 $R\defeq \unit$，两条态射 $R\rightrightarrows \freegroup{A}$ 分别选出列表 $(a,a)$ 与空列表 $\nil$。
 由自由群的泛性质，得到一对群同态 $\freegroup{R} \rightrightarrows \freegroup{A}$。
 它们在群范畴中的余等化子（构造方式与推出相同）就是该\emph{表示}所定义的群。
@@ -1733,11 +1733,11 @@ $H*K$，即群范畴中的余积。
 
 注意，这些构造只适用于\emph{代数}理论，\index{theory!algebraic} 即其公理是关于给定符号\index{signature!of an algebraic theory}中的变量、常元、运算所写的（全称量化）方程。
 它们也可修改后适用于所谓\emph{本质代数理论}：\index{theory!essentially algebraic} 其运算在由先前运算间等式指定的定义域上部分定义。
-例如它们不适用于域论：其中“取逆”运算在由先前运算间\emph{远离关系} $\#$ 所指定的定义域 $\setof{x | x \mathrel{\#} 0}$ 上部分定义，见 \cref{RD-inverse-apart-0}。
+例如它们不适用于域论：其中「取逆」运算在由先前运算间\emph{远离关系} $\#$ 所指定的定义域 $\setof{x | x \mathrel{\#} 0}$ 上部分定义，见 \cref{RD-inverse-apart-0}。
 确实，众所周知域范畴没有始对象。
 \index{initial!field}%
 
-另一方面，这些构造同样适用于\emph{无穷元}\index{infinitary!algebraic theory}代数理论，即其“运算”可接受无限多个输入。
+另一方面，这些构造同样适用于\emph{无穷元}\index{infinitary!algebraic theory}代数理论，即其「运算」可接受无限多个输入。
 在这种情形下，若不假设选择公理，自由代数或代数余极限未必能表示为简单商。
 这意味着高阶归纳类型显著增强了构造性类型论（未必体现在证明论强度上，而体现在实践能力上）；在某些方面它们甚至强于 Zermelo--Fraenkel\index{set theory!Zermelo--Fraenkel} 集合论（不含选择）~\cite{blass:freealg}。
 % We will see an example of this in \cref{sec:ordinals}.
@@ -1780,8 +1780,8 @@ $H*K$，即群范畴中的余积。
 我们称其为\define{展平引理}：
 \indexdef{flattening lemma}%
 \indexdef{lemma!flattening}%
-它说，如果 $P:W\to\UU$ 如上递归定义，则其总空间 $\sm{x:W} P(x)$ 与一个“展平后的”高阶归纳类型等价；该类型的构造子可由 $W$ 的构造子与 $P$ 的定义推导得到。
-（从范畴论观点看，$\sm{x:W} P(x)$ 是 $P$ 的“Grothendieck\index{Grothendieck construction} 构造”，而展平引理把其泛性质表达为一个“lax\index{lax colimit} 余极限”。由于同伦类型论中的类型（如 $W$）在范畴上对应 $\infty$-群胚（因为所有路径可逆），在这里 lax 余极限与 pseudo 余极限是一致的。）
+它说，如果 $P:W\to\UU$ 如上递归定义，则其总空间 $\sm{x:W} P(x)$ 与一个「展平后的」高阶归纳类型等价；该类型的构造子可由 $W$ 的构造子与 $P$ 的定义推导得到。
+（从范畴论观点看，$\sm{x:W} P(x)$ 是 $P$ 的「Grothendieck\index{Grothendieck construction} 构造」，而展平引理把其泛性质表达为一个「lax\index{lax colimit} 余极限」。由于同伦类型论中的类型（如 $W$）在范畴上对应 $\infty$-群胚（因为所有路径可逆），在这里 lax 余极限与 pseudo 余极限是一致的。）
 
 我们在此证明展平引理的一个一般情形，它直接推出许多特例，也指示了证明其他情形的方法。
 设 $A,B:\type$ 与 $f,g:B\to{}A$，并令高阶归纳类型 $W$ 由下列构造子生成：
@@ -1824,14 +1824,14 @@ $H*K$，即群范畴中的余积。
 \end{lem}
 
 \index{universal!property!of dependent pair type}%
-如上所述，这个等价可视为表达 $\sm{x:W} P(x)$ 作为 $P$ 在 $W$ 上的一个“lax\index{lax colimit} 余极限”的泛性质。
+如上所述，这个等价可视为表达 $\sm{x:W} P(x)$ 作为 $P$ 在 $W$ 上的一个「lax\index{lax colimit} 余极限」的泛性质。
 它也可视为余极限\emph{稳定性与下降}性质的一部分，而这刻画了高阶拓扑斯。%
 \index{.infinity1-topos@$(\infty,1)$-topos}%
 \index{stability!and descent}%
 
 \cref{thm:flattening} 的证明占据本节余下部分。
 它有些技术性，初读时可以跳过。
-但它也是“证据相关数学”的一个好例子，
+但它也是「证据相关数学」的一个好例子，
 \index{mathematics!proof-relevant}%
 因此我们建议在二读时仔细看。
 
@@ -2024,12 +2024,12 @@ $H*K$，即群范畴中的余积。
   \[\ap k{\ap h{\ppt(b,y)}} = \ap k{\ppt'(b,y)} = \ppt(b,y) \]
 
   另一方面，需要证明任意 $z:\sm{w:W}P(w)$ 都满足 $h(k(z))=z$。
-  这本质上完全相同：对“$\sm{w:W}P(w)$ 上归纳”使用 \cref{thm:flattening-rect}，并用同样的计算规则即可。
+  这本质上完全相同：对「$\sm{w:W}P(w)$ 上归纳」使用 \cref{thm:flattening-rect}，并用同样的计算规则即可。
 \end{proof}
 \section{高阶归纳定义的一般语法}
 \label{sec:naturality}
 
-在 \cref{sec:strictly-positive} 中，我们讨论了一个候选“归纳定义”何时可接受，即其构造子中该类型的所有归纳出现都必须是“严格正”的。\index{strict!positivity}
+在 \cref{sec:strictly-positive} 中，我们讨论了一个候选「归纳定义」何时可接受，即其构造子中该类型的所有归纳出现都必须是「严格正」的。\index{strict!positivity}
 本节我们讨论\emph{高阶}归纳定义还需要满足的额外条件。
 为高阶归纳定义给出一般性的语法刻画仍是当前研究课题，迄今提出的方案都带有一定技术性；因此我们只给出总体描述，而不给出精确定义。
 幸运的是，那些边角情形在实践中几乎不会出现。
@@ -2048,7 +2048,7 @@ $H*K$，即群范畴中的余积。
 为使这点有意义，我们要求高阶归纳类型的构造子按\emph{顺序}给出：每个构造子的源、靶表达式 $u,v$ 可以引用先前构造子，但不能引用后续构造子。
 （当然，实践中任何归纳定义的构造子都会以某种顺序写下；但对普通归纳类型，这个顺序无关紧要。）
 
-注意这个顺序不一定是“维度”顺序：原则上，一个一维路径构造子可以引用一个二维构造子，因此需要写在其后。
+注意这个顺序不一定是「维度」顺序：原则上，一个一维路径构造子可以引用一个二维构造子，因此需要写在其后。
 不过我们并未给零维构造子（点构造子）提供引用先前构造子的方式，所以它们都放在最前面即可。
 若再用 hub-and-spoke 构造（\cref{sec:hubs-spokes}）把所有构造子化到点与 $1$-路径，则可假设所有点构造子先写，再写所有 $1$-路径构造子，但 $1$-路径构造子之间的顺序仍然重要。
 
@@ -2083,7 +2083,7 @@ $H*K$，即群范畴中的余积。
 
 自然性的直觉只能粗略指示高阶归纳定义何时可接受。
 即便在本书中可以给出可接受形式的精确定义，它也很可能很快过时，因为理论扩展仍在持续探索。
-例如，\cref{sec:circle} 中提到的用“依值 $n$-环路\index{loop!dependent n-@dependent $n$-}”表述 $n$-球，以及 \cref{cha:real-numbers} 中用到的“高阶归纳-递归定义”，都是本书写作期间出现的新进展。
+例如，\cref{sec:circle} 中提到的用「依值 $n$-环路\index{loop!dependent n-@dependent $n$-}」表述 $n$-球，以及 \cref{cha:real-numbers} 中用到的「高阶归纳-递归定义」，都是本书写作期间出现的新进展。
 我们鼓励读者谨慎实验。
 
 
@@ -2095,7 +2095,7 @@ $H*K$，即群范畴中的余积。
 
 关于高阶归纳类型语法及其在高阶范畴模型中语义的一般讨论，可见~\cite{ls:hits}。
 与普通归纳类型一样，高阶归纳类型的模型可通过超限迭代过程构造；一句口号是：普通归纳类型描述\emph{自由} monad，而高阶归纳类型描述 monad 的\emph{表示}。\index{monad}
-引入路径构造子还牵涉模型范畴理论中的一个等价：即“右同伦”（用路径空间定义）与“左同伦”（用柱对象定义）之间的等价。该等价一般仅在同伦意义下成立，这从语义上解释了为何路径构造子更偏好命题计算规则。
+引入路径构造子还牵涉模型范畴理论中的一个等价：即「右同伦」（用路径空间定义）与「左同伦」（用柱对象定义）之间的等价。该等价一般仅在同伦意义下成立，这从语义上解释了为何路径构造子更偏好命题计算规则。
 
 这种偏好还有另一个（暂时的）原因：现有计算机实现的局限。
 \Coq 与 \Agda 这类证明助手\index{proof!assistant}内置了普通归纳类型，但尚未内置高阶归纳类型。
@@ -2104,7 +2104,7 @@ $H*K$，即群范畴中的余积。
 
 \cref{sec:circle,sec:suspension} 中通过环路空间与悬挂给出高阶球面的类型论描述，主要归功于 Brunerie 与 Licata；Hou 给出了使用 $n$ 维路径\index{path!n-@$n$-}的另一种描述的类型论版本。
 用 hubs and spokes 把高阶路径化约为一维路径（\cref{sec:hubs-spokes}）是 Lumsdaine 与 Shulman 的工作。
-把截断描述为高阶归纳类型是 Lumsdaine 的工作；$(-1)$-截断与~\cite{ab:bracket-types} 的“bracket types”密切相关。
+把截断描述为高阶归纳类型是 Lumsdaine 的工作；$(-1)$-截断与~\cite{ab:bracket-types} 的「bracket types」密切相关。
 展平引理最早由 Brunerie 在一般层面提出。
 
 \index{set-quotient}
@@ -2146,7 +2146,7 @@ $H*K$，即群范畴中的余积。
 
 \begin{ex}\label{ex:monoid-eq-prop}
   证明：若 $G$ 是幺半群且 $x:G$，则 $\sm{y:G}((x\cdot y = e) \times (y\cdot x =e))$ 是纯命题。
-  结合唯一选择原理（\cref{cor:UC}）推出：把群定义为“一个幺半群，且对每个 $x:G$，仅仅存在某个 $y:G$ 使得 $x\cdot y = e$ 且 $y\cdot x=e$”，与通常定义等价。
+  结合唯一选择原理（\cref{cor:UC}）推出：把群定义为「一个幺半群，且对每个 $x:G$，仅仅存在某个 $y:G$ 使得 $x\cdot y = e$ 且 $y\cdot x=e$」，与通常定义等价。
 \end{ex}
 
 \begin{ex}\label{ex:free-monoid}

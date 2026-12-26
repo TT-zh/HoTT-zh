@@ -9,7 +9,7 @@
 
 \index{type!inductive|(}%
 \index{generation!of a type, inductive|(}
-一个\emph{归纳类型} $X$ 可以直观地理解为：由一组有限个\emph{构造子}“自由生成”的类型；每个构造子都是一个以 $X$ 为陪域的函数（参数个数可不同）。
+一个\emph{归纳类型} $X$ 可以直观地理解为：由一组有限个\emph{构造子}「自由生成」的类型；每个构造子都是一个以 $X$ 为陪域的函数（参数个数可不同）。
 这也包括零参数函数，而零参数函数就是 $X$ 的元素。
 
 在描述某个具体归纳类型时，我们用项目符号列出其构造子。
@@ -52,7 +52,7 @@
 也就是说，归纳类型的元素恰好是从无到有、反复应用构造子所能得到的对象。
 （我们将在 \cref{sec:identity-systems,cha:hits} 看到，对更一般的归纳定义，这一观念需要略作修正；但目前这已足够。）
 例如，对 \bool 而言，我们预期它的元素只有 $\bfalse$ 与 $\btrue$。
-类似地，对 \nat 而言，我们预期每个元素要么是 $0$，要么是对某个“先前构造出的”自然数应用 $\suc$ 得到。
+类似地，对 \nat 而言，我们预期每个元素要么是 $0$，要么是对某个「先前构造出的」自然数应用 $\suc$ 得到。
 
 \index{induction principle}%
 不过，与其直接陈述此类性质，我们更常通过\emph{归纳原理}来表达它们；归纳原理也称\emph{（依值）消去规则}。
@@ -91,7 +91,7 @@ $e_z : E(0)$ 与 $e_s : \prd{n : \nat} E(n) \to E(\suc(n))$。
 当 $x$ 是另一个自然数 $n$ 的后继\index{successor} 时，结果由递推数据 $e_s$ 作用在特定前驱\index{predecessor} $n$ 及递归调用值 $\ind\nat(E,e_z,e_s,n)$ 上得到。
 
 以上所有例子的归纳原理都具有这种家族相似性。
-在 \cref{sec:strictly-positive} 中，我们将讨论“归纳定义”的一般概念及其对应\emph{归纳原理}如何导出；在此之前，先考察归纳定义之间的一些共性。
+在 \cref{sec:strictly-positive} 中，我们将讨论「归纳定义」的一般概念及其对应\emph{归纳原理}如何导出；在此之前，先考察归纳定义之间的一些共性。
 
 \index{recursion principle}%
 例如，我们在 \cref{cha:typetheory} 的每个情形里都提到：可由归纳原理导出\emph{递归原理}，其陪域是简单类型（而非类型族）。
@@ -145,7 +145,7 @@ $e_z : E(0)$ 与 $e_s : \prd{n : \nat} E(n) \to E(\suc(n))$。
 \label{sec:appetizer-univalence}
 
 \index{uniqueness!of identity types}%
-我们把“自然数”定义为某个特定类型 \nat，并配有特定归纳生成元 $0$ 和 $\suc$。
+我们把「自然数」定义为某个特定类型 \nat，并配有特定归纳生成元 $0$ 和 $\suc$。
 然而，根据上一节所述类型论中的归纳定义一般原理，并没有任何东西阻止我们以完全相同的方式再定义\emph{另一个}类型。
 \index{natural numbers!isomorphic definition of}
 也就是说，设 $\natp$ 是由如下构造子生成的归纳类型：
@@ -154,7 +154,7 @@ $e_z : E(0)$ 与 $e_s : \prd{n : \nat} E(n) \to E(\suc(n))$。
 \item $\sucp:\natp\to\natp$.
 \end{itemize}
 那么 $\natp$ 将具有与 \nat 形式相同的归纳原理和递归原理。
-当要为所有这些“新”自然数证明命题 $E : \natp \to \type$ 时，只需给出证明 $e_z : E(\zerop)$ 与 \narrowequation{e_s : \prd{n : \natp} E(n) \to E(\sucp(n)).}
+当要为所有这些「新」自然数证明命题 $E : \natp \to \type$ 时，只需给出证明 $e_z : E(\zerop)$ 与 \narrowequation{e_s : \prd{n : \natp} E(n) \to E(\sucp(n)).}
 并且函数 $\rec\natp(E,e_z,e_s) : \prd{n:\natp} E(n)$ 满足如下计算规则：
 \begin{itemize}
 \item $\rec\natp(E,e_z,e_s,\zerop) \jdeq e_z$,
@@ -162,21 +162,21 @@ $e_z : E(0)$ 与 $e_s : \prd{n : \nat} E(n) \to E(\suc(n))$。
 \end{itemize}
 但 \nat 与 $\natp$ 之间到底是什么关系？
 
-这并非纯学术问题，因为许多地方都能找到“看起来像”自然数的结构。
+这并非纯学术问题，因为许多地方都能找到「看起来像」自然数的结构。
 \index{type!of lists}%
 例如，我们可以把自然数与一元类型上的列表（这也许是最古老的出现形式，可见于洞穴壁画\index{caves, walls of}）、与非负整数、与有理数和实数的某些子集等相互对应。
-从编程\index{programming} 视角看，我们这里自然数的“一元”表示效率很低，因此有时更希望改用二进制表示。
-我们希望能够把这些“自然数”的不同版本彼此认同，以便把构造与结果从一个版本迁移到另一个版本。
+从编程\index{programming} 视角看，我们这里自然数的「一元」表示效率很低，因此有时更希望改用二进制表示。
+我们希望能够把这些「自然数」的不同版本彼此认同，以便把构造与结果从一个版本迁移到另一个版本。
 
 当然，若两个自然数版本满足相同的归纳原理，它们就具有相同的诱导结构。
 例如，回忆函数 $\dbl$（定义见 \cref{sec:inductive-types}）。一个对应于新自然数的类似函数
-可通过“复制并加撇”直接定义：
+可通过「复制并加撇」直接定义：
 \[ \dblp \defeq \rec\natp(\natp, \; \zerop, \;  \lamu{n:\natp}{m:\natp} \sucp(\sucp(m))). \]
 这虽然简单，却有明显缺点：会导致重复大量滋生。
 不仅函数要重复，所有引理及其证明也要重复。例如，
-像 $\prd{n : \nat} \dbl(\suc(n))=\suc(\suc(\dbl(n)))$ 这样简单的结论，及其归纳证明，也都得“加撇”再做一遍。
+像 $\prd{n : \nat} \dbl(\suc(n))=\suc(\suc(\dbl(n)))$ 这样简单的结论，及其归纳证明，也都得「加撇」再做一遍。
 
-在传统数学中，人们通常直接宣称 \nat 与 $\natp$ 显然“相同”，需要时可互相替代。
+在传统数学中，人们通常直接宣称 \nat 与 $\natp$ 显然「相同」，需要时可互相替代。
 这通常没问题，但也把不少细节藏到了地毯下，从而拉大了非形式数学与其精确定义之间的差距。
 在同伦类型论中，我们可以做得更好。
 
@@ -187,14 +187,14 @@ $e_z : E(0)$ 与 $e_s : \prd{n : \nat} E(n) \to E(\suc(n))$。
 \item $g \defeq \rec\natp(\nat, \; 0, \;  \lamu{n:\natp} \suc)
        : \natp \to\nat$.
 \end{itemize}
-由于 $g$ 与 $f$ 的复合满足与 \nat 上恒等函数相同的递推式，由 \cref{thm:nat-uniq} 可得 $\prd{n : \nat} \id{g(f(n))}{n}$；同一定理的“加撇”版本给出 $\prd{n : \natp} \id{f(g(n))}{n}$。
+由于 $g$ 与 $f$ 的复合满足与 \nat 上恒等函数相同的递推式，由 \cref{thm:nat-uniq} 可得 $\prd{n : \nat} \id{g(f(n))}{n}$；同一定理的「加撇」版本给出 $\prd{n : \natp} \id{f(g(n))}{n}$。
 因此，$f$ 与 $g$ 互为拟逆，从而有 $\eqv{\nat}{\natp}$。
 现在我们可以沿此等价把 \nat 上的函数直接迁移到 $\natp$ 上（反之亦然），例如
 \[ \dblp \defeq \lamu{n:\natp} f(\dbl(g(n))). \]
 容易练习可证，这个版本的 $\dblp$ 与先前版本相等。
 
-当然，这并不令人惊讶；这种同构正是数学家心中“把 \nat 与 $\natp$ 视为同一对象”的方式。
-然而，跨同构进行“迁移”的机制取决于被迁移的对象；它并不总像用 $f$ 与 $g$ 对单个函数做前后复合那样简单。
+当然，这并不令人惊讶；这种同构正是数学家心中「把 \nat 与 $\natp$ 视为同一对象」的方式。
+然而，跨同构进行「迁移」的机制取决于被迁移的对象；它并不总像用 $f$ 与 $g$ 对单个函数做前后复合那样简单。
 例如，考虑如下简单引理：
 \[\prd{n : \natp} \dblp(\sucp(n))=\sucp(\sucp(\dblp(n))).\]
 把合适的 $f$ 与 $g$ 插进去，只比直接对 $n:\natp$ 再做一遍归纳证明稍微轻松一点。
@@ -250,14 +250,14 @@ $\lst\unit$ 的归纳原理说：对任意 $E:\lst\unit\to\type$，若给定递�
 本书不讨论这种归约（而且对实践中使用类型论的数学家而言，这也并不关键），不过我们会花一点时间讨论一个此前尚未遇到的基础特例。
 这就是 Martin-L{\"o}f 的\emph{$\w$-类型}，也称\emph{良基树}类型。
 \index{tree, well-founded}%
-$\w$-类型推广了自然数、列表与二叉树等类型；它足够一般，能够封装\emph{任何}归纳类型中的“递归”方面。
+$\w$-类型推广了自然数、列表与二叉树等类型；它足够一般，能够封装\emph{任何}归纳类型中的「递归」方面。
 
 一个具体的 $\w$-类型由两个参数给定：$A : \type$ 与 $B : A \to \type$，相应得到的 $\w$-类型记作 $\wtype{a:A} B(a)$。
-类型 $A$ 表示\emph{标号}的类型，即用于 $\wtype{a :A} B(a)$ 的标号类型，这些标号起到构造子的作用（不过我们把“构造子”一词保留给归纳定义中实际出现的函数）。例如，把自然数定义成一个 $\w$-类型时，%
+类型 $A$ 表示\emph{标号}的类型，即用于 $\wtype{a :A} B(a)$ 的标号类型，这些标号起到构造子的作用（不过我们把「构造子」一词保留给归纳定义中实际出现的函数）。例如，把自然数定义成一个 $\w$-类型时，%
 \index{natural numbers!encoded as a W-type@encoded as a $\w$-type}
 类型 $A$ 就是类型 $\bool$，它由两个元素 $\bfalse$ 与 $\btrue$ 居留，因为构造一个自然数恰有两种方式: 要么是零，要么是另一个自然数的后继。
 
-类型族 $B : A \to \type$ 用来记录标号的元数\index{arity}：给定标号 $a : A$，它会接收一族按 $B(a)$ 索引的归纳参数。因此我们可以把它理解为标号 $a$ 具有“$B(a)$ 个”参数。这些参数由函数 $f : B(a) \to \wtype{a :A} B(a)$ 表示，含义是对任意 $b : B(a)$，$f(b)$ 就是标号 $a$ 的第 $b$ 个参数。于是 $\w$-类型 $\wtype{a :A} B(a)$ 可看作良基树类型：结点由 $A$ 的元素标号，且每个标号为 $a : A$ 的结点有 $B(a)$ 条分支。
+类型族 $B : A \to \type$ 用来记录标号的元数\index{arity}：给定标号 $a : A$，它会接收一族按 $B(a)$ 索引的归纳参数。因此我们可以把它理解为标号 $a$ 具有「$B(a)$ 个」参数。这些参数由函数 $f : B(a) \to \wtype{a :A} B(a)$ 表示，含义是对任意 $b : B(a)$，$f(b)$ 就是标号 $a$ 的第 $b$ 个参数。于是 $\w$-类型 $\wtype{a :A} B(a)$ 可看作良基树类型：结点由 $A$ 的元素标号，且每个标号为 $a : A$ 的结点有 $B(a)$ 条分支。
 
 在自然数情形中，标号 $\bfalse$ 的元数为 0，因为它构造常量零\index{zero}；标号 $\btrue$ 的元数为 1，因为它构造其参数的后继\index{successor}。我们可以在 $\bool$ 上做简单消去，定义函数 $\rec\bool(\bbU,\emptyt,\unit)$ 到一个类型宇宙；该函数返回空类型 $\emptyt$（对应 $\bfalse$）以及单位\index{type!unit}类型 $\unit$（对应 $\btrue$）。因此可定义
 \symlabel{natw}
@@ -374,9 +374,9 @@ $\w$-类型证明一个唯一性定理：
 \indexsee{initial!algebra characterization of inductive types}{homotopy-initial}%
 
 如前所述，归纳类型也具有一个范畴论的泛性质。
-它们是\emph{同伦初始代数}：由给定构造子所确定的“代数”范畴中的初始对象（直到相干同伦）。
+它们是\emph{同伦初始代数}：由给定构造子所确定的「代数」范畴中的初始对象（直到相干同伦）。
 作为一个简单例子，考虑自然数。
-这里合适的“代数”是一个类型，并配备与 $\nat$ 的构造子赋予它的相同结构。
+这里合适的「代数」是一个类型，并配备与 $\nat$ 的构造子赋予它的相同结构。
 
 \index{natural numbers!as homotopy-initial algebra}
 \begin{defn}\label{defn:nalg}
@@ -419,7 +419,7 @@ $\w$-类型证明一个唯一性定理：
 \end{equation*}
 \end{defn}
 
-当 h-初始代数存在时，它们是唯一的：不仅像通常范畴论中那样“同构意义下唯一”，而且由泛等公理可得“相等意义下唯一”。
+当 h-初始代数存在时，它们是唯一的：不仅像通常范畴论中那样「同构意义下唯一」，而且由泛等公理可得「相等意义下唯一」。
 
 \begin{thm}
   任意两个 h-初始 $\nat$-代数都相等。
@@ -430,7 +430,7 @@ $\w$-类型证明一个唯一性定理：
   则 $\nhom(I,J)$ 可缩，因而有居留元，取其中一个 $\nat$-同态 $f:I\to J$；同理得到一个 $\nat$-同态 $g:J\to I$。
   现在复合 $g\circ f$ 是从 $I$ 到 $I$ 的 $\nat$-同态，$\idfunc[I]$ 也是；但 $\nhom(I,I)$ 可缩，所以 $g\circ f = \idfunc[I]$。
   同理，$f\circ g = \idfunc[J]$。
-  因而 $\eqv IJ$，于是 $I=J$。又因为“可缩”是纯命题且依值乘积保持纯命题，故“h-初始”本身也是纯命题。于是 $I$（或 $J$）是 h-初始的任意两个证明必相等，证毕。
+  因而 $\eqv IJ$，于是 $I=J$。又因为「可缩」是纯命题且依值乘积保持纯命题，故「h-初始」本身也是纯命题。于是 $I$（或 $J$）是 h-初始的任意两个证明必相等，证毕。
 \end{proof}
 
 现在我们得到下述定理。
@@ -585,7 +585,7 @@ $\w$-消去构造出来，从而保证所需恒等
 同样地，当参与比较的类型中有一个（或两个）仅是同伦归纳类型时，我们仍可能想应用 \cref{sec:appetizer-univalence} 的唯一性论证，例如用来证明将 $\nat$ 编码为 $\w$-类型得到的类型与通常的 $\nat$ 等价。
 
 此外，同伦归纳类型这一概念现在是类型论内部的。
-例如，这意味着我们可以形成“所有自然数对象”的类型并对其作出断言。
+例如，这意味着我们可以形成「所有自然数对象」的类型并对其作出断言。
 在 $\w$-类型情形下，我们可以把一个同伦 $\w$-类型 $\wtype{x:A} B(x)$ 刻画为：任意一个配备上确界函数以及满足适当（命题性）计算规则的归纳原理的类型：
 \begin{multline*}
 \w_d(A,B) \defeq \sm{W : \type}
@@ -605,7 +605,7 @@ $\w$-消去构造出来，从而保证所需恒等
   对任意 $A : \type$ 与 $B : A \to \type$，类型 $\w_d(A,B)$ 是一个纯命题。
 \end{thm}
 
-事实表明，还可用“递归原理 + 某些\emph{唯一性}与\emph{相干性}定律”来等价刻画 $\w$-类型。先给出递归原理：
+事实表明，还可用「递归原理 + 某些\emph{唯一性}与\emph{相干性}定律」来等价刻画 $\w$-类型。先给出递归原理：
 %
 \begin{itemize}
 \item 当从 $\w$-类型 $\wtypeh{x:A} B(x)$ 构造到类型 $C$ 的函数时，只需给出它在 $\supp(a,f)$ 处的取值，并假设我们已知所有 $b : B(a)$ 上 $f(b)$ 的取值。
@@ -747,27 +747,27 @@ p_{\, * \,}( ( \proj2 \circ  f)   w )   : C(w)
 
 到目前为止，我们只讨论了某些特定的归纳类型：$\emptyt$、$\unit$、$\bool$、$\nat$、余积、乘积、$\Sigma$-类型、$\w$-类型等等。
 然而，类型论的一个重要方面在于能够定义\emph{新的}归纳类型，而不是只受限于某个固定清单。
-但要做到这一点，我们需要知道什么样的“归纳定义”才是有效或合理的。
+但要做到这一点，我们需要知道什么样的「归纳定义」才是有效或合理的。
 
-为了看出并非所有“看起来像归纳定义”的东西都有意义，考虑类型 $C$ 的如下“构造子”：
+为了看出并非所有「看起来像归纳定义」的东西都有意义，考虑类型 $C$ 的如下「构造子」：
 \begin{itemize}
 \item $g:(C\to \nat) \to C$.
 \end{itemize}
 这种类型 $C$ 的递归原理理应表明：给定一个类型 $P$，要构造函数 $f:C\to P$，只需考虑输入 $c:C$ 为某个 $\alpha:C\to\nat$ 的形式 $g(\alpha)$ 的情形。
-此外，我们还期望能够以某种方式使用“递归数据”，即将 $f$ 作用到 $\alpha$ 上的结果。
-但如何“将 $f$ 作用到 $\alpha$ 上”并不清楚，因为二者都是以 $C$ 为定义域的函数。
+此外，我们还期望能够以某种方式使用「递归数据」，即将 $f$ 作用到 $\alpha$ 上的结果。
+但如何「将 $f$ 作用到 $\alpha$ 上」并不清楚，因为二者都是以 $C$ 为定义域的函数。
 
-我们可以先不加论证地假设存在某种把 $f$ 作用到 $\alpha$ 上并得到函数 $P\to\nat$ 的方法，据此写下 $C$ 的一个“递归原理”。
+我们可以先不加论证地假设存在某种把 $f$ 作用到 $\alpha$ 上并得到函数 $P\to\nat$ 的方法，据此写下 $C$ 的一个「递归原理」。
 那么递归规则的输入会要求给定一个类型 $P$，以及一个函数
 \begin{equation}
   h:(C\to\nat) \to (P\to\nat) \to P\label{eq:fake-recursor}
 \end{equation}
-其中 $h$ 的两个参数分别是 $\alpha$ 和“把 $f$ 作用到 $\alpha$ 上所得的结果”。
+其中 $h$ 的两个参数分别是 $\alpha$ 和「把 $f$ 作用到 $\alpha$ 上所得的结果」。
 然而，所得函数 $f:C\to P$ 的计算规则应当是什么？
-参考其他计算规则，我们会期望类似“对 $\alpha:C\to\nat$，有 $f(g(\alpha)) \jdeq h(\alpha,f(\alpha))$”，但如前所见，“$f(\alpha)$”并无意义。
+参考其他计算规则，我们会期望类似「对 $\alpha:C\to\nat$，有 $f(g(\alpha)) \jdeq h(\alpha,f(\alpha))$」，但如前所见，「$f(\alpha)$」并无意义。
 而 $C$ 的归纳原理问题更大；我们甚至不清楚该如何写出其前提。
 
-另一方面，我们也可以给 $C$ 写下另一个“递归原理”：忽略 $\alpha$ 的定义域中 $C$ 的“递归”出现，把它仅仅视为一个自然数族的索引类型。
+另一方面，我们也可以给 $C$ 写下另一个「递归原理」：忽略 $\alpha$ 的定义域中 $C$ 的「递归」出现，把它仅仅视为一个自然数族的索引类型。
 此时输入会要求给定一个类型 $P$，以及一个函数
 \begin{equation*}
   h:(C\to \nat) \to P,
@@ -777,7 +777,7 @@ p_{\, * \,}( ( \proj2 \circ  f)   w )   : C(w)
 然而，具有这个 递归器 与计算规则的类型 $C$ 的存在性事实上会导致不一致。
 见 \cref{ex:loop,ex:loop2,ex:inductive-lawvere,ex:ilunit} 中对此及其变体的证明。
 
-这个例子提示了归纳定义的一个限制：所有构造子的定义域都必须是所定义类型的\emph{协变函子}\index{functor!covariant}\index{covariant functor}，这样我们才能“把 $f$ 作用到它们上”并得到“递归调用”的结果。
+这个例子提示了归纳定义的一个限制：所有构造子的定义域都必须是所定义类型的\emph{协变函子}\index{functor!covariant}\index{covariant functor}，这样我们才能「把 $f$ 作用到它们上」并得到「递归调用」的结果。
 换言之，若把被定义类型的所有出现替换成一个变量
 \index{variable!type}%
 $X:\type$，那么每个构造子的定义域
@@ -787,11 +787,11 @@ $X:\type$，那么每个构造子的定义域
 例如，对构造子 $\inl:A\to A+B$，相关函子是常值函子 $A$（即 $X\mapsto A$）；而对构造子 $\suc:\nat\to\nat$，函子是恒等函子（$X\mapsto X$）。
 
 然而，这个必要条件也并不充分。
-协变性阻止了归纳类型出现在单个函数类型的左侧，例如上面“构造子” $g$ 的参数 $C\to\nat$，因为这给出的是逆变\index{functor!contravariant}\index{contravariant functor}函子而非协变函子。
+协变性阻止了归纳类型出现在单个函数类型的左侧，例如上面「构造子」 $g$ 的参数 $C\to\nat$，因为这给出的是逆变\index{functor!contravariant}\index{contravariant functor}函子而非协变函子。
 不过，由于两个逆变函子的复合是协变的，\emph{双重}函数类型（如 $((X\to \nat)\to \nat)$）又会变成协变。
 这使得我们可以重现 Cantor 风格的悖论\index{paradox}。
 
-例如，考虑一个带有如下构造子的“归纳类型” $D$：
+例如，考虑一个带有如下构造子的「归纳类型」 $D$：
 \begin{itemize}
 \item $k:((D\to\prop)\to\prop)\to D$.
 \end{itemize}
@@ -810,8 +810,8 @@ $X:\type$，那么每个构造子的定义域
 
 特别地，如果 $f(\delta)=f(\delta')$，则有路径 $s:(\lam{x}(x=\delta)) = (\lam{x}(x=\delta'))$。
 因此 $\happly(s,\delta) : (\delta=\delta) = (\delta=\delta')$，从而特别地得到 $\delta=\delta'$。
-故 $f$ 是“单射”（尽管\emph{先验地} $D$ 未必是集合）。
-这已经很可疑了：我们把 $D$ 的“幂集”\index{power set}“单射”进了 $D$ 本身；稍作加工即可推出矛盾。
+故 $f$ 是「单射」（尽管\emph{先验地} $D$ 未必是集合）。
+这已经很可疑了：我们把 $D$ 的「幂集」\index{power set}「单射」进了 $D$ 本身；稍作加工即可推出矛盾。
 
 设给定 $\theta:(D\to\prop)\to\prop$，并定义 $\delta:D\to\prop$ 为
 \begin{equation}
@@ -855,7 +855,7 @@ $X:\type$，那么每个构造子的定义域
 这一限制称为 \define{严格正性}
 \indexdef{strict!positivity}%
 \indexsee{positivity, strict}{strict positivity}%
-（通常的“正性”本质上就是协变性），而它事实证明足以保证一致性。
+（通常的「正性」本质上就是协变性），而它事实证明足以保证一致性。
 
 \index{constructor}%
 总之，一个有效的类型 $W$ 的归纳定义由一列\emph{构造子}组成。
@@ -872,10 +872,10 @@ $X:\type$，那么每个构造子的定义域
 
 注意，我们要求一个归纳定义由\emph{有限}个构造子给出。
 原因很简单：我们必须把它写在纸面上。
-若想要一个“仿佛有无限多个构造子”的归纳类型，只需让某个构造子以某个无限类型为参数。
+若想要一个「仿佛有无限多个构造子」的归纳类型，只需让某个构造子以某个无限类型为参数。
 例如，像 $\nat \to W \to W$ 这样的构造子，可视为可数多个形如 $W\to W$ 的构造子。
 （当然，此时无穷性是类型论\emph{内部}的；作为基础系统，这正是应有之义。）
-同样地，若想要一个“接受无限多个参数”的构造子，可让它接受由某个无限类型参数化的参数族，例如 $(\nat\to W) \to W$，它接受 $W$ 元素的一个无限序列\index{sequence}。
+同样地，若想要一个「接受无限多个参数」的构造子，可让它接受由某个无限类型参数化的参数族，例如 $(\nat\to W) \to W$，它接受 $W$ 元素的一个无限序列\index{sequence}。
 
 \index{recursion principle!for an inductive type}%
 现在，一旦有了这样的归纳定义，我们能做什么？
@@ -886,7 +886,7 @@ $X:\type$，那么每个构造子的定义域
   \narrowbreak
   (B\to C \to P) \to D \to W \to P \to P.
 \end{narrowmultline}
-在这些前提下，递归原理给出 $f:W\to P$，并且它会以显然方式“保持构造子数据”\index{computation rule!for inductive types}%
+在这些前提下，递归原理给出 $f:W\to P$，并且它会以显然方式「保持构造子数据」\index{computation rule!for inductive types}%
 --- 这就是计算规则，其中我们使用输入的协变性。
 例如，在例子~\eqref{eq:example-constructor} 中，计算规则表明：对任意 $\alpha:A\to W$、$\beta:B\to C\to W$、$\delta:D$ 以及 $\omega:W$，有
 \begin{equation}
@@ -896,8 +896,8 @@ $X:\type$，那么每个构造子的定义域
 
 \index{induction principle!for an inductive type}%
 一般归纳类型 $W$ 的 \define{归纳原理} 只稍微更复杂一些。
-当然，我们从类型族 $P:W\to\type$ 开始，并要求它配备“位于” $W$ 的构造子数据“之上”的构造子数据。
-这意味着，像上面的“递归调用”参数 $A\to P$，必须改成依值函数，其类型如 $\prd{a:A} P(\alpha(a))$。
+当然，我们从类型族 $P:W\to\type$ 开始，并要求它配备「位于」 $W$ 的构造子数据「之上」的构造子数据。
+这意味着，像上面的「递归调用」参数 $A\to P$，必须改成依值函数，其类型如 $\prd{a:A} P(\alpha(a))$。
 在完整示例~\eqref{eq:example-constructor} 中，对应归纳原理的前提要求
 \begin{multline}\label{eq:example-indhyp}
 d : \prd{\alpha:A\to W}\Parens{\prd{a:A} P(\alpha(a))} \to \narrowbreak
@@ -931,7 +931,7 @@ P(c(\alpha,\beta,\delta,\omega)).
 \[ f \defeq \ind{W}(P,\, \lam{\alpha}{\bar\alpha}{\beta}{\bar\beta}{\delta}{\omega}{\bar\omega} \cdots ) \]
 其中 $\ind{W}$ 的第二个参数具有~\eqref{eq:example-indhyp} 的类型。
 
-我们不会尝试形式化给出“有效归纳定义”及其对应归纳原理、递归原理与模式匹配规则的完整语法。
+我们不会尝试形式化给出「有效归纳定义」及其对应归纳原理、递归原理与模式匹配规则的完整语法。
 这当然是可以做到的（实际上，若要实现计算机证明助手就必须做到），但不会提供更多洞见。
 通过练习，人们会学会自动推导任意归纳定义的归纳与递归原理，并在使用时无需反复思考。
 \section{归纳类型的推广}
@@ -961,7 +961,7 @@ P(c(\alpha,\beta,\delta,\omega)).
 
 \index{type!of vectors}%
 \index{vector}%
-标准例子是“\emph{指定长度的列表}”类型，传统上称为 \define{向量}。
+标准例子是「\emph{指定长度的列表}」类型，传统上称为 \define{向量}。
 固定参数类型 $A$，定义一个类型族 $\vect n A$（其中 $n:\nat$），它由以下构造子生成：
 \begin{itemize}
 \item 一个长度为零的向量 $\nil:\vect 0 A$，
@@ -996,7 +996,7 @@ P(c(\alpha,\beta,\delta,\omega)).
 \item 一个函数 $\mathsf{even}_{ss} : \prd{n:\nat} \mathsf{iseven}(n) \to \mathsf{iseven}(\suc(\suc(n)))$.
 \end{itemize}
 换言之，我们规定 $0$ 是偶数；并且若 $n$ 是偶数，则 $\suc(\suc(n))$ 也是偶数。
-这些构造子“显然”无法构造出例如 $\mathsf{iseven}(1)$ 的元素；而由于 $\mathsf{iseven}$ 应由这些构造子自由生成，因此必定不存在这样的元素。
+这些构造子「显然」无法构造出例如 $\mathsf{iseven}(1)$ 的元素；而由于 $\mathsf{iseven}$ 应由这些构造子自由生成，因此必定不存在这样的元素。
 （不过，真正证明 $\neg \mathsf{iseven}(1)$ 其实并非完全平凡。）
 $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满足某性质，只需证明该性质对 $0$ 成立，并验证其在加二操作下保持。
 
@@ -1036,7 +1036,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
   f(\mathsf{esucc}(n)) &\jdeq c_s(g(n))\\
   g(\mathsf{osucc}(n)) &\jdeq d_s(f(n)).
 \end{align*}
-特别地，正如我们只能对归纳族“整体一次性”做归纳一样，这里也必须同时对 $\mathsf{even}$ 与 $\mathsf{odd}$ 进行归纳。
+特别地，正如我们只能对归纳族「整体一次性」做归纳一样，这里也必须同时对 $\mathsf{even}$ 与 $\mathsf{odd}$ 进行归纳。
 本书同样不会大量使用互递归归纳定义。
 
 \index{type!inductive-inductive}%
@@ -1061,7 +1061,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 
 \index{type!identity!as inductive}%
 我们现在要指出：在同伦类型论中居于核心地位的\emph{恒等类型}，也可以看作是通过归纳方式定义的。
-具体而言，按照 \cref{sec:generalizations} 的意义，它们是带索引的“归纳族”。
+具体而言，按照 \cref{sec:generalizations} 的意义，它们是带索引的「归纳族」。
 实际上，把恒等类型描述为归纳族有\emph{两种}方式，分别导出
 \cref{cha:typetheory} 中介绍的两个归纳原理：路径归纳与定基路径归纳。
 
@@ -1095,7 +1095,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 当然，自由生成的结构可以包含生成元之外的元素：例如由符号 $x,y$ 生成的自由群不仅有 $x,y$，还有 $xy$、$yx^{-1}y$、$x^3y^2x^{-2}yx$ 这样的词。
 一般来说，自由结构中的元素不仅由生成元得到，还由其所处环境结构的运算得到；例如对自由群而言就是群运算。
 
-对归纳类型而言，我们谈的是自由生成的\emph{类型}。那么，类型结构中的“运算”是什么？
+对归纳类型而言，我们谈的是自由生成的\emph{类型}。那么，类型结构中的「运算」是什么？
 若像传统类型论那样把类型视作\emph{集合}，则不存在这类运算，因此我们期望归纳类型中除构造子产物外不会再有其他元素。
 在同伦类型论中，我们把类型看作\emph{空间}或 $\infty$-群胚，%
 \index{.infinity-groupoid@$\infty$-groupoid}
@@ -1166,7 +1166,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
   两个方向的复合分别是从 $R$ 到 $R$ 以及从 $S$ 到 $S$ 的带点映射族；又由于 $\mathsf{ppmap}(R,R)$ 与 $\mathsf{ppmap}(S,S)$ 都可缩，它们必等于恒等映射。
   因此~\ref{item:identity-systems3} 成立。
 
-  现在假设~\ref{item:identity-systems3}，则利用 \cref{thm:contr-paths} 及“$\Sigma$-类型保持等价”（\cref{thm:total-fiber-equiv} 的“if”方向），可得条件~\ref{item:identity-systems4}。
+  现在假设~\ref{item:identity-systems3}，则利用 \cref{thm:contr-paths} 及「$\Sigma$-类型保持等价」（\cref{thm:total-fiber-equiv} 的「if」方向），可得条件~\ref{item:identity-systems4}。
 
   最后，假设~\ref{item:identity-systems4}，并令 $D:\prd{b:A} R(b)\to  \type$ 与 $d:D(a_0,r_0)$。
   我们可把 $D$ 等价地写成一个类型族 $D':(\sm{b:A} R(b)) \to \type$。
@@ -1246,7 +1246,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 \sectionNotes
 
 归纳定义在数学中有很长的谱系，至少可以追溯到 Frege 与 Peano 的自然数公理。\index{Frege}\index{Peano} %
-更一般的“归纳谓词”也并不少见；但在集合论基础中，它们通常被显式构造出来，例如作为某类子集的适当交，或通过沿序数的超限迭代，而不是被当作基本概念。
+更一般的「归纳谓词」也并不少见；但在集合论基础中，它们通常被显式构造出来，例如作为某类子集的适当交，或通过沿序数的超限迭代，而不是被当作基本概念。
 
 在类型论中，归纳定义的若干特例可追溯到 Martin-L\"of 的早期论文：\cite{martin-lof-hauptsatz} 给出了归纳定义谓词与关系的一般概念；归纳类型概念已出现在 Martin-L\"of 的首批类型论论文 \cite{Martin-Lof-1973} 中（但仅以具体实例出现，而非一般概念）；
 随后在 \cite{Martin-Lof-1979} 中以 $\w$-类型形式作为一般概念出现。\index{Martin-L\"of}%
@@ -1292,14 +1292,14 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 \end{ex}
 
 \begin{ex}\label{ex:loop}
-  设在 \cref{sec:strictly-positive} 开头类型 $C$ 的“归纳定义”中，把类型 \nat 替换为 \emptyt。
+  设在 \cref{sec:strictly-positive} 开头类型 $C$ 的「归纳定义」中，把类型 \nat 替换为 \emptyt。
   类比~\eqref{eq:fake-recursor}，我们可考虑该类型的递归原理，其前提为
   \[ h:(C\to\emptyt) \to (P\to\emptyt) \to P. \]
   证明：即使没有计算规则，这个递归原理也是不一致的，即它允许我们构造出 \emptyt 的一个元素。
 \end{ex}
 
 \begin{ex}\label{ex:loop2}
-  现在考虑一个“归纳类型” $D$，其唯一构造子为 $\mathsf{scott}:(D\to D) \to D$。
+  现在考虑一个「归纳类型」 $D$，其唯一构造子为 $\mathsf{scott}:(D\to D) \to D$。
   \index{Scott}%
   \cref{sec:strictly-positive} 中为 $C$ 提出的第二个 递归器 会导出 $D$ 的如下 递归器：
   \[ \rec{D} : \prd{P:\UU} ((D\to D) \to (D\to P)\to P) \to D \to P \]
@@ -1308,7 +1308,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 \end{ex}
 
 \begin{ex}\label{ex:inductive-lawvere}
-  令 $A$ 为任意类型，考虑一般地把类型 $L_A$ “归纳定义”为带有构造子 $\mathsf{lawvere}:(L_A\to A) \to L_A$。
+  令 $A$ 为任意类型，考虑一般地把类型 $L_A$ 「归纳定义」为带有构造子 $\mathsf{lawvere}:(L_A\to A) \to L_A$。
   \cref{sec:strictly-positive} 中为 $C$ 提出的第二个 递归器 会导出 $L_A$ 的如下 递归器：
   \[ \rec{L_A} : \prd{P:\UU} ((L_A\to A) \to P) \to L_A\to P \]
   其计算规则为 $\rec{L_A}(P,h,\mathsf{lawvere}(\alpha)) \jdeq h(\alpha)$。

@@ -159,3 +159,9 @@ path = "Makefile"
 track_rev = "670ba06dfbd35d2a87b8341e087f0d7e4f560dbf"
 progress = "Trans"
 synced = true
+
+[[files]]
+path = "scripts/translate_index_cn.py"
+track_rev = "ca2f61908838e0f6def9311d82075b28dac9a6dd"
+progress = "Trans"
+synced = true

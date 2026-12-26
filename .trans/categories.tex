@@ -2,13 +2,13 @@
 \label{cha:category-theory}
 
 在数学诸分支中，范畴论也许是最不易自然嵌入集合论基础的一门。
-其中一个问题是：范畴论的大部分内容在比相等更弱的“相同性”概念下保持不变，
+其中一个问题是：范畴论的大部分内容在比相等更弱的「相同性」概念下保持不变，
 例如范畴中的同构或范畴之间的等价，而集合论无法刻画这一点。
 但这与泛等公理为类型所解决的问题是同一类：它将相等与等价识别起来。
-因此，在泛等基础中，考虑这样一种“范畴”概念是有意义的：对象的相等以类似方式与同构相识别。
+因此，在泛等基础中，考虑这样一种「范畴」概念是有意义的：对象的相等以类似方式与同构相识别。
 
 暂且忽略大小问题，在基于集合的数学中，一个范畴由对象的一个\emph{集合} $A_0$ 以及对每个 $x,y\in A_0$ 的态射\emph{集合} $\hom_A(x,y)$ 组成。
-在泛等基础下，一个“朴素”范畴定义只需仿照此做法：用对象的\emph{类型}与态射的\emph{类型}。
+在泛等基础下，一个「朴素」范畴定义只需仿照此做法：用对象的\emph{类型}与态射的\emph{类型}。
 如果允许这些类型包含任意高阶同伦，那么就应施加高阶相干条件，从而导向某种 $(\infty,1)$-范畴概念，
 \index{.infinity1-category@$(\infty,1)$-category}%
 但目前我们的目标更为谦逊。
@@ -19,9 +19,9 @@
 沿用 Toby Bartels 的用语，我们称其为\emph{严格范畴}。
 \index{strict!category}%
 另一种选择是要求泛等公理的推广版本，即把 $(x=_{A_0} y)$ 与从 $x$ 到 $y$ 的同构类型 $\mathsf{iso}(x,y)$ 识别起来。
-由于我们通常认为后一种选择才是“正确”的定义，因此我们将其直接称作\emph{范畴}。
+由于我们通常认为后一种选择才是「正确」的定义，因此我们将其直接称作\emph{范畴}。
 
-说明这三种范畴概念差异的一个好例子是下述命题：“每个全忠实且本质满射函子都是范畴等价。”在经典集合论式范畴论中，它等价于选择公理。
+说明这三种范畴概念差异的一个好例子是下述命题：「每个全忠实且本质满射函子都是范畴等价。」在经典集合论式范畴论中，它等价于选择公理。
 \index{mathematics!classical}%
 \index{axiom!of choice}%
 \index{classical!category theory}%
@@ -31,14 +31,14 @@
 \item 对范畴而言，不需任何选择公理即可\emph{证明}该命题。
 \end{enumerate}
 本章将证明第三条结论，并证明范畴的其他良好性质，例如等价范畴在范畴类型中相等（即作为该类型的元素相等）。
-我们还将描述一种把预范畴 $A$ “饱和化”为范畴 $\widehat A$ 的泛化方式，称为它的\emph{Rezk 完备化}，
+我们还将描述一种把预范畴 $A$ 「饱和化」为范畴 $\widehat A$ 的泛化方式，称为它的\emph{Rezk 完备化}，
 \index{completion!Rezk}%
 不过合理地讲也可称为\emph{栈完备化}（见注记）。
 
 Rezk 完备化也进一步阐明了范畴等价的概念。
-例如，函子 $A \to \widehat{A}$ 总是全忠实且本质满射，因此是一个“弱等价”。
-由此可见，当且仅当一个预范畴把所有全忠实且本质满射函子都“看作”等价时，它才是范畴；
-因此我们对“范畴”的概念，已内在地包含在“全忠实且本质满射函子”的概念之中。
+例如，函子 $A \to \widehat{A}$ 总是全忠实且本质满射，因此是一个「弱等价」。
+由此可见，当且仅当一个预范畴把所有全忠实且本质满射函子都「看作」等价时，它才是范畴；
+因此我们对「范畴」的概念，已内在地包含在「全忠实且本质满射函子」的概念之中。
 
 我们假定读者对经典范畴论有一些基本熟悉。\index{classical!category theory}
 回忆：每当我们写 \type 时，它都表示某个类型宇宙，但在不同位置可能是不同宇宙；对宇宙层级的任意一致选择\index{universe level}，我们所述内容都成立。
@@ -82,7 +82,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   \end{enumerate}
 \end{defn}
 
-预范畴概念的问题在于：对对象 $a,b:A$，我们有两种可能不同的“相同性”概念。
+预范畴概念的问题在于：对对象 $a,b:A$，我们有两种可能不同的「相同性」概念。
 一方面有类型 $(\id[A_0]{a}{b})$。
 另一方面则有标准的范畴论概念，即\emph{同构}。
 
@@ -94,7 +94,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \end{defn}
 
 \begin{lem}\label{ct:isoprop}
-  对任意 $f:\hom_A(a,b)$，类型“$f$ 是同构”是纯命题。
+  对任意 $f:\hom_A(a,b)$，类型「$f$ 是同构」是纯命题。
   因而对任意 $a,b:A$，类型 $a\cong b$ 是集合。
 \end{lem}
 \begin{proof}
@@ -187,12 +187,12 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 
 \begin{eg}\label{ct:orders}
   若某预范畴中每个集合 $\hom_A(a,b)$ 都是纯命题，则它等价于：
-  一个类型 $A_0$ 配上一条纯关系“$\le$”，该关系满足自反（$a\le a$）与传递（若 $a\le b$ 且 $b\le c$，则 $a\le c$）。
+  一个类型 $A_0$ 配上一条纯关系「$\le$」，该关系满足自反（$a\le a$）与传递（若 $a\le b$ 且 $b\le c$，则 $a\le c$）。
   我们称其为\define{预序}。
   \indexdef{preorder}
 
   在预序中，见证 $f: a\le b$ 是同构当且仅当存在某个见证 $g: b\le a$。
-  因此，$a\cong b$ 就是“$a\le b$ 且 $b\le a$”这个纯命题。
+  因此，$a\cong b$ 就是「$a\le b$ 且 $b\le a$」这个纯命题。
   所以，预序 $A$ 是范畴当且仅当 (1) 每个类型 $a=b$ 都是纯命题，且 (2) 对任意 $a,b:A_0$，存在函数 $(a\cong b) \to (a=b)$。
   换言之，$A_0$ 必须是集合，且 $\le$ 必须是反对称的\index{relation!antisymmetric}（若 $a\le b$ 且 $b\le a$，则 $a=b$）。
   我们称其为\define{（偏）序}或\define{偏序集（poset）}。
@@ -208,7 +208,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   \indexdef{gaunt category}%
   \index{skeletal category}%
   \index{category!skeletal}%
-  对我们这里的范畴而言，除非把 \cref{ct:category} 本身视作这种概念，否则实际上并没有真正意义上的“skeletality”概念。
+  对我们这里的范畴而言，除非把 \cref{ct:category} 本身视作这种概念，否则实际上并没有真正意义上的「skeletality」概念。
 \end{eg}
 
 \begin{eg}\label{ct:discrete}
@@ -275,8 +275,8 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 现在我们本可以只考虑范畴而不考虑预范畴。
 但我们将同时为预范畴与范畴发展许多概念，以强调与预范畴以及经典\index{mathematics!classical}数学中的普通范畴相比，范畴这一概念的行为要好得多。
 
-我们还将在 \crefrange{sec:strict-categories}{sec:dagger-categories} 中看到：在稍微更“异质”的语境里，除范畴外，一些特定类型的预范畴也有用途，它们分别以不同方式“修正”对象相等。
-这也凸显了预范畴的“预”性质：它们是可定义多种重要范畴结构的原始材料。
+我们还将在 \crefrange{sec:strict-categories}{sec:dagger-categories} 中看到：在稍微更「异质」的语境里，除范畴外，一些特定类型的预范畴也有用途，它们分别以不同方式「修正」对象相等。
+这也凸显了预范畴的「预」性质：它们是可定义多种重要范畴结构的原始材料。
 
 \section{函子与变换}
 \label{sec:transfors}
@@ -305,8 +305,8 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   \indexsee{transformation!natural}{natural transformation}%
   $\gamma:F\to G$ 由以下数据组成：
   \begin{enumerate}
-  \item 对每个 $a:A$，一个态射 $\gamma_a:\hom_B(Fa,Ga)$（“分量”）。
-  \item 对每个 $a,b:A$ 及 $f:\hom_A(a,b)$，有 $\id{Gf\circ \gamma_a}{\gamma_b\circ Ff}$（“自然性公理”）。
+  \item 对每个 $a:A$，一个态射 $\gamma_a:\hom_B(Fa,Ga)$（「分量」）。
+  \item 对每个 $a,b:A$ 及 $f:\hom_A(a,b)$，有 $\id{Gf\circ \gamma_a}{\gamma_b\circ Ff}$（「自然性公理」）。
   \end{enumerate}
 \end{defn}
 
@@ -432,7 +432,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 
 \index{horizontal composition!of natural transformations}%
 \index{classical!category theory}%
-经典上，人们把 $\gamma:F\to G$ 与 $\delta:H\to K$ 的“水平复合”定义为 ${ (\delta G)(H\gamma)}$ 与 ${(K\gamma)(\delta F)}$ 的共同值。
+经典上，人们把 $\gamma:F\to G$ 与 $\delta:H\to K$ 的「水平复合」定义为 ${ (\delta G)(H\gamma)}$ 与 ${(K\gamma)(\delta F)}$ 的共同值。
 我们不这样做，因为虽然二者相等，却并非\emph{定义上}相等。
 这也带来一个结果：我们可以无歧义地把符号 $\circ$（或并置）用于所有复合，因为两个自然变换之间只有一种复合方式（不同于自然变换与函子在左右两侧的复合）。
 
@@ -501,7 +501,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 右伴随的定义完全类似，留给读者。
 
 \begin{lem}\label{ct:adjprop}
-  若 $A$ 是范畴（但 $B$ 可仅为预范畴），则“$F$ 是左伴随”这一类型是纯命题。
+  若 $A$ 是范畴（但 $B$ 可仅为预范畴），则「$F$ 是左伴随」这一类型是纯命题。
 \end{lem}
 \begin{proof}
   设给定满足三角恒等式的 $(G,\eta,\epsilon)$，以及另一组 $(G',\eta',\epsilon')$。
@@ -538,7 +538,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \label{sec:equivalences}
 
 在范畴论中，通常把\emph{范畴等价}定义为一个函子 $F:A\to B$，使得存在函子 $G:B\to A$ 与自然同构 $F G \cong 1_B$、$G F \cong 1_A$。
-然而，不同于“是一个伴随”这一性质，若不做截断，这个定义一般不是纯命题；其原因与拟逆类型行为不佳的原因相同（见 \cref{sec:quasi-inverses}）。
+然而，不同于「是一个伴随」这一性质，若不做截断，这个定义一般不是纯命题；其原因与拟逆类型行为不佳的原因相同（见 \cref{sec:quasi-inverses}）。
 并且如 \cref{sec:hae} 所示，我们可通过通常的\emph{伴随}等价概念来避免这个问题。
 \indexdef{adjoint!equivalence!of (pre)categories}
 
@@ -552,7 +552,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   记 $\cteqv A B$ 为从 $A$ 到 $B$ 的（预）范畴等价类型。
 \end{defn}
 
-由 \cref{ct:adjprop,ct:isoprop}，若 $A$ 是范畴，则“$F$ 是预范畴等价”这一类型是纯命题。
+由 \cref{ct:adjprop,ct:isoprop}，若 $A$ 是范畴，则「$F$ 是预范畴等价」这一类型是纯命题。
 
 \begin{lem}\label{ct:adjointification}
   对 $F:A\to B$，若存在 $G:B\to A$ 以及同构 $GF\cong 1_A$、$FG\cong 1_B$，则 $F$ 是预范畴等价。
@@ -633,7 +633,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   因此此复合等于恒等。
 
   最后考虑另一方向复合~\ref{item:ct:ffeso2}$\to$\ref{item:ct:ffeso1}$\to$\ref{item:ct:ffeso2}。
-  由于“完全忠实”是纯命题，只需注意对每个 $b:B$，我们恢复的是同一个 $a:A$ 与同构 $F a \cong b$。
+  由于「完全忠实」是纯命题，只需注意对每个 $b:B$，我们恢复的是同一个 $a:A$ 与同构 $F a \cong b$。
   这很明显，因为正是用这个函数与同构来定义~\ref{item:ct:ffeso1} 中的 $G_0$ 与 $\epsilon$，而它们又正是我们恢复~\ref{item:ct:ffeso2} 时使用的数据。
   因而双向复合都等于恒等，于是得到等价 \eqv{\text{\ref{item:ct:ffeso1}}}{\text{\ref{item:ct:ffeso2}}}。
 \end{proof}
@@ -653,7 +653,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   ，若它完全忠实且本质满。
 \end{defn}
 
-“是弱等价”\emph{总是}纯命题。
+「是弱等价」\emph{总是}纯命题。
 但对范畴而言，等价与弱等价没有差别。
 
 \index{acceptance}
@@ -668,13 +668,13 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   又因 $A$ 是范畴，存在 $p:a=a'$ 使 $\idtoiso(p)=g$。
   由 $Fg = \inv{f'}\circ f$ 推得 $\trans{(\map{(F_0)}{p})}{f} = f'$，故（由依值对类型中等式的刻画）$(a,f)=(a',f')$。
 
-  因而，对定义域为范畴且完全忠实的函子，本质满等价于可分裂本质满，所以“是弱等价”等价于“是等价”。
+  因而，对定义域为范畴且完全忠实的函子，本质满等价于可分裂本质满，所以「是弱等价」等价于「是等价」。
 \end{proof}
 
 这正是我们这套范畴论相较于基于集合的方法的一项重要优势。
-在纯集合论定义的范畴论中，命题“每个完全忠实且本质满的函子都是范畴等价”与选择公理 \choice{} 等价。
+在纯集合论定义的范畴论中，命题「每个完全忠实且本质满的函子都是范畴等价」与选择公理 \choice{} 等价。
 而在这里，该结论是免费得到的，可视为唯一选择原理（\cref{sec:unique-choice}）在范畴论中的版本。
-（事实上，这一性质刻画了预范畴中的“范畴”；见 \cref{sec:rezk}。）
+（事实上，这一性质刻画了预范畴中的「范畴」；见 \cref{sec:rezk}。）
 
 另一方面，下述对范畴等价的刻画可能更有用。
 
@@ -686,10 +686,10 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   。
 \end{defn}
 
-这个定义是我们一般规则（见 \cref{sec:basics-equivalences}）的一个例外：通常我们只对集合及类集合对象使用“同构”一词。
+这个定义是我们一般规则（见 \cref{sec:basics-equivalences}）的一个例外：通常我们只对集合及类集合对象使用「同构」一词。
 不过在这里它确实带有合适含义，因为对一般预范畴而言，同构比等价更强。
 
-注意“是预范畴同构”总是纯性质。
+注意「是预范畴同构」总是纯性质。
 记 $A\cong B$ 为从 $A$ 到 $B$ 的（预）范畴同构类型。
 
 \begin{lem}\label{ct:isoprecat}
@@ -826,7 +826,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   因而由 \cref{ct:ffeso}，$F$ 是范畴等价。
 \end{proof}
 
-当然，（预）范畴的“相同”还有第三种概念：相等。
+当然，（预）范畴的「相同」还有第三种概念：相等。
 而单价公理蕴含它与同构一致。
 
 \begin{lem}\label{ct:cat-eq-iso}
@@ -986,7 +986,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \end{cor}
 \begin{proof}
   由 \cref{ct:yoneda-embedding}，\y 在同构集合上诱导同构。
-  但由于 $A$ 与 $\uset^{A\op}$ 都是范畴，且 \y 是函子，这等价于在恒等类型上诱导同构，而这正是“嵌入”的定义。
+  但由于 $A$ 与 $\uset^{A\op}$ 都是范畴，且 \y 是函子，这等价于在恒等类型上诱导同构，而这正是「嵌入」的定义。
 \end{proof}
 
 \begin{defn}\label{ct:representable}
@@ -997,10 +997,10 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \end{defn}
 
 \begin{thm}\label{ct:representable-prop}
-  若 $A$ 是范畴，则“$F$ 可表”这一类型是纯命题。
+  若 $A$ 是范畴，则「$F$ 可表」这一类型是纯命题。
 \end{thm}
 \begin{proof}
-  按定义，“$F$ 可表”正是 $\y_0$ 在 $F$ 处的纤维。
+  按定义，「$F$ 可表」正是 $\y_0$ 在 $F$ 处的纤维。
   由 \cref{ct:yoneda-mono}，$\y_0$ 是嵌入，故该纤维是纯命题。
 \end{proof}
 
@@ -1063,7 +1063,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \end{proof}
 
 \begin{cor}\label{ct:adjprop2}[\cref{ct:adjprop}]
-  若 $A$ 是范畴且 $F:A\to B$，则“$F$ 是左伴随”这一类型是纯命题。
+  若 $A$ 是范畴且 $F:A\to B$，则「$F$ 是左伴随」这一类型是纯命题。
 \end{cor}
 \begin{proof}
   由 \cref{ct:representable-prop}，若 $A$ 是范畴，则 \cref{ct:adj-repr}\ref{item:ct:ar2} 中的类型是纯命题。
@@ -1087,7 +1087,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \index{gaunt category}%
 \index{category!gaunt}%
 大多数时候，范畴论研究的是范畴而不是严格范畴，但有时也需要考虑严格范畴。
-其主要优势是：严格范畴具有比“等价”更严格的“相同性”概念，即同构（或等价地，由 \cref{ct:cat-eq-iso} 可知即相等）。
+其主要优势是：严格范畴具有比「等价」更严格的「相同性」概念，即同构（或等价地，由 \cref{ct:cat-eq-iso} 可知即相等）。
 
 下面给出严格范畴的一个来源。
 
@@ -1152,7 +1152,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   ，若 $\dgr f \circ f = 1_x$ 且 $f\circ \dgr f = 1_y$。
 \end{defn}
 
-当然，每个酉态射都是同构，而“是酉的”是纯命题。
+当然，每个酉态射都是同构，而「是酉的」是纯命题。
 因此对每个 $x,y:A$，我们有从 $x$ 到 $y$ 的酉同构集合，记为 $(x\unitaryiso y)$。
 
 \begin{lem}\label{ct:idtounitary}
@@ -1197,14 +1197,14 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \end{eg}
 
 在经典\index{mathematics!classical}\index{classical!category theory}基础下，已经发展出大量关于 $\dagger$-范畴的一般理论。
-人们很早就观察到：在 $\dagger$-范畴中，对象的“相同性”应当由酉同构而非任意同构来刻画，这曾令一些范畴论学者感到困惑。
+人们很早就观察到：在 $\dagger$-范畴中，对象的「相同性」应当由酉同构而非任意同构来刻画，这曾令一些范畴论学者感到困惑。
 同伦类型论通过将 $\dagger$-范畴与严格范畴一样识别为另一类预范畴，解决了这个问题。
 
 \section{结构同一性原理}
 \label{sec:sip}
  \index{structure!identity principle|(}
 
-\emph{结构同一性原理}是一个非形式化原则，表达“同构结构即同一”。我们希望证明一个一般抽象结果，可应用于广泛的结构概念：结构可以是多排序、甚至依值排序、无穷元，乃至高阶的。
+\emph{结构同一性原理}是一个非形式化原则，表达「同构结构即同一」。我们希望证明一个一般抽象结果，可应用于广泛的结构概念：结构可以是多排序、甚至依值排序、无穷元，乃至高阶的。
 
 最简单的单排序结构就是一个不带附加结构的类型。单价公理以强形式表达了这种结构概念下的结构同一性原理：对类型 $A,B$，典范函数 $(A=B)\to (\eqv A B)$ 是等价。
 
@@ -1275,8 +1275,8 @@ $f:\hom_X(x,y)$ 与 $g:\hom_X(y,z)$，则有\label{item:sigcmp}
   因此只需证明：对任意 $p:x=y$ 及任意 $(\alpha:Px)$、$(\beta:Py)$，有
   $\trans{p}{\alpha}=\beta$ 当且仅当 $H_{\alpha\beta}(\idtoiso (p))$ 与 $H_{\beta\alpha}(\inv{\idtoiso(p)})$ 同时成立。
 
-  “仅若”方向就是范畴 $\mathsf{Str}_{(P,H)}(X)$ 中函数 $\idtoiso$ 的存在性。
-  对“若”方向，按 $p$ 归纳可设 $y\jdeq x$ 且 $p\jdeq\refl x$。
+  「仅若」方向就是范畴 $\mathsf{Str}_{(P,H)}(X)$ 中函数 $\idtoiso$ 的存在性。
+  对「若」方向，按 $p$ 归纳可设 $y\jdeq x$ 且 $p\jdeq\refl x$。
   此时 $\idtoiso (p)\jdeq 1_x$，因此 $\inv{\idtoiso(p)}=1_x$。
   于是 $\alpha\leq_x \beta$ 且 $\beta\leq_x \alpha$，而 $(P,H)$ 是标准结构概念，故可得 $\alpha=\beta$。
 \end{proof}
@@ -1440,8 +1440,8 @@ $a$ 由一个集合 $|a|$ 以及如下赋值组成：对每个函数符号 $\ome
   故 $\delta \circ H = \gamma$。
 \end{proof}
 
-该定理其余部分几乎完全沿同样思路进行，只是在一个关键步骤中插入了 $C$ 的“为范畴”性质；我们在下文用斜体强调了此处。
-这正是我们在不使用选择的情况下试图定义一个取值于\emph{对象}的函数之处，因此必须谨慎处理“对象被唯一刻画”到底意味着什么。
+该定理其余部分几乎完全沿同样思路进行，只是在一个关键步骤中插入了 $C$ 的「为范畴」性质；我们在下文用斜体强调了此处。
+这正是我们在不使用选择的情况下试图定义一个取值于\emph{对象}的函数之处，因此必须谨慎处理「对象被唯一刻画」到底意味着什么。
 在经典\index{mathematics!classical}\index{classical!category theory}范畴论中，只能说该对象在唯一同构意义下被刻画；但在集合论基础中，这种唯一性不足以在不诉诸 \choice{} 的情况下给出函数。
 而在单价基础中，若 $C$ 是范畴，则同构即相等，从而我们获得所需的唯一性（即落在可缩空间中）。
 
@@ -1529,7 +1529,7 @@ $a$ 由一个集合 $|a|$ 以及如下赋值组成：对每个函数符号 $\ome
 \end{proof}
 
 \index{universal!property!of Rezk completion}%
-因此，若预范畴 $A$ 存在一个弱等价函子 $A\to \widehat{A}$ 映入某个范畴，那么它就是 $A$ 到范畴的“反射”：任何从 $A$ 到范畴的函子都将通过 $\widehat{A}$ 本质唯一地分解。
+因此，若预范畴 $A$ 存在一个弱等价函子 $A\to \widehat{A}$ 映入某个范畴，那么它就是 $A$ 到范畴的「反射」：任何从 $A$ 到范畴的函子都将通过 $\widehat{A}$ 本质唯一地分解。
 现在我们给出这种弱等价的两种构造。
 
 \indexsee{Rezk completion}{completion, Rezk}%
@@ -1567,7 +1567,7 @@ $a$ 由一个集合 $|a|$ 以及如下赋值组成：对每个函数符号 $\ome
   这可由对 $p$ 的路径归纳与第三个构造子得到。
 
   类型 $\widehat A_0$ 将作为 $\widehat A$ 的对象类型；接下来构造其余结构。
-  （这类证明非常适合计算机证明助手\index{proof!assistant}：它“宽而浅”，包含许多短小分支，且很大一部分工作是把需检查的内容写出来。）
+  （这类证明非常适合计算机证明助手\index{proof!assistant}：它「宽而浅」，包含许多短小分支，且很大一部分工作是把需检查的内容写出来。）
 
   \mentalpause
 
@@ -1644,7 +1644,7 @@ $a$ 由一个集合 $|a|$ 以及如下赋值组成：对每个函数符号 $\ome
   再对 $x:\widehat A_0$ 归纳；因目标是纯命题（$\widehat A_0$ 是 1-类型），除第一个构造子外都平凡。
   若 $x$ 是 $ia$，则 $k(1_{ia}) \jdeq j(1_a)$，而由 $\widehat A_0$ 第三个构造子知其等于 $\refl{ia}$。
 
-  要完成“$\widehat A$ 是范畴”的证明，还需证明：若 $f:x\cong y$，则 $\idtoiso(k(f))=f$。
+  要完成「$\widehat A$ 是范畴」的证明，还需证明：若 $f:x\cong y$，则 $\idtoiso(k(f))=f$。
   归纳可设 $x,y$ 分别是 $ia,ib$，此时 $f$ 必来自某个同构 $g:a\cong b$，且 $k(f)\jdeq j(g)$。
   然而对任意 $p$，有 $\idtoiso(p) = \trans{p}{1}$，特别地 $\idtoiso (j(g)) = \trans{j(g)}{1_{ia}}$。
   按 $\hom_{\widehat A}$ 对等式的定义，这由把 $1_{ia}$ 与等价 $g$ 复合给出，因此等于 $g$。
@@ -1693,14 +1693,14 @@ $a$ 由一个集合 $|a|$ 以及如下赋值组成：对每个函数符号 $\ome
   其对象类型可识别为 $\trunc1\type$（见 \cref{ct:ex:hocat}）。
 \end{eg}
 
-Rezk 完备化还使我们能够说明：“范畴”这一概念由“预范畴弱等价”这一概念确定。
+Rezk 完备化还使我们能够说明：「范畴」这一概念由「预范畴弱等价」这一概念确定。
 因此，只要后者不可避免，前者也同样不可避免。
 
 \begin{thm}\label{ct:weq-iso-precat-cat}
   一个预范畴 $C$ 是范畴，当且仅当对每个预范畴弱等价 $H:A\to B$，诱导函子 $(\blank\circ H):C^B \to C^A$ 是预范畴同构。
 \end{thm}
 \begin{proof}
-  “仅当”方向即 \cref{ct:cat-weq-eq}。
+  「仅当」方向即 \cref{ct:cat-weq-eq}。
   反向中令 $H$ 为 $I:A\to\widehat A$。
   由于 $(\blank\circ I)_0$ 是等价，存在 $R:\widehat A\to A$ 使 $RI=1_A$。
   因而 $IRI=I$，再次利用 $(\blank\circ I)_0$ 为等价，得 $IR =1_{\widehat A}$。
@@ -1716,19 +1716,19 @@ Rezk 完备化还使我们能够说明：“范畴”这一概念由“预范畴
 \sectionNotes
 
 范畴最初的定义当然是在集合论基础中给出的，因此一个范畴的对象汇集构成一个集合（或对大范畴而言是一个类）。
-随着发展，人们逐渐认识到，对象的一切“范畴论”性质都在同构下不变，而范畴中对象相等通常并不是很有用的概念。
-许多作者~\cite{blanc:eqv-log,freyd:invar-eqv,makkai:folds,makkai:comparing} 发现：依值类型逻辑使得可以在不调用对象相等概念的情况下表述范畴定义，而且在该逻辑中可证明的命题恰是那些在同构下不变的“范畴论”命题。
+随着发展，人们逐渐认识到，对象的一切「范畴论」性质都在同构下不变，而范畴中对象相等通常并不是很有用的概念。
+许多作者~\cite{blanc:eqv-log,freyd:invar-eqv,makkai:folds,makkai:comparing} 发现：依值类型逻辑使得可以在不调用对象相等概念的情况下表述范畴定义，而且在该逻辑中可证明的命题恰是那些在同构下不变的「范畴论」命题。
 \index{evil}%
 
-尽管范畴论的大部分内容看起来在对象同构与范畴等价下都不变，但也存在一些有趣例外，从而引发了关于“何谓范畴论的”哲学讨论。
+尽管范畴论的大部分内容看起来在对象同构与范畴等价下都不变，但也存在一些有趣例外，从而引发了关于「何谓范畴论的」哲学讨论。
 例如，\cref{ct:galois} 在 2010 年 5 月由 Peter May 在 categories 邮件列表提出：那是一个两类范畴（按集合论常规定义）必须同构而不仅是等价的案例。
-$\dagger$-范畴的情形也一度让主张“同构不变”版本范畴论的人感到困惑，因为 $\dagger$-范畴对象之间“正确”的相同性不是普通同构，而是\emph{酉}同构。
+$\dagger$-范畴的情形也一度让主张「同构不变」版本范畴论的人感到困惑，因为 $\dagger$-范畴对象之间「正确」的相同性不是普通同构，而是\emph{酉}同构。
 \index{isomorphism!invariance under}%
 
-满足 \cref{ct:category} 所述“饱和”或“单价”原则的范畴，最早由 Hofmann 与 Streicher~\cite{hs:gpd-typethy} 考虑。
+满足 \cref{ct:category} 所述「饱和」或「单价」原则的范畴，最早由 Hofmann 与 Streicher~\cite{hs:gpd-typethy} 考虑。
 数年后，该条件又被 Voevodsky、Shulman 以及可能的其他人独立发现，并由 Ahrens 与 Kapulkin~\cite{aks:rezk} 形式化。
 这一框架把以上例子放入统一语境：有些预范畴是范畴，另一些是严格范畴，等等。
-Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，对一大类代数结构都有“同构蕴含相等”；而 \cref{sec:sip} 中结构同一性原理的表述来自 Aczel。
+Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，对一大类代数结构都有「同构蕴含相等」；而 \cref{sec:sip} 中结构同一性原理的表述来自 Aczel。
 
 独立于关于范畴论的哲学讨论，Rezk~\cite{rezk01css} 发现：在定义 $(\infty,1)$-范畴概念时，
 \index{.infinity1-category@$(\infty,1)$-category}%
@@ -1738,17 +1738,17 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
 \index{Segal!space}%
 该模型的一个显著优点是 \cref{ct:eqv-levelwise} 的类比成立：完备 Segal 空间之间的映射是等价，当且仅当它在单纯空间的每一层都是等价。
 
-在 Voevodsky 的单纯\index{simplicial!sets}集合单价基础模型中，我们的预范畴类似于 Rezk“Segal 空间”的一种截断对应物，而我们的范畴对应他的“完备 Segal 空间”。
+在 Voevodsky 的单纯\index{simplicial!sets}集合单价基础模型中，我们的预范畴类似于 Rezk「Segal 空间」的一种截断对应物，而我们的范畴对应他的「完备 Segal 空间」。
 \index{Segal!category}%
-严格范畴则对应（弱化并截断后的）所谓“Segal 范畴”。
-已知 Segal 范畴与完备 Segal 空间是 $(\infty,1)$-范畴的等价模型（见如~\cite{bergner:infty-one}），因此在单纯集合模型中，范畴与严格范畴给出的范畴论是“等价”的——尽管我们已看到前者仍有诸多优势。
+严格范畴则对应（弱化并截断后的）所谓「Segal 范畴」。
+已知 Segal 范畴与完备 Segal 空间是 $(\infty,1)$-范畴的等价模型（见如~\cite{bergner:infty-one}），因此在单纯集合模型中，范畴与严格范畴给出的范畴论是「等价」的——尽管我们已看到前者仍有诸多优势。
 但在更一般的更高拓扑斯范畴语义中，
 \index{.infinity1-topos@$(\infty,1)$-topos}%
 严格范畴对应于相应 1-拓扑斯\index{topos}（层范畴）中的内部范畴（传统意义），而范畴对应于\emph{stack}。
 \index{stack}%
-后者通常是相对于一个拓扑斯更合适的“范畴”概念。
+后者通常是相对于一个拓扑斯更合适的「范畴」概念。
 
-在 Rezk 的语境下，我们称为“Rezk 完备化”的东西对应于完备 Segal 空间模型范畴中的纤维替换
+在 Rezk 的语境下，我们称为「Rezk 完备化」的东西对应于完备 Segal 空间模型范畴中的纤维替换
 \index{fibrant replacement}
 。由于其构造使用超限归纳，它与我们的第二种高阶归纳类型构造最为贴近。
 然而在同伦类型论的更高拓扑斯模型中，Rezk 完备化对应于\emph{stack 完备化}，\index{completion!stack}\index{stack!completion}它既可通过超限归纳构造~\cite{jt:strong-stacks}，也可通过 Yoneda 嵌入构造 \cite{bunge:stacks-morita-internal}。
@@ -1812,7 +1812,7 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
 
 \begin{ex}\label{ex:pre2dagger-cat}
   定义 $\dagger$-范畴的 pre-2-category，其中其 hom-预范畴带有 $\dagger$-结构。
-  证明：两个 $\dagger$-范畴相等，当且仅当它们在某种合适意义下“酉等价”。
+  证明：两个 $\dagger$-范畴相等，当且仅当它们在某种合适意义下「酉等价」。
 \end{ex}
 
 \begin{ex}\label{ct:ex:hocat}
@@ -1843,7 +1843,7 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
   \item 证明若 $A$ 是范畴，则它对 $p$ 是\define{层叠（stack）}，
     \indexdef{stack}%
     即 $A^X \to \mathrm{Desc}(A,p)$ 是等价。
-  \item 证明命题“每个严格范畴对每个集合满射都是 stack”与选择公理等价。
+  \item 证明命题「每个严格范畴对每个集合满射都是 stack」与选择公理等价。
     \index{axiom!of choice}%
     \index{strict!category}%
   \end{enumerate}

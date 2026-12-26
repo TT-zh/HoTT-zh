@@ -120,12 +120,12 @@ $x_1,\dots,x_n$。
 \indexdef{variable!bound}%
 是指把两者组合成一个更大的表达式，称为\define{抽象}，
 \indexdef{abstraction}%
-其目的是表达 $x$ 对 $B$ 是“局部”的这一事实，即它
+其目的是表达 $x$ 对 $B$ 是「局部」的这一事实，即它
 不应与其他地方出现的 $x$ 相混淆。约束变量对程序员较为熟悉，但对数学家较少见。
 约束可用多种记号表示，例如 $x \mapsto B$、
 $\lam x B$ 与 $x \, .\, B$，取决于具体情形。我们可以写 $C[a]$ 表示在抽象表达式中以项 $a$ 代替该变量，即
 可定义 $(x.B)[a]$ 为 $B[a/x]$。如
-\cref{sec:function-types} 所述，在一个表达式内部处处改变约束变量名称（“$\alpha$-转换”）
+\cref{sec:function-types} 所述，在一个表达式内部处处改变约束变量名称（「$\alpha$-转换」）
 \index{alpha-conversion@$\alpha $-conversion}%
 并不会改变该表达式。因此，严格地说，一个表达式是这样一类语法形式的等价类：
 它们仅在约束变量名上不同。
@@ -158,8 +158,8 @@ $c,c',\dots$、\emph{定义常元}\index{constant!defined} $f,f',\dots$，以及
 此处记号的含义是：项 $t$ 要么是变量 $x$，要么
 形如 $\lam{x} t$（其中 $x$ 是变量、$t$ 是项），要么
 形如 $t(t')$（其中 $t$ 与 $t'$ 都是项），要么是原始常元
-$c$，要么是定义常元 $f$。语法标记“$\lambda$”、“(”、
-“)”与“.”只是帮助人眼阅读的标点。
+$c$，要么是定义常元 $f$。语法标记「$\lambda$」、「(」、
+「)」与「.」只是帮助人眼阅读的标点。
 
 我们用 $t(t_1,\dots,t_n)$ 缩写重复应用
 $t(t_1)(t_2)\dots (t_n)$。我们也可使用\emph{中缀}\index{infix notation}记号：当 $\star$ 是原始或定义
@@ -248,7 +248,7 @@ $t \conv t'$（发生在项 $t$
 %
 \begin{itemize}
 \item 若 $\Gamma \vdash A : \UU_n$，且 $x$ 是一个新变量，%
-\footnote{这里“新”是指它不出现在 $\Gamma$ 或 $A$ 中。}
+\footnote{这里「新」是指它不出现在 $\Gamma$ 或 $A$ 中。}
 则 $\vdash (\Gamma, x:A)\; \ctx$。
 \end{itemize}
 %
@@ -396,7 +396,7 @@ $\supp(x,u)$：
 \item 若 $A:\UU_n$ 且 $B: A \rightarrow \UU_n$，则 $\wtype{x:A}B(x) : \UU_n$
 \item 另外，若 $a:A$ 且 $u:B(a)\rightarrow \wtype{x:A}B(x)$，则 $\supp(a,u):\wtype{x:A}B(x)$。
 \end{itemize}
-% 
+%
 这里同样可以用全递归定义函数。若给定如上的 $A$ 与 $B$，并给定 $C : (\wtype{x:A}B(x)) \rightarrow \UU_m$，那么当我们有
 \[
   d:\tprd{a:A}{u:B(a) \rightarrow \wtype{x:A}B(x)}((\tprd{y:B(a)}C(u(y))) \rightarrow C(\supp(a,u)))
@@ -490,7 +490,7 @@ $\oftp{\emptyctx}{\lamu{x:\unit} x}{\unit\to\unit}$
 \index{variable}%
 $x_1, \ldots, x_n$ 分别被假定具有类型 $A_1, \ldots, A_n$。该列表可以为空。我们用字母 $\Gamma$ 和 $\Delta$ 简记语境，也可以将它们并置形成更大的语境。
 
-判断 $\wfctx{\Gamma}$ 在形式上表达“$\Gamma$ 是良构语境”，其受如下推断规则支配：
+判断 $\wfctx{\Gamma}$ 在形式上表达「$\Gamma$ 是良构语境」，其受如下推断规则支配：
 %
 \begin{mathpar}
   \inferrule*[right=\ctx-\textsc{emp}]
@@ -717,7 +717,7 @@ $B$ 也同样如此。
 这些绑定写作 $z.C$ 与 $x.y.g$，以指明被绑定变量的名字。
 \index{variable!bound}%
 特别地，我们将 $\ind{\tsm{x:A} B}$ 视为一个原始项构造子，
-其中两个参数本身含有绑定子；这在表面上类似于、但不同于把 $\ind{\tsm{x:A} B}$ 看成“以函数为参数的函数”。
+其中两个参数本身含有绑定子；这在表面上类似于、但不同于把 $\ind{\tsm{x:A} B}$ 看成「以函数为参数的函数」。
 
 当 $B$ 不含 $x$ 的自由出现时，我们得到笛卡尔积这一特例：
 $A \times B \defeq \tsm{x:A} B$。我们将此作为笛卡尔积的\emph{定义}。
@@ -1074,12 +1074,12 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
 
 \begin{lem}\label{lem:normal-forms}
   范式项可由下列语法描述：
-  % 
+  %
   \begin{align*}
     v & \production  k \mid \lam{x} v \mid c(\vec{v}) \mid f(\vec{v}), \\
     k &\production x \mid k(v) \mid f(\vec{v})(k),
   \end{align*}
-  % 
+  %
   其中 $f(\vec{v})$ 表示定义函数 $f$ 的一次部分应用。
   特别地，处于范式的类型形如 $k$ 或 $c(\vec{v})$。
 \end{lem}
@@ -1106,10 +1106,10 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
  \cref{sec:syntax-informally} 中的系统具有典范性性质。
 \end{cor}
 
-最后，当 $a,A$ 都处于范式时，判定 $a:A$ 是\emph{可判定}的；换言之，由于类型检查等同于验证一个证明是否正确，这意味着我们总能“在见到一个正确证明时识别它”。
+最后，当 $a,A$ 都处于范式时，判定 $a:A$ 是\emph{可判定}的；换言之，由于类型检查等同于验证一个证明是否正确，这意味着我们总能「在见到一个正确证明时识别它」。
 
 \begin{cor}
-在 \cref{sec:syntax-informally} 中的系统里，“成为一个证明”这一性质是可判定的。
+在 \cref{sec:syntax-informally} 中的系统里，「成为一个证明」这一性质是可判定的。
 \end{cor}
 
 \mentalpause
@@ -1129,7 +1129,7 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
 这些系统一致性的唯一证明仍来自语义模型 --- 就
 泛等而言，是 Voevodsky 给出的 Kan\index{Kan complex} 复形模型 \cite{klv:ssetmodel}；而就高阶归纳类型而言，是 Lumsdaine 与 Shulman 给出的模型 \cite{ls:hits}。
 
-其他元理论问题，以及当前结果的总结，在本书导言中的“Constructivity”和“Open problems”小节有更详细的讨论。
+其他元理论问题，以及当前结果的总结，在本书导言中的「Constructivity」和「Open problems」小节有更详细的讨论。
 
 \index{metatheory|)}%
 
@@ -1143,7 +1143,7 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
 %inspired from unpublished work of Spector.
 
 自然数与序数的广义原始递归形式见于 \cite{Hilbert-1925}。这启发了 G\"odel 的系统 $T$，
-\cite{Goedel-T-1958}；该系统由 \cite{Tait-1966} 分析。后者沿用 \cite{Goedel-T-1958} 的术语，将可转换性称为“definitional equality”：若两个项通过一系列约化规则应用可约化到同一项，则它们\emph{判定相等}。
+\cite{Goedel-T-1958}；该系统由 \cite{Tait-1966} 分析。后者沿用 \cite{Goedel-T-1958} 的术语，将可转换性称为「definitional equality」：若两个项通过一系列约化规则应用可约化到同一项，则它们\emph{判定相等}。
 这一术语也由 de Bruijn 在其对 \emph{AUTOMATH} 的表述中使用 \cite{deBruijn-1973}。\index{AUTOMATH}
 
 我们的第二种表述基本上是内涵 Martin-L\"{o}f 类型论的标准表述，外加一些同伦类型论所需的附加特性。与 \cite{hofmann:syntax-and-semantics} 的参考表述相比，本书的类型论有一些
@@ -1171,7 +1171,7 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
 \index{formal!type theory|)}%
 
 
-%%% Local Variables: 
+%%% Local Variables:
 %%% mode: latex
 %%% TeX-master: "hott-online"
-%%% End: 
+%%% End:
