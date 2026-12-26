@@ -4,7 +4,7 @@
 \index{real numbers|(}%
 任何名副其实的数学基础最终都必须处理分析学意义下的实数构造，即作为完备阿基米德有序域的实数。
 \index{ordered field}%
-完备性有两种概念。Cauchy 意义下的完备要求实数在 Cauchy 序列\index{Cauchy!sequence}的极限下封闭；更强的 Dedekind 意义下的完备则要求在 Dedekind 割\index{cut!Dedekind}下封闭。
+完备性有两种概念。Cauchy 意义下的完备要求实数在 Cauchy 序列\index{Cauchy!sequence}的极限下封闭；更强的 Dedekind 意义下的完备则要求在 Dedekind 分割\index{cut!Dedekind}下封闭。
 这对应于两种实数构造，我们分别在 \cref{sec:dedekind-reals} 与 \cref{sec:cauchy-reals} 中研究。在 \cref{RD-final-field,RC-initial-Cauchy-complete} 中，我们用泛性质刻画这两种构造：Dedekind 实数是终阿基米德有序域，而 Cauchy 实数是初 Cauchy 完备阿基米德有序域。
 
 在传统构造数学中，
@@ -71,23 +71,23 @@
 \label{sec:dedekind-reals}
 
 \index{real numbers!Dedekind|(}%
-先回顾 Dedekind 构造的基本思想。我们使用双边 Dedekind 割，而非常见的单边版本，因为对称性使构造更优雅，并且它在构造性与经典情形下都可行。
+先回顾 Dedekind 构造的基本思想。我们使用双边 Dedekind 分割，而非常见的单边版本，因为对称性使构造更优雅，并且它在构造性与经典情形下都可行。
 \index{mathematics!constructive}%
-一个\emph{Dedekind 割}\index{cut!Dedekind}由一对子集 $L, U \subseteq \Q$ 组成，分别称为\emph{下割}与\emph{上割}，并满足：
+一个\term{Dedekind 分割}{Dedekind Cut}\index{cut!Dedekind}由一对子集 $L, U \subseteq \Q$ 组成，分别称为\term{下割}{Lower Cut}与\term{上割}{Upper Cut}，并满足：
 %
 \begin{enumerate}
-\item \emph{可居住：}存在 $q \in L$ 与 $r \in U$，
-\item \emph{圆整：}$q \in L \Leftrightarrow \exis {r \in \Q} q < r \land r \in L$
+\item \term{可居住}{Inhabited}：存在 $q \in L$ 与 $r \in U$，
+\item \term{圆整}{Rounded}：$q \in L \Leftrightarrow \exis {r \in \Q} q < r \land r \in L$
   以及 $r \in U \Leftrightarrow \exis {q \in \Q} q \in U \land q < r$，
   \index{rounded!Dedekind cut}
-\item \emph{不相交：}$\lnot (q \in L \land q \in U)$，以及
-\item \emph{定位：}$q < r \Rightarrow q \in L \lor r \in U$。
+\item \term{不相交}{Disjoint}：$\lnot (q \in L \land q \in U)$，以及
+\item \term{定位}{Located}：$q < r \Rightarrow q \in L \lor r \in U$。
   \index{locatedness}%
 \end{enumerate}
 %
-把圆整条件从左到右读，说明割是\emph{开}的，
+把圆整条件从左到右读，说明割是\term{开}{Open}的，
 \index{open!cut}%
-从右到左读，说明它们分别是\emph{下}集与\emph{上}集。定位条件说明 $L$ 与 $U$ 之间不存在「大空隙」。由于割总是开集，即使中间点是有理数，也不会包含该「中间点」。典型 Dedekind 割如下：
+从右到左读，说明它们分别是\term{下}{Lower}集与\term{上}{Upper}集。定位条件说明 $L$ 与 $U$ 之间不存在「大空隙」。由于割总是开集，即使中间点是有理数，也不会包含该「中间点」。典型 Dedekind 分割如下：
 %
 \begin{center}
   \begin{tikzpicture}[x=\textwidth]
@@ -112,7 +112,7 @@
   \index{excluded middle}
   这不仅消除了 $\prop$ 层级\index{universe level}问题，也把我们所做的一切变成标准经典\index{mathematics!classical}实数构造。
 
-\item 在另一端，也可追求使构造可行的最小条件。一个纯谓词成为 Dedekind 割这一条件，只用到合取、析取以及对~\Q 的存在量词\index{quantifier!existential}，而 \Q 是可数集合。因此可把 $\Omega$ 取为初\emph{$\sigma$-框架}，
+\item 在另一端，也可追求使构造可行的最小条件。一个纯谓词成为 Dedekind 分割这一条件，只用到合取、析取以及对~\Q 的存在量词\index{quantifier!existential}，而 \Q 是可数集合。因此可把 $\Omega$ 取为初\term{$\sigma$-框架}{$\sigma$-Frame}，
   \index{initial!sigma-frame@$\sigma$-frame}%
   \index{sigma-frame@$\sigma$-frame!initial|defstyle}%
   即带可数并\index{join!in a lattice}且二元交对可数并分配的格\index{lattice}。（初 $\sigma$-框架不可能是两点格 $\bool$，因为除非假设排中律，$\bool$ 对可数并并不封闭。）
@@ -126,7 +126,7 @@
 \cref{defn:logical-notation} 的逻辑记号。
 
 \begin{defn} \label{defn:dedekind-reals}
-  一个\define{Dedekind 割}
+  一个\define{Dedekind 分割}
   \indexsee{Dedekind!cut}{cut, Dedekind}%
   \indexdef{cut!Dedekind}%
   是一对纯谓词 $L : \Q \to \Omega$ 与 $U
@@ -134,8 +134,8 @@
   %
   \begin{enumerate}
   \item \label{defn:dedekind-reals-inhabited}
-    \emph{可居住（即有界）：}$\exis{q : \Q} L(q)$ 与 $\exis{r : \Q} U(r)$，
-  \item \emph{圆整：}对所有 $q, r : \Q$，
+    \term{可居住}{Inhabited}（即有界）：$\exis{q : \Q} L(q)$ 与 $\exis{r : \Q} U(r)$，
+  \item \term{圆整}{Rounded}：对所有 $q, r : \Q$，
     \index{rounded!Dedekind cut}
     %
     \begin{align*}
@@ -143,8 +143,8 @@
       \qquad\text{且}\\
       U(r) &\Leftrightarrow \exis{q : \Q} (q < r) \land U(q),
     \end{align*}
-  \item \emph{不相交：}对所有 $q : \Q$，$\lnot (L(q) \land U(q))$，
-  \item \emph{定位：}对所有 $q, r : \Q$，$(q < r) \Rightarrow L(q) \lor U(r)$。
+  \item \term{不相交}{Disjoint}：对所有 $q : \Q$，$\lnot (L(q) \land U(q))$，
+  \item \term{定位}{Located}：对所有 $q, r : \Q$，$(q < r) \Rightarrow L(q) \lor U(r)$。
   \index{locatedness}%
   \end{enumerate}
   %
@@ -157,7 +157,7 @@
   \end{equation*}
 \end{defn}
 
-显然 $\dcut(L, U)$ 是纯命题，而 $\Q \to \Omega$ 是集合，所以 Dedekind 实数也构成集合。关于导向扩展实数、上下实数与区间域的 Dedekind 割变体，见
+显然 $\dcut(L, U)$ 是纯命题，而 $\Q \to \Omega$ 是集合，所以 Dedekind 实数也构成集合。关于导向扩展实数、上下实数与区间域的 Dedekind 分割变体，见
 \cref{ex:RD-extended-reals,ex:RD-lower-cuts,ex:RD-interval-arithmetic}。
 
 有一个嵌入 $\Q \to \RD$，把每个有理数 $q : \Q$ 关联到割 $(L_q, U_q)$，其中
@@ -400,14 +400,14 @@ $L_y(q)$。由圆整性，仅存在 $r, s : \Q$ 使 $r < q < s$、$U_x(r)$
 \subsection{Dedekind 实数是 Cauchy 完备的}
 \label{sec:RD-cauchy-complete}
 
-回忆 $x : \N \to \Q$ 是\emph{Cauchy 序列}\indexdef{Cauchy!sequence}，当它满足
+回忆 $x : \N \to \Q$ 是\term{Cauchy 序列}{Cauchy Sequence}\indexdef{Cauchy!sequence}，当它满足
 %
 \begin{equation} \label{eq:cauchy-sequence}
   \prd{\epsilon : \Qp} \sm{n : \N} \prd{m, k \geq n} |x_m - x_k| < \epsilon.
 \end{equation}
 %
 注意我们\emph{没有}对内层存在量词做截断，因为我们确实希望计算收敛速率——没有误差估计的近似信息价值很小。由 \cref{thm:ttac}，\eqref{eq:cauchy-sequence} 给出函数 $M
-: \Qp \to \N$，称为\emph{收敛模}\indexdef{modulus!of convergence}，满足若 $m, k \geq M(\epsilon)$ 则 $|x_m - x_k| < \epsilon$。由此可得对所有 $\delta, \epsilon : \Qp$，有 $|x_{M(\delta/2)} - x_{M(\epsilon/2)}|<
+: \Qp \to \N$，称为\term{收敛模}{Modulus of Convergence}\indexdef{modulus!of convergence}，满足若 $m, k \geq M(\epsilon)$ 则 $|x_m - x_k| < \epsilon$。由此可得对所有 $\delta, \epsilon : \Qp$，有 $|x_{M(\delta/2)} - x_{M(\epsilon/2)}|<
 \delta + \epsilon$。事实上，映射 $(\epsilon \mapsto
 x_{M(\epsilon/2)}) : \Qp \to \Q$ 与原始 Cauchy 条件~\eqref{eq:cauchy-sequence} 对极限携带同样信息。我们将使用这些近似函数，而不是 Cauchy 序列。
 
@@ -487,7 +487,7 @@ x_{M(\epsilon/2)}) : \Qp \to \Q$ 与原始 Cauchy 条件~\eqref{eq:cauchy-sequen
 \subsection{Dedekind 实数是 Dedekind 完备的}
 \label{sec:RD-dedekind-complete}
 
-我们把 \RD 构造为 \Q 上的 Dedekind 割类型。但也可以从任意阿基米德有序域 $F$ 出发，在 $F$ 上构造 Dedekind 割\index{cut!Dedekind}。它们仍构成一个阿基米德有序域 $\bar{F}$，称为\define{$F$ 的 Dedekind 完备化}，%
+我们把 \RD 构造为 \Q 上的 Dedekind 分割类型。但也可以从任意阿基米德有序域 $F$ 出发，在 $F$ 上构造 Dedekind 分割\index{cut!Dedekind}。它们仍构成一个阿基米德有序域 $\bar{F}$，称为\define{$F$ 的 Dedekind 完备化}，%
 \index{completion!Dedekind}%
 \indexsee{Dedekind!completion}{completion, Dedekind}
 并且 $F$ 作为子域嵌入其中。若把该构造应用于
@@ -514,7 +514,7 @@ $<$ 是映射 ${<} : F \to F \to \Omega$。
   \end{equation*}
   %
   （这里用到了 $F$ 对 $\Omega$ 可容许的假设。）
-  则 $(L_x, U_x)$ 是 Dedekind 割。\index{cut!Dedekind}确实：割可居住且圆整，因为
+  则 $(L_x, U_x)$ 是 Dedekind 分割。\index{cut!Dedekind}确实：割可居住且圆整，因为
   $F$ 是阿基米德的且 $<$ 传递；不相交，因为 $<$ 反自反；定位，因为 $<$ 弱线性。令 $e : F \to \RD$ 为映射 $e(x) \defeq (L_x,
   U_x)$。
 
@@ -539,7 +539,7 @@ $<$ 是映射 ${<} : F \to F \to \Omega$。
   q - r$ 即得所需 $r,s$。$e$ 保持乘法留作练习。
 \end{proof}
 
-要证明在 \RD 上取 Dedekind 割不会得到新对象，只需再用一个引理。
+要证明在 \RD 上取 Dedekind 分割不会得到新对象，只需再用一个引理。
 
 \begin{lem} \label{lem:cuts-preserve-admissibility}
   若 $F$ 对 $\Omega$ 可容许，则其 Dedekind 完备化也可容许。
@@ -562,7 +562,7 @@ $<$ 是映射 ${<} : F \to F \to \Omega$。
   %
   \indexdef{complete!ordered field, Dedekind}%
   \indexdef{Dedekind!completeness}%
-  Dedekind 实数是 Dedekind 完备的：对每个实值 Dedekind 割 $(L, U)$，
+  Dedekind 实数是 Dedekind 完备的：对每个实值 Dedekind 分割 $(L, U)$，
   存在唯一 $x : \RD$ 使得对所有 $y :
   \RD$，有 $L(y) = (y < x)$ 且 $U(y) = (x < y)$。
 \end{cor}
@@ -604,7 +604,7 @@ $<$ 是映射 ${<} : F \to F \to \Omega$。
 \end{enumerate}
 
 不过，借助高阶归纳类型，还有第四种解法。我们认为它优于上述任一方案，而且对经典数学家也同样有趣。
-其思想是：Cauchy 实数应当是由~\Q 生成的\emph{自由完备度量空间}。\index{free!complete metric space}
+其思想是：Cauchy 实数应当是由~\Q 生成的\term{自由完备度量空间}{Free Complete Metric Space}。\index{free!complete metric space}
 一般地，构造任意种类的自由对象，都需要把该对象的运算反复施加到生成元上许多次。
 例如，集合 $X$ 上自由群的元素不只是 $X$ 中元素做一次二元乘积与取逆，而是通过反复迭代乘积和取逆得到的词。
 因此，对于 Cauchy 完备化，我们自然也应有同样现象，其中相关「运算」就是「取一个 Cauchy 序列的极限」。
@@ -628,7 +628,7 @@ $<$ 是映射 ${<} : F \to F \to \Omega$。
 然而，对「实数的 Cauchy 序列」我们真正需要的并非一般「距离」概念，而是：对任意 $\epsilon:\Qp$，能够表述「两个实数之间的距离小于 $\epsilon$」。
 这可以由一族二元关系表示，记作 $\mathord{\close\epsilon} : \RC\to\RC\to \prop$。
 $x \close\epsilon y$ 的意图是 $|x - y| < \epsilon$；但由于我们此时还没有减法、绝对值或不等式的概念（毕竟我们正在定义 $\RC$ 本身），就必须在定义 $\RC$ 的同时定义这些关系 $\close\epsilon$。
-并且由于 $\close\epsilon$ 是以两个 $\RC$ 为索引的类型族，普通的互递（高阶）归纳定义不够用；我们需要的是\emph{高阶归纳-归纳定义}。
+并且由于 $\close\epsilon$ 是以两个 $\RC$ 为索引的类型族，普通的互递（高阶）归纳定义不够用；我们需要的是\term{高阶归纳-归纳定义}{Higher Inductive-Inductive Definition}。
 \index{inductive-inductive type!higher}
 
 回忆 \cref{sec:generalizations}：普通归纳-归纳定义允许我们通过同时归纳，定义一个类型及其以该类型为索引的类型族。
@@ -636,13 +636,13 @@ $x \close\epsilon y$ 的意图是 $|x - y| < \epsilon$；但由于我们此时�
 我们不打算在此建立高阶归纳-归纳定义的一般理论，但希望接下来对 $\RC$ 与 $\close\epsilon$ 的描述足以使其思想清晰。
 
 \begin{rmk}
-  我们也可以考虑\emph{高阶归纳-递归定义}：在对 $\RC$ 做\emph{归纳}定义的同时，用 $\RC$ 的\emph{递归}原理定义 $\close\epsilon$。
+  我们也可以考虑\term{高阶归纳-递归定义}{Higher Inductive-Recursive Definition}：在对 $\RC$ 做\emph{归纳}定义的同时，用 $\RC$ 的\emph{递归}原理定义 $\close\epsilon$。
   之所以改走归纳-归纳路线，有两个原因。
   第一，从同伦语义角度看，高阶归纳-递归定义似乎更难正当化。
   第二，也是更重要的，归纳-归纳定义给出更强的归纳原理，而我们要发展 Cauchy 实数哪怕最基础的理论都需要它。
 \end{rmk}
 
-最后，和 \cref{sec:RD-cauchy-complete} 中讨论 Dedekind 实数的 Cauchy 完备性时一样，我们将使用\emph{Cauchy 近似}（\cref{defn:cauchy-approximation}），而不是 Cauchy 序列。
+最后，和 \cref{sec:RD-cauchy-complete} 中讨论 Dedekind 实数的 Cauchy 完备性时一样，我们将使用\term{Cauchy 近似}{Cauchy Approximations}（\cref{defn:cauchy-approximation}），而不是 Cauchy 序列。
 当然，这里我们的 Cauchy 近似由 Cauchy 实数组成，而不是 Dedekind 实数或有理数。
 
 \begin{defn}\label{defn:cauchy-reals}
@@ -652,10 +652,10 @@ $x \close\epsilon y$ 的意图是 $|x - y| < \epsilon$；但由于我们此时�
   \indexsee{Cauchy!real numbers}{real numbers, Cau\-chy}%
   由以下构造子生成：
   \begin{itemize}
-  \item \emph{有理点：}
+  \item \term{有理点}{Rational Points}：
     对任意 $q : \Q$，有一个实数 $\rcrat(q)$。
     \index{rational numbers!as Cauchy real numbers}%
-  \item \emph{极限点：}
+  \item \term{极限点}{Limit Points}：
     对任意 $x : \Qp \to \RC$，若
     %
     \begin{equation}
@@ -667,7 +667,7 @@ $x \close\epsilon y$ 的意图是 $|x - y| < \epsilon$；但由于我们此时�
     \indexdef{Cauchy!approximation}%
     \index{limit!of a Cauchy approximation}%
     %
-  \item \emph{路径：}
+  \item \term{路径}{Paths}：
     对 $u, v : \RC$，若
     %
     \begin{equation}
@@ -930,7 +930,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
 \begin{itemize}
 \item 对每个 $q : \Q$，构造 $f(\rcrat(q)) : A$。
 \item 对每个 Cauchy 近似 $x : \Qp \to \RC$，构造 $f(\rclim(x)) : A$；归纳假设对所有 $\epsilon : \Qp$，$f(x_\epsilon)$ 已定义，并且关于 $\bsim$ 形成一个「Cauchy 近似」，即 $\fall{\epsilon,\delta:\Qp} (f(x_\epsilon) \bsim_{\epsilon+\delta} f(x_\delta))$。
-\item 证明关系族 $\bsim$ 是\emph{分离的}，即对任意 $a,b:A$，
+\item 证明关系族 $\bsim$ 是\term{分离的}{Separated}，即对任意 $a,b:A$，
   \indexdef{relation!separated family of}%
   \indexdef{separated family of relations}%
 \narrowequation{(\fall{\epsilon:\Qp} a\bsim_\epsilon b) \Rightarrow (a=b).}
@@ -1049,7 +1049,7 @@ $\RC$ 的第二个构造子给出函数 $\rclim:\CAP\to\RC$。
 \end{thm}
 
 附加条件~\eqref{RC-sim-rounded}--\eqref{eq:RC-sim-ltri} 实际上是让归纳定义顺利进行所必需的。
-条件~\eqref{RC-sim-rounded} 称为\define{圆整（rounded）}。
+条件~\eqref{RC-sim-rounded} 称为\term{圆整}{Rounded}。
 \indexsee{relation!rounded}{rounded relation}%
 \indexdef{rounded!relation}%
 把它从右往左读得到 $\approx$ 的\define{单调性}，
@@ -2142,21 +2142,21 @@ $\pairr{I, \mathcal{F}}$ 覆盖。
   %
   \begin{enumerate}
 
-  \item \emph{自反性：}
+  \item \term{自反性}{Reflexivity}：
     \index{reflexivity!of inductive cover}%
     对任意 $i : I$，有 $\mathcal{F}(i) \cover \pairr{I, \mathcal{F}}$，
 
-  \item \emph{传递性：}
+  \item \term{传递性}{Transitivity}：
     \index{transitivity!of inductive cover}%
     若 $(q, r) \cover \pairr{J, \mathcal{G}}$ 且 $\fall{j : J} \mathcal{G}(j) \cover \pairr{I,\mathcal{F}}$
     则 $(q, r) \cover \pairr{I, \mathcal{F}}$，
 
-  \item \emph{单调性：}
+  \item \term{单调性}{Monotonicity}：
     \index{monotonicity!of inductive cover}%
     若 $(q, r) \subseteq (s, t)$ 且 $(s,t) \cover \pairr{I, \mathcal{F}}$，则 $(q, r) \cover
     \pairr{I, \mathcal{F}}$，
 
-  \item \emph{局部化：}
+  \item \term{局部化}{Localization}：
     \index{localization of inductive cover}%
     若 $(q, r) \cover (I, \mathcal{F})$，则 $(q, r) \cap (s, t) \cover
     \intfam{i}{I}{(\mathcal{F}(i) \cap (s, t))}$。
@@ -2301,13 +2301,13 @@ $\pairr{I, \mathcal{F}}$ 覆盖。
 
 \index{surreal numbers|(}%
 
-本节我们讨论另一个高阶归纳-归纳类型的例子，它把前文许多线索汇聚在一起：Conway 的\emph{超现实数}域 \NO~\cite{conway:onag}。
+本节我们讨论另一个高阶归纳-归纳类型的例子，它把前文许多线索汇聚在一起：Conway 的\term{超现实数}{Surreal Numbers}域 \NO~\cite{conway:onag}。
 超现实数是（Dedekind）实数（\cref{sec:dedekind-reals}）与序数（\cref{sec:ordinals}）的自然共同推广。
 Conway 在带排中律与选择公理的经典\index{mathematics!classical}数学中，把一个超现实数定义为一对超现实数的\emph{集合}，记作 $\surr L R$，并要求 $L$ 的每个元素都严格小于 $R$ 的每个元素。
 这显然像一个归纳定义，但把它当作归纳定义有三个问题。
 
 首先，该定义需要超现实数之间的（严格）不等关系，因此该关系必须与超现实数类型 \NO 同时定义。
-（Conway 通过先定义\emph{博弈}\index{game!Conway}来回避这个问题；博弈类似超现实数，但去掉了 $L$ 与 $R$ 的相容条件。）
+（Conway 通过先定义\term{博弈}{Games}\index{game!Conway}来回避这个问题；博弈类似超现实数，但去掉了 $L$ 与 $R$ 的相容条件。）
 与 Cauchy 实数的关系 $\closesym$ 一样，这种同时定义\emph{先验地}既可能是归纳-归纳，也可能是归纳-递归。
 出于与 $\closesym$ 相同的理由，我们选择归纳-归纳方式。
 
@@ -2346,7 +2346,7 @@ Conway 把 $<$ 用 $\le$ 来定义，这在经典上合理，但在构造性语�
   \indexdef{cut!of surreal numbers}%
   若 $x$ 由某个切割构造，则记号 $x^L$ 默认假设 $L:\LL$，同理 $x^R$ 默认假设 $R:\RR$。
   这样通常可避免显式命名索引类型 $\LL,\RR$，在同时讨论多个切割时尤为方便。
-  依 Conway 的术语，我们称 $x^L$ 为 $x$ 的\emph{左选项}\indexdef{option of a surreal number}，$x^R$ 为\emph{右选项}。
+  依 Conway 的术语，我们称 $x^L$ 为 $x$ 的\term{左选项}{Left Option}\indexdef{option of a surreal number}，$x^R$ 为\term{右选项}{Right Option}。
 
   路径构造子意味着不同切割可以定义同一个超现实数。
   因而，除非还知道某个超现实数 $x$ 由特定切割给出，否则谈论其左/右选项是没有意义的。
@@ -2424,7 +2424,7 @@ Conway 把 $<$ 用 $\le$ 来定义，这在经典上合理，但在构造性语�
   \end{align*}
   与前面几种情形不同，把二进有理数视作 Dedekind 实数时，此定义是否扩张了 $\iota_{\Q_D}$ 并不显然。
   这将由简单性定理（\cref{thm:NO-simplicity}）推出。
-\item 回忆 \cref{sec:ordinals} 的\emph{序数}\index{ordinal}类型 \ord，它在关系 $<$ 下是良序的，其中 $A<B$ 表示对某个 $b:B$ 有 $A = \ordsl B b$。
+\item 回忆 \cref{sec:ordinals} 的\term{序数}{Ordinals}\index{ordinal}类型 \ord，它在关系 $<$ 下是良序的，其中 $A<B$ 表示对某个 $b:B$ 有 $A = \ordsl B b$。
   我们沿 \ord 的良基递归（\cref{thm:wfrec}）定义 $\iota_{\ord}:\ord\to\NO$\label{ord-into-surreals}：
   \begin{equation*}
     \iota_{\ord}(A) \defeq
@@ -2562,14 +2562,14 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 设 $A$ 是一个类型，配备关系 $\mathord\ble:A\to A\to\prop$ 与 $\mathord\blt:A\to A\to\prop$。
 则可按以下步骤定义 $f:\NO\to A$。
 \begin{enumerate}
-\item 对任意由切割定义的 $x$，在已定义 $f(x^L)$ 与 $f(x^R)$ 且对所有 $L,R$ 满足 $f(x^L)\blt f(x^R)$ 的前提下，我们必须定义 $f(x)$。（这称为递归的\emph{主子句}。）\label{item:NO-rec-primary}
-\item 证明 $\ble$ 是\emph{反对称的}\index{relation!antisymmetric}：若 $a\ble b$ 且 $b\ble a$，则 $a=b$。
+\item 对任意由切割定义的 $x$，在已定义 $f(x^L)$ 与 $f(x^R)$ 且对所有 $L,R$ 满足 $f(x^L)\blt f(x^R)$ 的前提下，我们必须定义 $f(x)$。（这称为递归的\term{主子句}{Primary Clause}。）\label{item:NO-rec-primary}
+\item 证明 $\ble$ 是\term{反对称的}{Antisymmetric}\index{relation!antisymmetric}：若 $a\ble b$ 且 $b\ble a$，则 $a=b$。
 \item 对由切割定义的 $x,y$，若对所有 $L$ 有 $x^L<y$、对所有 $R$ 有 $x<y^R$，并归纳地假设对所有 $L$ 有 $f(x^L)\blt f(y)$、对所有 $R$ 有 $f(x)\blt f(y^R)$，且对所有 $L,R$ 也有 $f(x^L)\blt f(x^R)$ 与 $f(y^L)\blt f(y^R)$，则必须证明 $f(x)\ble f(y)$。
 \item 对由切割定义的 $x,y$ 与某个 $L_0$，若 $x\le y^{L_0}$，并归纳地假设 $f(x)\ble f(y^{L_0})$，且对所有 $L,R$ 有 $f(x^L)\blt f(x^R)$ 与 $f(y^L)\blt f(y^R)$，则必须证明 $f(x)\blt f(y)$。
 \item 对由切割定义的 $x,y$ 与某个 $R_0$，若 $x^{R_0}\le y$，并归纳地假设 $f(x^{R_0})\ble f(y)$，且对所有 $L,R$ 有 $f(x^L)\blt f(x^R)$ 与 $f(y^L)\blt f(y^R)$，则必须证明 $f(x)\blt f(y)$。\label{item:NO-rec-last}
 \end{enumerate}
 最后三条也可更简洁地说成：必须证明按第一条定义的 $f$ 把 $\le$ 映到 $\ble$，把 $<$ 映到 $\blt$。
-我们将这一性质称为\emph{$f$ 保持不等关系}。
+我们将这一性质称为\term{$f$ 保持不等关系}{$f$ Preserves Inequalities}。
 此外，在证明 $f$ 保持不等关系时，可假设当前的 $\le$ 或 $<$ 来自其某个构造子，并可使用归纳假设：$f$ 保持该构造子输入中出现的所有不等关系。
 
 若我们完成了上面的~\ref{item:NO-rec-primary}--\ref{item:NO-rec-last}，就得到 $f:\NO\to A$：它在切割上的计算如~\ref{item:NO-rec-primary} 所指定，且保持所有不等关系：
@@ -2583,7 +2583,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 和 Cauchy 实数的 $(\RC,\closesym)$-递归一样，这个递归原理对定义 \NO 上函数至关重要，因为我们无法先在「预超现实数」上定义函数，再事后证明它尊重相等关系。
 
 \begin{eg}
-  下面定义\emph{取负}函数 $\NO\to\NO$。
+  下面定义\term{取负}{Negation}函数 $\NO\to\NO$。
   我们使用联合递归原理，取 $A\defeq\NO$，并令 $(x\ble y)\defeq (y\le x)$、$(x\blt y)\defeq (y< x)$。
   显然此时 $\ble$ 是反对称的。
 
@@ -2822,7 +2822,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
 \item 新生成对象之间的相等性可以取任意希望的等价关系。\label{item:conway2}
 \end{enumerate}
 \noindent
-条件~\ref{item:conway1} 很自然地可读作对\emph{归纳定义}一般原理的正当化，例如 \cref{sec:strictly-positive,sec:generalizations} 中给出的那些。
+条件~\ref{item:conway1} 很自然地可读作对\term{归纳定义}{Inductive Definition}一般原理的正当化，例如 \cref{sec:strictly-positive,sec:generalizations} 中给出的那些。
 特别地，构造子严格正性的条件可看作「合理构造性」这一说法的形式化。
 条件~\ref{item:conway2} 则提示我们应把这点扩展到各种\emph{高阶}归纳定义，在其中可通过路径构造子，以任意合理方式把对象判等。
 例如 Conway 在下一段说：
@@ -2840,7 +2840,7 @@ $(\NO,\le,<)$ 的互归纳原理适用于三族类型：
   \dots 这个提议并不是要拿某个特定理论来替代 ZF\dots{}
   真正的提议是：我们应赋予自己自由，去创建这类任意的数学理论，同时证明一个元定理，彻底保证任何这类理论都可用任一标准基础理论来形式化。
 \end{quote}
-可以回应说：实际上，单值基础并不是 Conway 所设想「标准基础理论」之一，而更像是可在其中表达「创建新理论能力」并证明 Conway 元定理的\emph{元理论}。
+可以回应说：实际上，单值基础并不是 Conway 所设想「标准基础理论」之一，而更像是可在其中表达「创建新理论能力」并证明 Conway 元定理的\term{元理论}{Metatheory}。
 例如，超现实数正是 Conway 心目中的一种「数学理论」，而我们已看到它可在单值基础内部构造并获得正当化。
 同样，Conway 更早还说过：
 \begin{quote}\footnotesize
@@ -2922,8 +2922,8 @@ Setzer 与 Forsberg~\cite{forsbergfinite} 指出，超现实数及其不等关�
   例如，一个下实数由谓词 $L : \Q \to \Omega$ 给出，它满足：
   %
   \begin{enumerate}
-  \item \emph{可居留：} $\exis{q : \Q} L(q)$，以及
-  \item \emph{圆整：} $L(q) = \exis{r : \Q} q < r \land L(r)$。
+  \item \term{可居留}{Inhabited}： $\exis{q : \Q} L(q)$，以及
+  \item \term{圆整}{Rounded}： $L(q) = \exis{r : \Q} q < r \land L(r)$。
     \index{rounded!Dedekind cut}
   \end{enumerate}
   %

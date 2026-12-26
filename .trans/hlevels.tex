@@ -4,24 +4,24 @@
 \index{n-type@$n$-type|(}%
 \indexsee{h-level}{$n$-type}
 
-同伦论的一个基本概念是\emph{同伦 $n$-型}：在维数 $n$ 以上不含非平凡同伦信息的空间。
+同伦论的一个基本概念是\term{同伦 $n$-型}{Homotopy $n$-Type}：在维数 $n$ 以上不含非平凡同伦信息的空间。
 例如，同伦 $0$-型本质上是一个集合，不含非平凡路径；而同伦 $1$-型可以含有非平凡路径，但路径之间没有非平凡路径。
-同伦 $n$-型也称为\emph{$n$-截断空间}。
+同伦 $n$-型也称为\term{$n$-截断空间}{$n$-Truncated Spaces}。
 我们已在 \cref{sec:basics-sets} 中提到这一概念；本章的第一个目标是在同伦类型论中给出它的精确定义。
 
-与截断性对偶的概念是连通性：若一个空间在维数 $n$ 及\emph{以下}没有非平凡同伦信息，则称其为\emph{$n$-连通}。
+与截断性对偶的概念是连通性：若一个空间在维数 $n$ 及\emph{以下}没有非平凡同伦信息，则称其为\term{$n$-连通}{$n$-Connected}。
 例如，若一个空间只有一个连通分支，则它是 $0$-连通（也简称「连通」）；若它还没有非平凡环路，则它是 $1$-连通（也称「单连通」）（尽管它可能有环路之间的更高阶非平凡环路\index{loop!n-@$n$-}）。
 
 将这两个概念扩展到映射时，它们的对偶性最容易看出。
-若一个映射的所有纤维都满足相应性质，我们称该映射为\emph{$n$-截断}或\emph{$n$-连通}。
-于是，$n$-连通映射与 $n$-截断映射构成\emph{正交分解系统}中的两类映射，
+若一个映射的所有纤维都满足相应性质，我们称该映射为\term{$n$-截断}{$n$-Truncated}或\term{$n$-连通}{$n$-Connected}。
+于是，$n$-连通映射与 $n$-截断映射构成\term{正交分解系统}{Orthogonal Factorization System}中的两类映射，
 \index{orthogonal factorization system}
 \indexsee{factorization!system, orthogonal}{orthogonal factorization system}
 即每个映射都可唯一分解为先一个 $n$-连通映射，再一个 $n$-截断映射。
 
 在 $n={-1}$ 的情形下，$n$-截断映射是嵌入，而 $n$-连通映射是满射，如 \cref{sec:mono-surj} 所定义。
 因此，$n$-连通分解系统是集合间函数标准像分解（先满后单）的巨大推广。
-在本章末尾，我们还将简要勾勒一个更一般的理论：任何类型论中的\emph{模态}都会导出一个类似的分解系统。
+在本章末尾，我们还将简要勾勒一个更一般的理论：任何类型论中的\term{模态}{Modality}都会导出一个类似的分解系统。
 
 
 \section{\texorpdfstring{$n$}{n}-型的定义}
@@ -37,7 +37,7 @@
     \prd{x,y : X} \istype{n'}(\id[X]{x}{y}) & \text{ if } n = n'+1.
   \end{cases}
   \]
-  我们称 $X$ 为一个\define{$n$-型}，或有时称其为\emph{$n$-截断}，
+  我们称 $X$ 为一个\define{$n$-型}，或有时称其为\term{$n$-截断}{$n$-Truncated}，
   \indexdef{n-type@$n$-type}%
   \indexsee{n-truncated@$n$-truncated!type}{$n$-type}%
   \indexsee{type!n-type@$n$-type}{$n$-type}%
@@ -166,7 +166,7 @@
 将此与 \cref{thm:ntypes-sigma} 结合可知：对任意 $n$-型之间的函数 $f:A\to C$ 与 $g:B\to C$，其拉回\index{pullback}
 \[ A\times_C B \defeq \sm{x:A}{y:B} (f(x)=g(y)) \]
 （见 \cref{ex:pullback}）也是 $n$-型。
-更一般地，$n$-型对所有\emph{极限}封闭。
+更一般地，$n$-型对所有\term{极限}{Limits}封闭。
 
 \begin{thm}\label{thm:hlevel-prod}
  设 $n\geq -2$，并给定 $A : \type$ 与 $B : A \to \type$。
@@ -237,8 +237,8 @@
 
 \index{set|(}%
 
-在 \cref{sec:basics-sets} 中，我们将类型 $X$ 定义为\emph{集合}，若对所有 $x, y : X$ 与 $p, q : x =_X y$ 都有 $p = q$。
-在传统类型论中，这一性质称为\define{恒等证明唯一性（UIP）}。
+在 \cref{sec:basics-sets} 中，我们将类型 $X$ 定义为\term{集合}{Set}，若对所有 $x, y : X$ 与 $p, q : x =_X y$ 都有 $p = q$。
+在传统类型论中，这一性质称为\term{恒等证明唯一性}{UIP}。
 \indexdef{uniqueness!of identity proofs}%
 我们还看到，它等价于上一节意义下的 $0$-型。
 下面给出另一个等价刻画，涉及 Streicher 的 ``Axiom K'' \cite{Streicher93}：
@@ -316,7 +316,7 @@ $R(x,y)$ 逻辑等价，因此它们必然等价。
 \end{cor}
 
 另一种证明类型为集合的便捷方法如下。
-回忆 \cref{sec:intuitionism}：若类型 $X$ 具有\emph{可判定相等性}
+回忆 \cref{sec:intuitionism}：若类型 $X$ 具有\term{可判定相等性}{Decidable Equality}
 \index{decidable!equality|(}%
 即对所有 $x, y : X$ 都有
 \[(x =_X y) + \neg (x =_X y).\]
@@ -354,7 +354,7 @@ $x,y:X$ 都有 $\neg\neg(x=y)\to(x=y)$。因此，Hedberg 定理由
 当然，该定理与 \cref{thm:not-lem} 有紧密联系。
 命题 \LEM{\infty}（被 \cref{thm:not-lem} 否定）显然蕴含每个类型都有可判定相等性，从而都是集合；而我们知道这并不成立。
 \index{excluded middle}%
-注意，相容的公理 \LEM{}（见 \cref{sec:intuitionism}）只蕴含每个类型都具有\emph{仅仅可判定的相等性}，即对任意 $A$ 有
+注意，相容的公理 \LEM{}（见 \cref{sec:intuitionism}）只蕴含每个类型都具有\term{仅仅可判定的相等性}{Merely Decidable Equality}，即对任意 $A$ 有
 \indexdef{equality!merely decidable}%
 \indexdef{merely!decidable equality}%
 \[ \prd{a,b:A} (\brck{a=b} + \neg\brck{a=b}). \]
@@ -525,7 +525,7 @@ h(r))$。
 特别地，若 $E$ 是某个 $n$-型，我们可考虑对 $A$ 每个点都取值为 $E$ 的常值类型族。
 \symlabel{extend}
 \index{recursion principle!for truncation}%
-于是，每个映射 $f:A\to{}E$ 都可延拓为映射 $\extend{f}:\trunc nA\to{}E$，其定义为 $\extend{f}(\tproj na)\defeq f(a)$；这就是\emph{递归原理}，用于 $\trunc n A$。
+于是，每个映射 $f:A\to{}E$ 都可延拓为映射 $\extend{f}:\trunc nA\to{}E$，其定义为 $\extend{f}(\tproj na)\defeq f(a)$；这就是\term{递归原理}{Recursion Principle}，用于 $\trunc n A$。
 
 归纳原理还蕴含了这类函数的唯一性原理。
 \index{uniqueness!principle, propositional!for functions on a truncation}%
@@ -548,7 +548,7 @@ h(r))$。
   而映射 $\extend{g\circ\tprojf n}$ 与 $g$ 相等，因为它们都把 $\tproj na$ 送到 $g(\tproj na)$。
 \end{proof}
 
-用范畴语言说，这表示 $n$-型构成类型范畴的一个\emph{反射子范畴}。
+用范畴语言说，这表示 $n$-型构成类型范畴的一个\term{反射子范畴}{Reflective Subcategory}。
 \index{reflective!subcategory}%
 （要把这句话完全精确地表述出来，应使用 $(\infty,1)$-范畴语言。）
 \index{.infinity1-category@$(\infty,1)$-category}%
@@ -558,7 +558,7 @@ h(r))$。
 \begin{equation}
   \mathsf{nat}^f_n : \prd{a:A} \trunc n f(\tproj n a) = \tproj n {f(a)},\label{eq:trunc-nat}
 \end{equation}
-表达了\emph{自然性}（关于映射 $\tprojf n$）。
+表达了\term{自然性}{Naturality}（关于映射 $\tprojf n$）。
 
 唯一性蕴含函子律，例如 $\trunc n {g\circ f} = \trunc n g \circ \trunc n f$ 与 $\trunc n{\idfunc[A]} = \idfunc[\trunc n A]$，并附带相应的一致性律。
 我们还有更高阶的函子性，例如：
@@ -778,7 +778,7 @@ $\tproj n p:P(\tproj{n+1}x,\tproj{n+1}y)$。
 回忆 \cref{sec:colimits} 中的以下定义。
 
 \begin{defn}
-  一个 \define{跨图（span）} % in $\P$
+  一个 \term{跨图}{Span} % in $\P$
   \indexdef{span} %
   是一个五元组 $\Ddiag=(A,B,C,f,g)$，其中 % $A,B,C:\P$ and
   $f:C\to{}A$ 且 $g:C\to{}B$。
@@ -1049,7 +1049,7 @@ $\tproj n p:P(\tproj{n+1}x,\tproj{n+1}y)$。
 \label{sec:connectivity}
 
 $n$-类型是指在维度 $n$ 以上不含有趣信息的类型。
-相对地，\emph{$n$-连通类型}是指在维度 $n$ 以下不含有趣信息的类型。
+相对地，\term{$n$-连通类型}{$n$-Connected Type}是指在维度 $n$ 以下不含有趣信息的类型。
 事实表明，对函数研究一个更一般的对应概念同样很自然。
 
 \begin{defn}
@@ -1851,10 +1851,10 @@ $n$-类型的两个基本性质在一般反射子宇宙中\emph{不}再自动成
 \end{cor}
 
 因此，模态可被识别为对 $\Sigma$-类型封闭的反射子宇宙。
-「\emph{modality}」这一名称当然来自\emph{模态逻辑}\index{modal!logic}，后者研究可以形成「可能 $A$」（通常记作 $\diamond A$）或「必然 $A$」（通常记作 $\Box A$）等命题的逻辑。
+「\emph{modality}」这一名称当然来自\term{模态逻辑}{Modal Logic}\index{modal!logic}，后者研究可以形成「可能 $A$」（通常记作 $\diamond A$）或「必然 $A$」（通常记作 $\Box A$）等命题的逻辑。
 符号 $\modal$ 作为任意模态算子\index{modal!operator}的记号也较常见。 % (rather than a specific one such as $\diamond$ or $\Box$).
 在命题即类型原则下，模态逻辑意义下的模态对应于作用在\emph{类型}上的一个运算，而 \cref{defn:modality} 看起来正是对此类运算的合理定义方式。
-（更精确地说，我们或许应称其为\emph{幂等单子模态}；见本节注记。）
+（更精确地说，我们或许应称其为\term{幂等单子模态}{Idempotent, Monadic Modalities}；见本节注记。）
 \index{idempotent!modality}%
 如 \cref{subsec:when-trunc} 所述，通常我们可用副词来非形式地谈论这些模态\index{adverb}，例如命题截断对应的 ``merely''\index{merely}，以及恒等模态对应的 ``purely''\index{purely}
 \index{identity!modality}%
@@ -1873,7 +1873,7 @@ $n$-类型的两个基本性质在一般反射子宇宙中\emph{不}再自动成
 \index{unique!factorization system}%
 特别地，我们得到一个正交分解系统。
 
-一类重要但\emph{不}包含 $n$-截断的模态是\emph{左正合}模态：即函子 $\modal$ 除保持有限乘积外，还保持拉回。
+一类重要但\emph{不}包含 $n$-截断的模态是\term{左正合}{Left Exact}模态：即函子 $\modal$ 除保持有限乘积外，还保持拉回。
 \index{topology!Lawvere-Tierney}%
 这在初等拓扑斯\index{topos}理论中是 ``Lawvere-Tierney\index{Lawvere}\index{Tierney} 拓扑'' 的范畴化，
 并在高阶范畴语义中对应于子-$(\infty,1)$-拓扑斯。
@@ -1902,7 +1902,7 @@ $n$-连通空间与函数的概念在经典同伦论中也很传统；不过如�
 \emph{简单}类型论中的模态算子\index{modal!operator}已被广泛研究；见例如~\cite{modalTT}。在依值类型论设定下，\cite{ab:bracket-types} 把命题截断（$(-1)$-截断）这一特例作为模态算子\index{modal!operator}处理。这里给出的发展在吸收拓扑斯理论思想的同时，大幅扩展并推广了该工作。\index{topos}
 
 一般而言，模态算子\index{modal!operator}至少有两种风格：一种如 $\diamond$（「可能」），满足 $A\Rightarrow \diamond A$；另一种如 $\Box$（「必然」），满足 $\Box A \Rightarrow A$。
-当它们还\emph{幂等}（即 $\diamond A = \diamond{\diamond A}$ 或 $\Box A = \Box{\Box A}$）时，前者可识别为反射子范畴（等价地，幂等单子），后者可识别为余反射子范畴（等价地，幂等余单子）。
+当它们还\term{幂等}{Idempotent}（即 $\diamond A = \diamond{\diamond A}$ 或 $\Box A = \Box{\Box A}$）时，前者可识别为反射子范畴（等价地，幂等单子），后者可识别为余反射子范畴（等价地，幂等余单子）。
 \index{monad}
 \index{comonad}
 不过在依值类型论中，处理余单子型更棘手，因为它们较少在拉回下稳定，因此不能解释为宇宙 \UU 上的运算。
@@ -1911,7 +1911,7 @@ $n$-连通空间与函数的概念在经典同伦论中也很传统；不过如�
 在计算方面，单子（因此也包括模态\index{modality}）常用于函数式编程中对计算效应建模~\cite{Moggi89}。%
 \index{programming}%
 \index{computational effect}
-若一个计算在执行时不产生副作用（如向屏幕打印信息、播放音乐或通过网络发送数据），则称其为\emph{纯}计算。
+若一个计算在执行时不产生副作用（如向屏幕打印信息、播放音乐或通过网络发送数据），则称其为\term{纯}{Pure}计算。
 存在「纯函数式」编程语言，如 Haskell\index{Haskell}，其中技术上只能写纯函数：副作用通过对输出类型施加「单子」来表示。
 例如，类型 $\mathsf{Int}\to\mathsf{Int}$ 的函数是纯的，而类型 $\mathsf{Int}\to \mathsf{IO}(\mathsf{Int})$ 的函数在计算结果过程中可以执行输入输出；这里的 $\mathsf{IO}$ 就是一个单子。
 \index{purely}%
@@ -1934,9 +1934,9 @@ $n$-连通空间与函数的概念在经典同伦论中也很传统；不过如�
 
 \begin{ex}\label{ex:s2-colim-unit}
   在本题中，我们考虑如下较一般的余极限概念。
-  定义一个\define{图（graph）}\indexdef{graph} $\Gamma$，其数据为类型 $\Gamma_0$ 与族 $\Gamma_1 : \Gamma_0 \to \Gamma_0 \to \UU$。
-  一个定义在图 $\Gamma$ 上的\define{图表（diagram）}\index{diagram}（类型图表）由族 $F:\Gamma_0 \to \UU$ 组成，并且对每个 $x,y:\Gamma_0$ 给定函数 $F_{x,y}:\Gamma_1(x,y) \to F(x) \to F(y)$。
-  该图表的\define{余极限（colimit）}\index{colimit!of types} 是如下高阶归纳类型 $\colim(F)$，由以下构造子生成：
+  定义一个\term{图}{Graph}\indexdef{graph} $\Gamma$，其数据为类型 $\Gamma_0$ 与族 $\Gamma_1 : \Gamma_0 \to \Gamma_0 \to \UU$。
+  一个定义在图 $\Gamma$ 上的\term{图表}{Diagram}\index{diagram}（类型图表）由族 $F:\Gamma_0 \to \UU$ 组成，并且对每个 $x,y:\Gamma_0$ 给定函数 $F_{x,y}:\Gamma_1(x,y) \to F(x) \to F(y)$。
+  该图表的\term{余极限}{Colimit}\index{colimit!of types} 是如下高阶归纳类型 $\colim(F)$，由以下构造子生成：
   \begin{itemize}
   \item 对每个 $x:\Gamma_0$，有函数 $\inc_x:F(x) \to \colim(F)$，以及
   \item 对每个 $x,y:\Gamma_0$、$\gamma:\Gamma_1(x,y)$、$a:F(x)$，有路径 $\inc_y(F_{x,y}(\gamma,a)) = \inc_x(a)$。
@@ -2071,8 +2071,8 @@ $n$-连通空间与函数的概念在经典同伦论中也很传统；不过如�
   本题中，我们考虑一种比 \cref{ex:s2-colim-unit} 略复杂的余极限概念。
   定义\define{带复合的图}\indexdef{graph!with composition} $\Gamma$ 为：它是 \cref{ex:s2-colim-unit} 意义下的图，并且对每个 $x,y,z:\Gamma_0$ 给定函数 $\Gamma_1(y,z) \to \Gamma_1(x,y) \to \Gamma_1(x,z)$，记作 $\delta\mapsto\gamma \mapsto \delta \circ \gamma$。
   （例如，\cref{cha:category-theory} 中任意预范畴都是一个带复合的图。）
-  定义在带复合图 $\Gamma$ 上的\define{图表（diagram）}\index{diagram} $F$，由底层图上的一个图表组成，并且对每个 $x,y,z:\Gamma_0$、$\gamma:\Gamma_1(x,y)$、$\delta:\Gamma_1(y,z)$，给出同伦 $\cmp_{x,y,z}(\delta,\gamma) : F_{y,z}(\delta) \circ F_{x,y}(\gamma) \htpy F_{x,z}(\delta\circ\gamma)$。
-  该图表的\define{余极限（colimit）}\index{colimit!of types} 是如下高阶归纳类型 $\colim(F)$，由以下构造子生成：
+  定义在带复合图 $\Gamma$ 上的\term{图表}{Diagram}\index{diagram} $F$，由底层图上的一个图表组成，并且对每个 $x,y,z:\Gamma_0$、$\gamma:\Gamma_1(x,y)$、$\delta:\Gamma_1(y,z)$，给出同伦 $\cmp_{x,y,z}(\delta,\gamma) : F_{y,z}(\delta) \circ F_{x,y}(\gamma) \htpy F_{x,z}(\delta\circ\gamma)$。
+  该图表的\term{余极限}{Colimit}\index{colimit!of types} 是如下高阶归纳类型 $\colim(F)$，由以下构造子生成：
   \begin{itemize}
   \item 对每个 $x:\Gamma_0$，有函数 $\inc_x:F(x) \to \colim(F)$，
   \item 对每个 $x,y:\Gamma_0$、$\gamma:\Gamma_1(x,y)$、$a:F(x)$，有路径 $\glue_{x,y}(\gamma,a) : \inc_y(F_{x,y}(\gamma,a)) = \inc_x(a)$，以及

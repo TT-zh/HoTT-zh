@@ -4,7 +4,7 @@
 \index{acceptance|(}
 
 在本章中，我们在类型论内部发展一些同伦理论。我们采用
-\cref{cha:basics} 引入的同伦理论\emph{综合方法}：空间、点、路径与同伦是基本概念，
+\cref{cha:basics} 引入的同伦理论\term{综合方法}{Synthetic Approach}：空间、点、路径与同伦是基本概念，
 它们由类型及其元素来表示，尤其是恒等类型。路径与同伦的代数结构由类型上的自然
 $\infty$-群胚
 \index{.infinity-groupoid@$\infty$-groupoid}%
@@ -72,13 +72,13 @@ $\infty$-群胚运算的计算构成，其风格与计算机科学家使用类�
 \index{classical!homotopy theory|(}%
 同伦理论是代数拓扑的一个分支，它使用群论等抽象代数工具来研究空间的性质。
 同伦论研究者关心的一个问题是如何判断两个空间是否相同，
-其中「相同」指的是\emph{同伦等价}
+其中「相同」指的是\term{同伦等价}{Homotopy Equivalence}
 \index{homotopy!equivalence!topological}%
 （存在来回的连续映射，且它们的复合在同伦意义下等于恒等——这使我们可以「修正」那些
 不能严格复合为恒等的映射）。判断两个空间是否相同的一种常见方法
-是计算与空间关联的\emph{代数不变量}，
-其中包括它的\emph{同伦群}、\emph{同调群}与
-\emph{上同调群}。
+是计算与空间关联的\term{代数不变量}{Algebraic Invariants}，
+其中包括它的\term{同伦群}{Homotopy Groups}、\term{同调群}{Homology Groups}与
+\term{上同调群}{Cohomology Groups}。
 \index{homology}%
 \index{cohomology}%
 同伦等价空间的同伦/（上）同调群同构，因此若两个空间的这些群不同，
@@ -88,7 +88,7 @@ $\infty$-群胚运算的计算构成，其风格与计算机科学家使用类�
 但它有一个「洞」这一全局差异，
 该差异可在这两个空间的同伦群中体现出来。
 
-同伦群最简单的例子是\emph{基本群}
+同伦群最简单的例子是\term{基本群}{Fundamental Group}
 \index{fundamental!group}%
 ，记作 $\pi_1(X,x_0$)：给定空间 $X$ 及其中一点 $x_0$，
 可以构造一个群，其元素是在 $x_0$ 处的回路
@@ -102,7 +102,7 @@ $\infty$-群胚运算的计算构成，其风格与计算机科学家使用类�
 所以基本群中存在非平凡元素。
 
 \index{homotopy!group}
-\emph{高阶同伦群}提供了关于空间的额外信息。
+\term{高阶同伦群}{Higher Homotopy Groups}提供了关于空间的额外信息。
 固定 $X$ 中一点 $x_0$，并考虑常值路径
 $\refl{x_0}$。则 $\refl{x_0}$ 到自身之间同伦的同伦类形成一个群
 $\pi_2(X,x_0)$，它反映该空间的二维结构。接着 $\pi_3(X,x_0$)
@@ -305,10 +305,10 @@ $\Z$ 按定义是集合（它是一个集合商；见 \cref{defn-Z,Z-quotient-by
 我们的证明可视作该证明的类型论版本，其中覆盖空间在这里表现为纤维为集合的纤维化。
 \index{fibration}%
 \index{total!space}%
-回忆：在同伦理论中，空间 $B$ 上的\emph{纤维化}对应于类型论中的类型族 $B\to\type$。
+回忆：在同伦理论中，空间 $B$ 上的\term{纤维化}{Fibrations}对应于类型论中的类型族 $B\to\type$。
 \index{path!fibration}%
 \index{fibration!of paths}%
-特别地，对点 $x_0:B$，类型族 $(x\mapsto (x_0=x))$ 对应于\emph{路径纤维化} $P_{x_0} B \to B$：其中 $P_{x_0} B$ 的点是从 $x_0$ 出发到达 $B$ 中某点的路径，而到 $B$ 的映射取该路径的另一端点。
+特别地，对点 $x_0:B$，类型族 $(x\mapsto (x_0=x))$ 对应于\term{路径纤维化}{Path Fibration} $P_{x_0} B \to B$：其中 $P_{x_0} B$ 的点是从 $x_0$ 出发到达 $B$ 中某点的路径，而到 $B$ 的映射取该路径的另一端点。
 这个总空间 $P_{x_0} B$ 是可缩的，因为我们可以把任意路径「缩回」到其起点 $x_0$——我们已在 \cref{thm:contr-paths} 见过其类型论版本。
 此外，$x_0$ 处的纤维就是回路空间\index{loop space} $\Omega(B,x_0)$——在类型论中，这由回路空间定义即可直接看出。
 
@@ -342,7 +342,7 @@ $\Z$ 按定义是集合（它是一个集合商；见 \cref{defn-Z,Z-quotient-by
 它是一个纤维化，并且每个点上的纤维都同构于整数。\index{integers}
 若把底部沿逆时针方向绕一圈的路径提升上去，就会在螺旋线上升一层，使纤维中的整数加一。
 同理，沿顺时针方向绕一圈对应于在螺旋线下降一层，使这个计数减一。
-这个纤维化称为圆的\emph{通用覆盖}。
+这个纤维化称为圆的\term{通用覆盖}{Universal Cover}。
 \index{universal!cover}%
 \index{cover!universal}%
 \index{covering space!universal}%
@@ -405,7 +405,7 @@ $\opp{\lloop}$ 对应前驱函数：
 第二个等式由第一个推出，因为 $\transfib{B}{p}{\blank}$ 与 $\transfib{B}{\opp p}{\blank}$ 总互为逆，因此 $\transfib\code {\opp \lloop}{\blank}$ 必为 $\Zsuc$ 的逆。
 \end{proof}
 
-现在可以看出我们最初方法的问题：我们只在纤维 $\Omega(\Sn^1)$ 与 \Z 上定义了 $f$ 与 $g$，而实际上应在 $\Sn^1$ 上定义整个\emph{纤维化态射}。
+现在可以看出我们最初方法的问题：我们只在纤维 $\Omega(\Sn^1)$ 与 \Z 上定义了 $f$ 与 $g$，而实际上应在 $\Sn^1$ 上定义整个\term{纤维化态射}{Morphism of Fibrations}。
 在类型论中，这意味着我们应定义如下类型的函数
 \begin{align}
   \prd{x:\Sn^1} &((\base=x) \to \code(x)) \qquad\text{和/或} \label{eq:pi1s1-encode}\\
@@ -417,13 +417,13 @@ $\opp{\lloop}$ 对应前驱函数：
 
 到这里，完成证明有两条路径。
 我们可以继续模仿经典论证，构造~\eqref{eq:pi1s1-encode} 或~\eqref{eq:pi1s1-decode}（选哪一个都可以），证明总空间之间的同伦等价会在纤维上诱导等价，然后再证明通用覆盖的总空间可缩。
-最早的 $\Omega(\Sn^1)=\Z$ 类型论证明走的就是这条路；我们称之为\emph{同伦论式}证明。
+最早的 $\Omega(\Sn^1)=\Z$ 类型论证明走的就是这条路；我们称之为\term{同伦论式}{Homotopy-Theoretic}证明。
 
 但后来我们发现还有另一种证明，它更具类型论风格，也更贴近 \cref{sec:compute-coprod,sec:compute-nat} 中的证明。
 在该证明中，我们直接构造~\eqref{eq:pi1s1-encode} 和~\eqref{eq:pi1s1-decode} 两个函数，并通过计算证明它们互为逆。
-我们称其为\emph{编码-解码}证明，因为我们把~\eqref{eq:pi1s1-encode} 与~\eqref{eq:pi1s1-decode} 分别称作 \emph{encode} 与 \emph{decode}。
+我们称其为\term{编码-解码}{Encode-Decode}证明，因为我们把~\eqref{eq:pi1s1-encode} 与~\eqref{eq:pi1s1-decode} 分别称作 \emph{encode} 与 \emph{decode}。
 这两种证明都使用了上面相同的覆盖构造。
-经典证明是由总空间等价推出纤维等价，而编码-解码证明则把逆映射（\emph{decode}）显式构造为纤维间映射。
+经典证明是由总空间等价推出纤维等价，而编码-解码证明则把\term{逆映射}{Decode}显式构造为纤维间映射。
 经典证明使用可缩性，而编码-解码证明使用路径归纳、圆归纳与整数归纳。
 这些本质上仍是证明可缩性所用工具——实际上，路径归纳\emph{本质上就是}路径纤维化与 $\mathsf{transport}$ 复合后的可缩性——但其使用方式不同。
 
@@ -468,7 +468,7 @@ $\transfib{\code} {\lloop \ct \lloop}{\blank}$ 是
 \]
 把这串函数复合作用于 0，就会得到路径的
 \index{winding!number}%
-\emph{绕数}——即在消去逆元后，它绕圆的次数，以及其正负方向。
+\term{绕数}{Winding Number}——即在消去逆元后，它绕圆的次数，以及其正负方向。
 因此，$\encode$ 的计算行为来自高阶归纳类型与泛等的化简规则，
 以及 $\mathsf{transport}$ 对复合与逆元的作用。
 
@@ -659,7 +659,7 @@ $\trunc 0 {\Omega^{n}(\Sn ^1)} = \trunc 0 {\Omega^{n-1}(\Omega{\Sn ^1})} = \trun
 \subsection{作为恒等系统的通用覆盖}
 \label{sec:pi1s1-idsys}
 
-注意纤维化 $\code:\Sn^1\to\type$ 连同 $0:\code(\base)$，按 \cref{defn:identity-systems} 的意义构成一个\emph{带点谓词}。
+注意纤维化 $\code:\Sn^1\to\type$ 连同 $0:\code(\base)$，按 \cref{defn:identity-systems} 的意义构成一个\term{带点谓词}{Pointed Predicate}。
 从这个观点看，\cref{subsec:pi1s1-encode-decode} 的编码-解码证明是在证明 \code 满足 \cref{thm:identity-systems}\ref{item:identity-systems3}，而 \cref{subsec:pi1s1-homotopy-theory} 的同伦论式证明是在证明它满足 \cref{thm:identity-systems}\ref{item:identity-systems4}。
 这提示了第三种做法。
 
@@ -873,8 +873,8 @@ $\trunc 0 {\Omega^{n}(\Sn ^1)} = \trunc 0 {\Omega^{n-1}(\Omega{\Sn ^1})} = \trun
 
 若函数 $f:X\to Y$ 的陪域配备了基点 $y_0:Y$，则我们把 $f$ 在 $y_0$ 上的纤维 $F\defeq \hfib f {y_0}$ 称为\define{$f$ 的纤维}\index{fiber}。
 （若 $Y$ 连通，则 $F$ 在纯等价意义下是唯一确定的；见 \cref{ex:unique-fiber}。）
-现在我们说明：若 $X$ 也是带基点的且 $f$ 保持基点，则 $F$、$X$ 与 $Y$ 的同伦群之间存在一个关系，其形式是一个\emph{长正合序列}。
-我们将通过与此类 $f$ 相关的\emph{纤维序列}导出该结果。
+现在我们说明：若 $X$ 也是带基点的且 $f$ 保持基点，则 $F$、$X$ 与 $Y$ 的同伦群之间存在一个关系，其形式是一个\term{长正合序列}{Long Exact Sequence}。
+我们将通过与此类 $f$ 相关的\term{纤维序列}{Fiber Sequence}导出该结果。
 
 \begin{defn}\label{def:pointedmap}
   带基点类型 $(X,x_0)$ 与 $(Y,y_0)$ 之间的\define{带基点映射}
@@ -974,9 +974,9 @@ $\trunc 0 {\Omega^{n}(\Sn ^1)} = \trunc 0 {\Omega^{n-1}(\Omega{\Sn ^1})} = \trun
 \]
 因此，当 $k$ 为奇数时，$k$ 重环路映射上会出现负号。
 
-由该纤维序列我们将推出一个\emph{带基点集合的正合序列}。
+由该纤维序列我们将推出一个\term{带基点集合的正合序列}{Exact Sequence of Pointed Sets}。
 \index{image}%
-设 $A$ 和 $B$ 是集合，$f:A\to B$ 是函数。由 \cref{defn:modal-image} 回忆\emph{像}的定义：$\im(f)$ 可视为 $B$ 的子集：
+设 $A$ 和 $B$ 是集合，$f:A\to B$ 是函数。由 \cref{defn:modal-image} 回忆\term{像}{Image}的定义：$\im(f)$ 可视为 $B$ 的子集：
 \[\im(f) \defeq \setof{b:B | \exis{a:A} f(a)=b}. \]
 若进一步 $A$ 与 $B$ 都是带基点集合，基点分别为 $a_0$ 与 $b_0$，且 $f$ 是带基点映射，则定义 $f$ 的\define{核}
 \indexdef{kernel}%
@@ -1522,7 +1522,7 @@ $A\vee B$ 定义为 $A\xleftarrow{a_0}
 \end{align*}
 
 \begin{rmk}
-  在经典代数拓扑中，通常考虑\emph{约化悬垂}，即把路径 $\merid(x_0)$ 收缩到一点，从而将 $\north$ 与 $\south$ 识别。
+  在经典代数拓扑中，通常考虑\term{约化悬垂}{Reduced Suspension}，即把路径 $\merid(x_0)$ 收缩到一点，从而将 $\north$ 与 $\south$ 识别。
   约化与非约化悬垂同伦等价，因此在纯同伦论视角下二者无差别；而高阶归纳类型本来也只允许我们在高路径意义下「识别」点，因此在同伦类型论中考虑约化悬垂并无特别必要。
   不过，我们这里的悬垂是「非约化」的，这也是在 $\sigma$ 定义中出现（可能出乎意料的）$\opp{\merid(x_0)}$ 的原因。
 \end{rmk}
@@ -1792,10 +1792,10 @@ van Kampen 定理用于计算（同伦）余推空间的基本群 $\pi_1$。
 在 \cref{sec:pi1-s1-intro}（以及 \cref{sec:compute-coprod,sec:compute-nat}）中，我们用它刻画了某个（高阶）归纳类型 $W$ 的路径空间，从而作为推论得到环路空间 $\Omega(W)$ 的刻画，并进一步得到其 0-截断 $\pi_1(W)$ 的刻画。
 而在 van Kampen 定理中，我们的目标只是刻画基本群 $\pi_1(W)$，并没有可直接利用的环路空间或路径空间的显式描述。
 
-事实证明，我们可以直接将同一技巧用于路径纤维化的截断版本，于是不仅能刻画基本\emph{群} $\pi_1(W)$，还能刻画整个基本\emph{群胚}。
+事实证明，我们可以直接将同一技巧用于路径纤维化的截断版本，于是不仅能刻画基本\term{群}{Group} $\pi_1(W)$，还能刻画整个基本\term{群胚}{Groupoid}。
 \index{fundamental!pregroupoid}%
 更具体地，对类型 $X$，记 $\Pi_1 X: X\to X\to \type$ 为其恒等类型的 $0$-截断，即 $\Pi_1 X(x,y) \defeq \trunc0{x=y}$。
-注意这诱导出预群胚（pregroupoid）运算
+注意这诱导出\term{预群胚}{Pregroupoid}运算
 \begin{align*}
   (\blank\ct\blank) &\;:\; \Pi_1X(x,y) \to \Pi_1X(y,z) \to \Pi_1X(x,z)\\
   \opp{(\blank)} &\;:\; \Pi_1X(x,y) \to \Pi_1X(y,x)\\
@@ -1993,7 +1993,7 @@ van Kampen 定理用于计算（同伦）余推空间的基本群 $\pi_1$。
   则 $P \eqvsym S^1$。
   检查（例如）$\code(i(\ttt),i(\ttt))$ 的定义可见：路径都可视作平凡，因此唯一信息在于元素序列 $x_1,y_1,\dots,x_n,y_n: \bool$。
   进一步地，若某个 $k$ 满足 $x_k=y_k$ 或 $y_k=x_{k+1}$，则集合商关系允许我们把这两个元素同时删去。
-  因而每个序列都等于一个规范的\emph{约化}序列，其中相邻元素不相等。
+  因而每个序列都等于一个规范的\term{约化}{Reduced}序列，其中相邻元素不相等。
   显然，这样的约化序列由其长度（自然数 $n$）唯一确定；并且当 $n>1$ 时，再加上 $x_1$ 是 $\bfalse$ 还是 $\btrue$ 的信息即可唯一确定整个序列。
   这些数据当然可以识别为一个整数：$n$ 给绝对值，$x_1$ 编码符号。
   因而我们重新得到 $\pi_1(S^1)\cong \Z$。
@@ -2019,9 +2019,9 @@ van Kampen 定理用于计算（同伦）余推空间的基本群 $\pi_1$。
 
 \begin{eg}\label{eg:wedge}
   令 $A\defeq\unit$，$B$ 与 $C$ 任意，于是 $f,g$ 仅仅为 $B,C$ 分别指定基点 $b,c$。
-  则 $P$ 是 $B$ 与 $C$ 的\emph{楔和} $B\vee C$（带基点空间范畴中的余积）。
+  则 $P$ 是 $B$ 与 $C$ 的\term{楔和}{Wedge} $B\vee C$（带基点空间范畴中的余积）。
   在此情形中平凡的是 $x_k,y_k$，因此唯一信息是回路序列 $(p_0,q_1,p_1,\dots,p_n)$，其中 $p_k:\pi_1(B,b)$、$q_k:\pi_1(C,c)$。
-  在我们施加的等价关系下，这些序列很容易与 \cref{sec:free-algebras} 中构造的群 $\pi_1(B,b)$ 与 $\pi_1(C,c)$ 的\emph{自由积}的显式描述对应。
+  在我们施加的等价关系下，这些序列很容易与 \cref{sec:free-algebras} 中构造的群 $\pi_1(B,b)$ 与 $\pi_1(C,c)$ 的\term{自由积}{Free Product}的显式描述对应。
   因而有 $\pi_1(B\vee C) \cong \pi_1(B) * \pi_1(C)$。
 \end{eg}
 
@@ -2036,7 +2036,7 @@ van Kampen 定理用于计算（同伦）余推空间的基本群 $\pi_1$。
 \label{sec:better-vankampen}
 
 \index{basepoint!set of}%
-我们现在给出的改进版 van Kampen，与经典代数拓扑中的对应改进非常类似：当时给 $A$ 配备了一个\emph{基点集合 $S$}。
+我们现在给出的改进版 van Kampen，与经典代数拓扑中的对应改进非常类似：当时给 $A$ 配备了一个\term{基点集合 $S$}{Set $S$ of Base Points}。
 事实上，在我们的证明里，「基点集合」并不一定非得是\emph{集合}，完全可以是任意类型；假设 $S$ 是集合的效用主要出现在后续应用定理做计算时。
 关键要求是：$S$ 至少在 $A$ 的每个连通分支中含有一点。
 在类型论中这表达为：给定类型 $S$ 与函数 $k:S \to A$，且该函数满射，即 $(-1)$-连通。
@@ -2161,7 +2161,7 @@ $\code(u,v)$ 按定义都是某个\emph{集合}按关系取商所得的集合商
 \begin{eg}\label{eg:clvk}
   设 $S\defeq \unit$，于是 $A$ 有基点 $a \defeq k(\ttt)$ 且连通。
   则余推中回路的编码可识别为由 $\pi_1(B,f(a))$ 与 $\pi_1(C,g(a))$ 的回路交替组成的序列，模去一种等价关系：该关系允许我们把 $\pi_1(A,a)$ 的元素（分别经 $f,g$ 作用后）在两者之间「滑动」。
-  因而，$\pi_1(P)$ 可识别为\emph{带并合的自由积}
+  因而，$\pi_1(P)$ 可识别为\term{带并合的自由积}{Amalgamated Free Product}
   \index{amalgamated free product}%
   \index{free!product!amalgamated}%
   $\pi_1(B) *_{\pi_1(A)} \pi_1(C)$（群范畴中的余推），其构造见 \cref{sec:free-algebras}。
@@ -2182,7 +2182,7 @@ $\code(u,v)$ 按定义都是某个\emph{集合}按关系取商所得的集合商
   则 $P$ 给出环面 $T^2$ 的一个表示。
   的确，不难把 $P$ 与 \cref{sec:hubs-spokes} 中描述的 $T^2$ 表示（在某条特定回路上加锥）对应起来。
   因而，$\pi_1(T^2)$ 是「两个生成元的自由群\index{generator!of a group}（即 $\pi_1(B)$）对关系 $p \ct q \ct \opp p \ct \opp q = 1$ 取商」。
-  这显然给出两个生成元上的自由\emph{阿贝尔}\index{group!abelian}群，即 $\Z\times\Z$。
+  这显然给出两个生成元上的自由\term{阿贝尔}{Abelian}\index{group!abelian}群，即 $\Z\times\Z$。
 \end{eg}
 
 
@@ -2236,7 +2236,7 @@ $\code(u,v)$ 按定义都是某个\emph{集合}按关系取商所得的集合商
 在经典同伦论中，若映射 $f:A\to B$ 对 $A$ 中每个点 $a$ 都诱导同构 $\pi_n(A,a) \cong \pi_n(B,f(a))$（并且还诱导 $\pi_0(A)\cong\pi_0(B)$ 的同构），则只要空间 $A,B$ 足够「良好」（例如具有 CW 复形的同伦型），$f$ 必为同伦等价。
 \index{theorem!Whitehead's}%
 \index{Whitehead's!theorem}%
-这称为\emph{Whitehead 定理}。
+这称为\term{Whitehead 定理}{Whitehead's Theorem}。
 实际上，使 Whitehead 定理失效的那些「病态」空间在类型论中是不可见的。
 粗略地说，良好的拓扑空间足以呈现 $\infty$-群胚，%
 \index{.infinity-groupoid@$\infty$-groupoid}
@@ -2253,7 +2253,7 @@ $\code(u,v)$ 按定义都是某个\emph{集合}按关系取商所得的集合商
 \index{axiom!Whitehead's principle|(}%
 \index{Whitehead's!principle|(}%
 
-因此，从基础观点看，我们可把\emph{Whitehead 原理}看作一种「经典性公理」，类似于 \LEM{} 与 \choice{}。
+因此，从基础观点看，我们可把\term{Whitehead 原理}{Whitehead's Principle}看作一种「经典性公理」，类似于 \LEM{} 与 \choice{}。
 它可以在一致性上被假设，但它不属于以计算动机为核心的类型论，也并非在所有自然模型中都成立。
 但在集合论基础下，这个原理是不可见的：在一个由集合搭建 $\infty$-群胚的世界里（无论用拓扑空间、单纯集合或其他模型），它不可能失效。
 
@@ -2387,7 +2387,7 @@ $\code(u,v)$ 按定义都是某个\emph{集合}按关系取商所得的集合商
 是等价，则称 $Z$ 为\define{$\infty$-截断}%
 \indexdef{type!.infinity-truncated@$\infty$-truncated}%
 \indexdef{.infinity-truncated type@$\infty$-truncated type}
-或\define{超完备（hypercomplete）}%。
+或\term{超完备}{Hypercomplete}%。
 \indexdef{type!hypercomplete}%
 \indexdef{hypercomplete type}
 也就是说，在 $Z$ 看来每个 $\infty$-连通映射都是等价。

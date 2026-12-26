@@ -1,7 +1,7 @@
 \chapter{等价}
 \label{cha:equivalences}
 
-我们现在更详细地研究在 \cref{sec:basics-equivalences} 中简要引入的\emph{类型等价}概念。
+我们现在更详细地研究在 \cref{sec:basics-equivalences} 中简要引入的\term{类型等价}{Equivalence of Types}概念。
 具体地，我们将给出若干种定义类型 $\isequiv(f)$ 的方式，并使其满足那里提到的性质。
 回忆一下，我们希望 $\isequiv(f)$ 具有如下性质，这里重述如下：
 \begin{enumerate}
@@ -249,7 +249,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
   \[ \hfib f y \defeq \sm{x:A} (f(x) = y).\]
 \end{defn}
 
-在同伦论中，这称为 $f$ 的\emph{同伦纤维}。
+在同伦论中，这称为 $f$ 的\term{同伦纤维}{Homotopy Fiber}。
 \cref{sec:computational} 中关于路径的引理给出纤维中路径的如下刻画：
 
 \begin{lem}\label{lem:hfib}
@@ -434,7 +434,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
 这里我们定义的是一个\emph{映射}是可缩的含义。
 我们的术语遵循同伦论的一般做法：若一个映射的所有（同伦）纤维都具有某性质，就说该映射具有该性质。
 因此，类型 $A$ 可缩，当且仅当映射 $A\to\unit$ 可缩。
-从 \cref{cha:hlevels} 开始，我们也将可缩映射和可缩类型称为\emph{$(-2)$-截断}。
+从 \cref{cha:hlevels} 开始，我们也将可缩映射和可缩类型称为\term{$(-2)$-截断}{$(-2)$-Truncated}。
 
 我们已经在 \cref{thm:contr-hae} 中证明了 $\ishae(f) \to \iscontr(f)$。
 反过来：
@@ -516,7 +516,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
 （对于不是集合的类型，我们避免使用这些词，因为在同伦论与高阶范畴论中，它们常常表示一种比同伦等价更严格的「相同性」概念。）
 在集合论中，函数是双射当且仅当它既是单射又是满射。
 在类型论中也同样如此，只要我们恰当地表述这些条件。
-为清晰起见，当处理不是集合的类型时，我们用\emph{嵌入}而不是单射。
+为清晰起见，当处理不是集合的类型时，我们用\term{嵌入}{Embeddings}而不是单射。
 
 \begin{defn}\label{defn:surj-emb}
   设 $f:A\to B$。
@@ -541,7 +541,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
 \indexsee{surjection!split}{function, split surjective}%
 \indexsee{surjective!function!split}{function, split surjective}%
 \indexdef{function!split surjective}%
-（由于后一个类型等价于 $\sm{g:B\to A}\prd{b:B} (f(g(b))=b)$，可分裂满射与 \cref{sec:contractibility} 中定义的\emph{退化}是同一回事。）
+（由于后一个类型等价于 $\sm{g:B\to A}\prd{b:B} (f(g(b))=b)$，可分裂满射与 \cref{sec:contractibility} 中定义的\term{退化}{Retraction}是同一回事。）
 \index{retraction}%
 \index{function!retraction}%
 
@@ -560,7 +560,7 @@ $\eta(g(f(a)))=\ap{g}{\ap{f}{\eta(a)}}$。因此可应用
 或称一个\define{单射映射}。
 \indexsee{injection}{function, injective}%
 对于非集合类型我们避免使用这些词，因为它们可能被理解为~\eqref{eq:injective}，而这对非集合来说是一个性质不良的概念。
-还可以证明：集合之间的任意函数在适当意义下是\emph{满态射}当且仅当它是满射；但这对更一般的类型不成立，而满射性通常是更重要的概念。
+还可以证明：集合之间的任意函数在适当意义下是\term{满态射}{Epimorphism}当且仅当它是满射；但这对更一般的类型不成立，而满射性通常是更重要的概念。
 
 \begin{thm}\label{thm:mono-surj-equiv}
   函数 $f:A\to B$ 是等价，当且仅当它既是满射又是嵌入。
@@ -777,8 +777,8 @@ $\hfib{f(x)}{v}$ 可缩。
 \section{对象分类子}
 \label{sec:object-classification}
 
-在类型论中，我们有一个关于\emph{类型族}的基本概念，即函数 $B:A\to\type$。
-我们已经看到，这样的类型族在某种程度上类似同伦论中的\emph{纤维化}，其中纤维化是投影 $\proj1:\sm{a:A} B(a) \to A$。
+在类型论中，我们有一个关于\term{类型族}{Family of Types}的基本概念，即函数 $B:A\to\type$。
+我们已经看到，这样的类型族在某种程度上类似同伦论中的\term{纤维化}{Fibrations}，其中纤维化是投影 $\proj1:\sm{a:A} B(a) \to A$。
 同伦论中的一个基本事实是，每个映射都等价于一个纤维化。
 在泛等可用的情况下，我们也能在类型论中证明同样的结论。
 
@@ -845,7 +845,7 @@ $e:\sm{b:B} \hfiber{f}b\eqvsym A$，其中 $e(b,a,p)\defeq a$ 且 $e^{-1}(a)
 \indexdef{object!classifier}%
 \indexdef{classifier!object}%
 \index{.infinity1-topos@$(\infty,1)$-topos}%
-特别地，这说明我们在高阶拓扑斯理论的意义下拥有一个\emph{对象分类子}。
+特别地，这说明我们在高阶拓扑斯理论的意义下拥有一个\term{对象分类子}{Object Classifier}。
 回忆 \cref{def:pointedtype}，$\pointed\type$ 表示带点类型的类型 $\sm{A:\type} A$。
 
 \begin{thm}\label{thm:object-classifier}
@@ -1065,7 +1065,7 @@ a & \mapsto \pairr{f(a),\; \pairr{a,\refl{f(a)}}}\\
 
 \begin{ex}\label{ex:2-out-of-6}
   \index{2-out-of-6 property}%
-  证明等价满足 \emph{2-out-of-6 性质}：给定 $f:A\to B$、$g:B\to C$、$h:C\to D$，若 $g\circ f$ 与 $h\circ g$ 是等价，则 $f$、$g$、$h$ 及 $h\circ g\circ f$ 也都是等价。
+  证明等价满足 \term{2-out-of-6 性质}{2-Out-of-6 Property}：给定 $f:A\to B$、$g:B\to C$、$h:C\to D$，若 $g\circ f$ 与 $h\circ g$ 是等价，则 $f$、$g$、$h$ 及 $h\circ g\circ f$ 也都是等价。
   利用该性质给出 \cref{thm:paths-respects-equiv} 的一个更高层次证明。
 \end{ex}
 
@@ -1085,7 +1085,7 @@ a & \mapsto \pairr{f(a),\; \pairr{a,\refl{f(a)}}}\\
 \begin{ex}\label{ex:embedding-cancellable}
   证明函数 $f:A\to B$ 是嵌入，当且仅当以下两个条件成立：
   \begin{enumerate}
-  \item $f$ 是\emph{左可消的}，i.e.\ 对任意 $x,y:A$，若 $f(x)=f(y)$ 则 $x=y$。\label{item:ex:ec1}
+  \item $f$ 是\term{左可消的}{Left Cancellable}，i.e.\ 对任意 $x,y:A$，若 $f(x)=f(y)$ 则 $x=y$。\label{item:ex:ec1}
   \item 对任意 $x:A$，映射 $\apfunc f: \Omega(A,x) \to \Omega(B,f(x))$ 是等价。\label{item:ex:ec2}
   \end{enumerate}
   （特别地，若 $A$ 是集合，则 $f$ 是嵌入当且仅当它左可消，且对所有 $x:A$，$\Omega(B,f(x))$ 可缩。）
@@ -1098,7 +1098,7 @@ a & \mapsto \pairr{f(a),\; \pairr{a,\refl{f(a)}}}\\
 \end{ex}
 
 \begin{ex}\label{ex:funext-from-nondep}
-  \textbf{朴素（na\"{i}ve）的非依值函数外延公理}断言：对 $A,B:\type$ 与 $f,g:A\to B$，存在函数 $(\prd{x:A} f(x)=g(x)) \to (f=g)$。
+  \textbf{\term{朴素}{Na\"{i}ve}的非依值函数外延公理}断言：对 $A,B:\type$ 与 $f,g:A\to B$，存在函数 $(\prd{x:A} f(x)=g(x)) \to (f=g)$。
   \indexdef{function extensionality!non-dependent}%
   修改 \cref{sec:univalence-implies-funext} 的论证以说明：该公理蕴含完整的函数外延公理（\cref{axiom:funext}）。
 \end{ex}

@@ -12,9 +12,9 @@
 
 \index{set|(defstyle}%
 
-为了说明类型论逻辑与集合论逻辑之间的联系，在类型论中拥有 \emph{集合} 这一概念会很有帮助。
+为了说明类型论逻辑与集合论逻辑之间的联系，在类型论中拥有 \term{集合}{Set} 这一概念会很有帮助。
 虽然一般类型的行为更像空间或高阶群胚，但其中有一个子类的行为更接近传统集合论系统中的集合。
-从范畴论角度，我们可以考虑 \emph{离散}群胚：它由一个对象集合决定，且高阶态射只有恒等态射；从拓扑角度，我们可以考虑带离散拓扑的空间。\index{discrete!space}
+从范畴论角度，我们可以考虑 \term{离散}{Discrete}群胚：它由一个对象集合决定，且高阶态射只有恒等态射；从拓扑角度，我们可以考虑带离散拓扑的空间。\index{discrete!space}
 更一般地，我们可以考虑与此类对象\emph{等价}的群胚或空间；由于我们在类型论中所做的一切都只在同伦意义下成立，我们不能指望区分它们。
 
 直观上，在这个意义下，一个类型要「是集合」，应当意味着它不包含更高阶同伦信息：任意两条平行路径都相等（直到同伦），并且在所有维度上的平行高阶路径也同样如此。
@@ -92,9 +92,9 @@
 
 \index{n-type@$n$-type|(}%
 
-集合只是所谓\emph{同伦 $n$-类型}这把梯子的第一级。
-下一级是 \emph{$1$-类型}，它在范畴论中对应于 $1$-群胚。
-集合（也可称为 \emph{$0$-类型}）的定义性质是：它没有非平凡路径。
+集合只是所谓\term{同伦 $n$-类型}{Homotopy $n$-Types}这把梯子的第一级。
+下一级是 \term{$1$-类型}{$1$-Types}，它在范畴论中对应于 $1$-群胚。
+集合（也可称为 \term{$0$-类型}{$0$-Type}）的定义性质是：它没有非平凡路径。
 类似地，$1$-类型的定义性质是：路径之间没有非平凡路径：
 
 \begin{defn}\label{defn:1type}
@@ -149,8 +149,8 @@
 
 我们还可以把这种刻画从集合向「下」扩展。
 也就是说，类型 $A$ 是集合，当且仅当对任意 $x,y:A$，$\id[A]xy$ 的任意两个元素都相等。
-既然集合等价地就是 $0$-类型，就自然把满足后一性质（其任意两个元素都相等）的类型称为 \emph{$(-1)$-类型}。
-这类类型可看作\emph{狭义命题}，而对它们的研究正是通常所说的「逻辑」；本章余下部分都将围绕这一点展开。
+既然集合等价地就是 $0$-类型，就自然把满足后一性质（其任意两个元素都相等）的类型称为 \term{$(-1)$-类型}{$(-1)$-Type}。
+这类类型可看作\term{狭义命题}{Propositions in a Narrow Sense}，而对它们的研究正是通常所说的「逻辑」；本章余下部分都将围绕这一点展开。
 
 \index{n-type@$n$-type|)}%
 \index{set|)}%
@@ -167,9 +167,9 @@
 \begin{equation}\label{eq:english-ac}
   \parbox{\textwidth-2cm}{「若对所有 $x:X$ 都存在某个 $a:A(x)$ 使得 $P(x,a)$，则存在一个函数 $g:\prd{x:X} A(x)$，使得对所有 $x:X$ 都有 $P(x,g(x))$」，}
 \end{equation}
-它看起来像经典\index{mathematics!classical}的\emph{选择公理}，但在这种解读下总为真。这是命题即类型逻辑中一个值得注意且常常有用的特征；但它也说明了它与经典逻辑解释之间差异之大：在后者中，选择公理并非逻辑真理，而是额外的「公理」。
+它看起来像经典\index{mathematics!classical}的\term{选择公理}{Axiom of Choice}，但在这种解读下总为真。这是命题即类型逻辑中一个值得注意且常常有用的特征；但它也说明了它与经典逻辑解释之间差异之大：在后者中，选择公理并非逻辑真理，而是额外的「公理」。
 
-另一方面，我们现在也能证明，与经典\emph{双重否定律}和\emph{排中律}对应的陈述与泛等公理并不相容。
+另一方面，我们现在也能证明，与经典\term{双重否定律}{Law of Double Negation}和\term{排中律}{Law of Excluded Middle}对应的陈述与泛等公理并不相容。
 \index{univalence axiom}%
 
 \begin{thm}\label{thm:not-dneg}
@@ -184,7 +184,7 @@
   下述证明的思路是：观察到 $f$ 与类型论中的任何函数一样，都是「连续」的。
   \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
   \index{functoriality of functions in type theory@``functoriality'' of functions in type theory}%
-  由泛等可知，这意味着 $f$ 对类型等价是\emph{自然}的。
+  由泛等可知，这意味着 $f$ 对类型等价是\term{自然}{Natural}的。
   借助这一点以及一个无不动点的自等价\index{automorphism!fixed-point-free}，我们将导出矛盾。
 
   令 $e:\eqv\bool\bool$ 为如下等价：$e(\btrue)\defeq\bfalse$ 且 $e(\bfalse)\defeq\btrue$，如 \cref{thm:type-is-not-a-set}。
@@ -299,7 +299,7 @@
 
 也就是说，正如 \cref{sec:pat} 中所承诺的：若两个纯命题在逻辑上等价，则它们在类型论中等价。
 
-在同伦论中，与 \unit 同伦等价的空间称为\emph{可缩}。
+在同伦论中，与 \unit 同伦等价的空间称为\term{可缩}{Contractible}。
 因此，任何可住留的纯命题都是可缩的（另见 \cref{sec:contractibility}）。
 另一方面，不可住留类型 \emptyt 也（真空地）是纯命题。
 至少在经典\index{mathematics!classical}数学中，这就是仅有的两种可能。
@@ -394,7 +394,7 @@
 例如，在经典\index{mathematics!classical}数学中，双重否定经常被不必要地使用。
 一个非常简单的例子是常见的假设「集合 $A$ 非空」，其字面意思是「$A$ 不含任何元素」这一断言\emph{不}成立。
 而在绝大多数情况下，真正想表达的是正面断言：$A$ \emph{确实}至少包含一个元素；去掉双重否定后，命题对 \LEM{} 的依赖也更弱。
-回忆一下：当我们把类型 $A$ 本身作为一个命题来断言时（即构造一个通常不命名的 $A$ 的元素），就称类型 $A$ 是\emph{可居留}
+回忆一下：当我们把类型 $A$ 本身作为一个命题来断言时（即构造一个通常不命名的 $A$ 的元素），就称类型 $A$ 是\term{可居留}{Inhabited}
 \index{inhabited type}%
 的。
 因此，在把经典证明翻译为构造逻辑时，我们常常将「非空」替换为「可居留」（当然，有时必须替换为「merely inhabited」；见 \cref{subsec:prop-trunc}）。
@@ -404,7 +404,7 @@
 当然，经典形式的反证法通过双重否定律进行：先假设 $\neg A$ 并导出矛盾，从而得到 $\neg \neg A$，再由双重否定律推出 $A$。
 但很多时候，把「由 $\neg A$ 导出矛盾」的推导稍作改写，就可以直接给出 $A$ 的证明，从而无需 \LEM{}。
 
-还要注意，如果目标是证明一个\emph{否定}\index{negation}，那么「反证法」并不涉及 \LEM{}。
+还要注意，如果目标是证明一个\term{否定}{Negation}\index{negation}，那么「反证法」并不涉及 \LEM{}。
 事实上，由于 $\neg A$ 按定义是类型 $A\to\emptyt$，因此按定义证明 $\neg A$ 就是在假设 $A$ 下证明矛盾（\emptyt）。
 类似地，双重否定律对否定命题确实成立：$\neg\neg\neg A \to \neg A$。
 经过练习，人们会更仔细地区分被否定与未被否定的命题，并能识别何时使用了 \LEM{}、何时没有使用。
@@ -417,7 +417,7 @@
 % For instance, none of the ``synthetic'' homotopy theory we will develop in \cref{cha:homotopy} requires \LEM{} --- despite the fact that classical homotopy theory (formulated using topological spaces or simplicial sets) makes heavy use of them (as well as the axiom of choice).
 
 还值得一提的是，即便在构造数学中，排中律也可能对\emph{某些}命题成立。
-这类命题在传统上称为\emph{可判定}。
+这类命题在传统上称为\term{可判定}{Decidable}。
 
 \begin{defn}\label{defn:decidable-equality}
   \mbox{}
@@ -453,7 +453,7 @@
 
 作为纯命题有用性的另一个例子，我们讨论子集（更一般地，讨论子类型）。
 设 $P:A\to\type$ 是一个类型族，并把每个类型 $P(x)$ 都视为一个命题。
-那么 $P$ 本身就是 $A$ 上的一个\emph{谓词}，或元素所满足的一个\emph{性质}。
+那么 $P$ 本身就是 $A$ 上的一个\term{谓词}{Predicate}，或元素所满足的一个\term{性质}{Property}。
 
 在集合论中，只要给定集合 $A$ 上的谓词 $P$，我们就可以构造子集 $\setof{x\in A | P(x)}$。
 如 \cref{sec:pat} 略述，在类型论中最直接的对应物是 $\Sigma$-类型 $\sm{x:A} P(x)$。
@@ -492,7 +492,7 @@ $\sm{x:A} P(x)$ 的一个居留元当然是一对 $(x,p)$，其中 $x:A$ 且 $p$
 \indexdef{type!subset}%
 ；对一般的 $A$，我们可称其为一个\define{子类型}。
 \indexdef{subtype}%
-我们也可把 $P$ 本身称作 $A$ 的一个\emph{子集}或\emph{子类型}；这其实更准确，因为类型~\eqref{eq:subset} 单独看并不记住它与 $A$ 的关系。
+我们也可把 $P$ 本身称作 $A$ 的一个\term{子集}{Subset}或\term{子类型}{Subtype}；这其实更准确，因为类型~\eqref{eq:subset} 单独看并不记住它与 $A$ 的关系。
 
 \symlabel{membership}
 给定这样的 $P$ 与 $a:A$，我们可写 $a\in P$ 或 $a\in \setof{x:A | P(x)}$，来表示纯命题 $P(a)$。
@@ -535,7 +535,7 @@ $\setU$ 的一个元素是类型 $A:\UU$ 及其证据 $s:\isset(A)$，$\propU$ �
 因为它意味着：宇宙 $\UU_{i+1}$ 中任意纯命题都可「缩放」为较小宇宙 $\UU_i$ 中与之等价的一个命题。
 若 $\UU_{i+1}$ 满足 \LEM{}（见 \cref{ex:lem-impred}），该结论会自动成立。
 一般而言我们不会默认此公理，尽管在某些地方会把它作为显式假设使用。
-它是纯命题层面的一种\emph{非直谓性}，而避免使用它时，类型论就称为保持\emph{直谓}。
+它是纯命题层面的一种\term{非直谓性}{Impredicativity}，而避免使用它时，类型论就称为保持\term{直谓}{Predicative}。
 \indexsee{impredicativity!for mere propositions}{propositional resizing}%
 \indexdef{mathematics!predicative}%
 
@@ -599,7 +599,7 @@ $\setU$ 的一个元素是类型 $A:\UU$ 及其证据 $s:\isset(A)$，$\propU$ �
 \indexsee{squash type}{truncation, propositional}%
 \indexsee{bracket type}{truncation, propositional}%
 \indexsee{type!bracket}{truncation, propositional}%
-\emph{命题截断}（也称为\emph{$(-1)$-截断}、\emph{括号类型}或\emph{压缩类型}）是一种额外的类型构造子，它将一个类型「压缩」或「截断」为纯命题，除了该类型有元素这一事实之外，忘却其元素所携带的全部信息。
+\term{命题截断}{Propositional Truncation}（也称为\term{$(-1)$-截断}{$(-1)$-Truncation}、\term{括号类型}{Bracket Type}或\term{压缩类型}{Squash Type}）是一种额外的类型构造子，它将一个类型「压缩」或「截断」为纯命题，除了该类型有元素这一事实之外，忘却其元素所携带的全部信息。
 
 更精确地说，对任意类型 $A$，都有一个类型 $\brck{A}$。
 它有两个构造子：
@@ -941,7 +941,7 @@ $\choice{}$ 断言在这些假设下，
 在 \cref{thm:inhabprop-eqvunit} 中，我们观察到：一个可居留的 纯命题 必与 $\unit$ 等价，
 \index{type!unit}%
 而其逆命题也不难看出成立。
-具有这一性质的类型称为 \emph{可缩}。
+具有这一性质的类型称为 \term{可缩}{Contractible}。
 可缩性的另一个等价定义（有时也很方便）如下。
 
 \begin{defn}\label{defn:contractible}
@@ -961,7 +961,7 @@ $\choice{}$ 断言在这些假设下，
 
 \begin{rmk}
   从更拓扑的角度，$\iscontr(A)$ 也可读作「存在一点 $a:A$，使得对任意 $x:A$，都存在一条从 $a$ 到 $x$ 的路径」。
-  注意在经典语境下，这听起来更像 \emph{连通性} 的定义，而不是可缩性。
+  注意在经典语境下，这听起来更像 \term{连通性}{Connectedness} 的定义，而不是可缩性。
   \index{continuity of functions in type theory@``continuity'' of functions in type theory}%
   \index{functoriality of functions in type theory@``functoriality'' of functions in type theory}%
   关键在于该句中 「there exists」 的含义是连续/自然的。
@@ -1022,7 +1022,7 @@ $\choice{}$ 断言在这些假设下，
 见~\cref{sec:univalence-implies-funext}。）
 
 当然，若 $A$ 与 $B$ 等价且 $A$ 可缩，则 $B$ 也可缩。
-更一般地，只要 $B$ 是 $A$ 的一个 \emph{缩回子} 即可。
+更一般地，只要 $B$ 是 $A$ 的一个 \term{缩回子}{Retract} 即可。
 按定义，\define{缩回}
 \indexdef{retraction}%
 \indexdef{function!retraction}%

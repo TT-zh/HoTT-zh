@@ -13,7 +13,7 @@ Zermelo--Fraenkel 意义下的集合同样好用，但二者也存在重要差�
 \index{mathematics!predicative}%
 在构造性、直谓、泛等基础中，它是一个「$\Pi\mathsf{W}$-预拓扑斯」；若再假设命题缩放
 \index{propositional!resizing}%
-（\cref{subsec:prop-subsets}），则它是一个初等拓扑斯，\index{topos}；若再假设 \LEM{} 与 \choice{}，则它是 Lawvere 的\emph{集合范畴初等理论}\index{Lawvere} 的一个模型。
+（\cref{subsec:prop-subsets}），则它是一个初等拓扑斯，\index{topos}；若再假设 \LEM{} 与 \choice{}，则它是 Lawvere 的\term{集合范畴初等理论}{Elementary Theory of the Category of Sets}\index{Lawvere} 的一个模型。
 \index{Elementary Theory of the Category of Sets}%
 这些结果足以保证：同伦类型论中的集合，其行为与大多数非集合论数学家所使用的集合一致。
 
@@ -48,14 +48,14 @@ Zermelo--Fraenkel 意义下的集合同样好用，但二者也存在重要差�
 事实上，无穷乘积也同样直接来自等价
 \[ \Parens{X\to \prd{a:A} B(a)} \eqvsym \Parens{\prd{a:A} (X\to B(a))}.\]
 并且我们在 \cref{ex:pullback}\index{pullback} 中看到，$f:A\to C$ 与 $g:B\to C$ 的拉回可定义为 $\sm{a:A}{b:B} f(a)=g(b)$；若 $A,B,C$ 是集合，则它也是集合，并继承正确的泛性质。
-因此，\uset 在显然意义下是\emph{完备}范畴。
+因此，\uset 在显然意义下是\term{完备}{Complete}范畴。
 \index{category!complete}%
 \index{complete!category}%
 
 由于集合在 $+$ 下封闭且包含 \emptyt，\uset 具有有限余积。
 同样地，若 $A$ 与每个 $B(a)$ 都是集合，则 $\sm{a:A}B(a)$ 是集合，从而给出 \uset 中类型族 $B$ 的一个余积。
 最后，我们在 \cref{sec:pushouts} 证明了余推出在 $n$-类型中存在，这当然特别包含 \uset。
-因此，\uset 也是\emph{余完备}的。
+因此，\uset 也是\term{余完备}{Cocomplete}的。
 \index{category!cocomplete}%
 \index{cocomplete category}%
 
@@ -83,7 +83,7 @@ Zermelo--Fraenkel 意义下的集合同样好用，但二者也存在重要差�
 
 \index{set-coequalizer}%
 \index{image}
-$f:A\to B$ 的核对之余等化子的显然候选，是 \cref{sec:image-factorization} 定义的 $f$ 的\emph{像}。
+$f:A\to B$ 的核对之余等化子的显然候选，是 \cref{sec:image-factorization} 定义的 $f$ 的\term{像}{Image}。
 回忆我们定义了 $\im(f)\defeq \sm{b:B} \brck{\hfib f b}$，并定义函数
 $\tilde{f}:A\to\im(f)$ 与 $i_f:\im(f)\to B$ 为
 \begin{align*}
@@ -108,11 +108,11 @@ i_f & \defeq \proj1
   }
 \end{equation*}
 
-回忆函数 $f:A\to B$ 称为\emph{满射}，当且仅当
+回忆函数 $f:A\to B$ 称为\term{满射}{Surjective}，当且仅当
 \index{function!surjective}%
 \narrowequation{\fall{b:B}\brck{\hfib f b},}
 等价地，$\fall{b:B} \exis{a:A} f(a)=b$。
-我们也说集合间函数 $f:A\to B$ 是\emph{单射}，当且仅当
+我们也说集合间函数 $f:A\to B$ 是\term{单射}{Injective}，当且仅当
 \index{function!injective}%
 $\fall{a,a':A} (f(a) = f(a')) \Rightarrow (a=a')$，等价地，当且仅当它的每条纤维都是纯命题。
 由于这正是 \cref{cha:hlevels} 意义下的 $(-1)$-连通与 $(-1)$-截断映射，上述一般理论推出：上面的 $\tilde f$ 是满射，$i_f$ 是单射，且该分解在拉回下稳定。
@@ -469,7 +469,7 @@ $\proj1,\proj2:(\sm{x,y:A} f(x)= f(y))\to A$ 的余等化子。
 
 \index{structural!set theory|(}%
 
-\emph{$\Pi\mathsf{W}$-预拓扑斯}
+\term{$\Pi\mathsf{W}$-预拓扑斯}{$\Pi\mathsf{W}$-Pretopos}
 \index{PiW-pretopos@$\Pi\mathsf{W}$-pretopos}%
 \indexsee{pretopos}{$\Pi\mathsf{W}$-pretopos}
 --- 即一个局部笛卡尔闭范畴
@@ -500,7 +500,7 @@ $\proj1,\proj2:(\sm{x,y:A} f(x)= f(y))\to A$ 的余等化子。
 \index{topos|(}
 人们自然会问：究竟是什么（若有的话）阻止 \uset 成为一个（初等）拓扑斯？
 除上面提到的结构外，拓扑斯还具有
-\emph{子对象分类器}：
+\term{子对象分类器}{Subobject Classifier}：
 \indexdef{subobject classifier}%
 \index{classifier!subobject}%
 \index{power set}%
@@ -670,7 +670,7 @@ $\pairr{\bfalse,\refl{\north}} : \hfiber{f}{\north}$
 
 \begin{rmk}
   定理中提到的这些范畴条件即 Lawvere\index{Lawvere}
-  的\emph{集合范畴初等理论}公理~\cite{lawvere:etcs-long}。
+  的\term{集合范畴初等理论}{Elementary Theory of the Category of Sets}公理~\cite{lawvere:etcs-long}。
 \end{rmk}
 \section{基数}
 \label{sec:cardinals}
@@ -1002,7 +1002,7 @@ P(a,\acc_<(a,h)),
 \end{eg}
 
 良基性允许我们通过递归定义函数并通过归纳证明命题，例如下述结论。
-回忆 \cref{subsec:prop-subsets}：$\power B$ 表示\emph{幂集}\index{power set} $\power B \defeq (B\to\prop)$。
+回忆 \cref{subsec:prop-subsets}：$\power B$ 表示\term{幂集}{Power Set}\index{power set} $\power B \defeq (B\to\prop)$。
 
 \begin{lem}\label{thm:wfrec}
   设 $B$ 是集合，并给定函数
@@ -1167,7 +1167,7 @@ P(a,\acc_<(a,h)),
   \define{序数}
   \indexdef{ordinal}%
   \indexsee{number!ordinal}{ordinal}%
-  是一个配备外延良基关系且该关系\emph{传递}的集合 $A$，即满足 $\fall{a,b,c:A}(a<b)\to (b<c) \to (a<c)$。
+  是一个配备外延良基关系且该关系\term{传递}{Transitive}的集合 $A$，即满足 $\fall{a,b,c:A}(a<b)\to (b<c) \to (a<c)$。
 \end{defn}
 
 \begin{eg}
@@ -1330,14 +1330,14 @@ P(a,\acc_<(a,h)),
   同样也推出外延性：若 $\fall{c:A}(c<a)\Leftrightarrow (c<b)$，则 $a<b$ 会推出（令 $c$ 为 $a$）$a<a$，形成环；若 $b<a$ 亦同理；故 $a=b$。
 \end{proof}
 
-在经典\index{mathematics!classical}数学中，\cref{thm:wellorder} 的刻画被作为\emph{良序}的定义，而\emph{序数}则被看作良序同构类的一组典范代表。
+在经典\index{mathematics!classical}数学中，\cref{thm:wellorder} 的刻画被作为\term{良序}{Well-Ordering}的定义，而\term{序数}{Ordinals}则被看作良序同构类的一组典范代表。
 在我们的语境下，结构恒等原理意味着无须寻找此类代表：任何良序都与任何其他良序一样好。
 
 现在转向讨论选择公理的推论。
 对任意集合 $X$，令 $\powerp X$ 表示 $X$ 的仅仅可居留子集所成类型：
 \symlabel{inhabited-powerset}
 \[ \powerp X \defeq \setof{ Y : \power X | \exis{x:X} x\in Y}. \]
-在排中律下，这等价于 $X$ 的\emph{非空}\index{nonempty subset}子集类型，并且有 $\power X \eqvsym (\powerp X) + \unit$。
+在排中律下，这等价于 $X$ 的\term{非空}{Nonempty}\index{nonempty subset}子集类型，并且有 $\power X \eqvsym (\powerp X) + \unit$。
 
 \begin{thm}\label{thm:wop}
   \index{axiom!of choice}%
@@ -1613,26 +1613,26 @@ $x\subseteq y$ 在 $V$ 上照常定义为
   对 $(V, {\in})$，下列命题成立：
   %
   \begin{enumerate}
-  \item \emph{外延性：}
+  \item \term{外延性}{Extensionality}：
     %
     \begin{equation*}
       \fall{x, y : V} x \subseteq y \land y \subseteq x \Leftrightarrow x = y.
     \end{equation*}
     %
-     \item \emph{空集：}对所有 $x:V$，有 $\neg (x\in \emptyset)$。
+     \item \term{空集}{Empty Set}：对所有 $x:V$，有 $\neg (x\in \emptyset)$。
     %
-    \item \emph{配对：}对所有 $u, v:V$，类 $\{u, v\} \defeq \setof{ x | x = u \vee x = v}$ 是一个 $V$-集合。
+    \item \term{配对}{Pairing}：对所有 $u, v:V$，类 $\{u, v\} \defeq \setof{ x | x = u \vee x = v}$ 是一个 $V$-集合。
       %
-    \item \emph{无穷：}\index{axiom!of infinity} 存在 $v:V$，使得 $\emptyset\in v$ 且 $x\in v$ 蕴含 $x\cup \{x\}\in v$。
+    \item \term{无穷}{Infinity}：\index{axiom!of infinity} 存在 $v:V$，使得 $\emptyset\in v$ 且 $x\in v$ 蕴含 $x\cup \{x\}\in v$。
     %
-  \item \emph{并集：}对所有 $v:V$，类 $\cup v\defeq \setof{ x | \exis{u:V} x \in u \in v}$ 是一个 $V$-集合。
+  \item \term{并集}{Union}：对所有 $v:V$，类 $\cup v\defeq \setof{ x | \exis{u:V} x \in u \in v}$ 是一个 $V$-集合。
     %
-    \item \emph{函数集：}对所有 $u, v:V$，类 $v^u \defeq \setof{ x | x : u\to v}$ 是一个 $V$-集合。%
+    \item \term{函数集}{Function Set}：对所有 $u, v:V$，类 $v^u \defeq \setof{ x | x : u\to v}$ 是一个 $V$-集合。%
       \footnote{这里 $x:u\to v$ 表示：按集合论中编码函数的通常方式，$x$ 是一个合适的有序对集合。}
     %
-   \item \emph{$\in$-归纳：}若 $C : V \to \prop$ 是一个类，且当对所有 $x\in a$ 有 $C(x)$ 时总有 $C(a)$，则对所有 $v:V$ 都有 $C(v)$。
+   \item \term{$\in$-归纳}{$\in$-Induction}：若 $C : V \to \prop$ 是一个类，且当对所有 $x\in a$ 有 $C(x)$ 时总有 $C(a)$，则对所有 $v:V$ 都有 $C(v)$。
    %
-     \item \emph{替代：}\index{axiom!of replacement} 给定任意 $r : V \to V$ 与 $x : V$，类
+     \item \term{替代}{Replacement}：\index{axiom!of replacement} 给定任意 $r : V \to V$ 与 $x : V$，类
        %
        \begin{equation*}
          \setof{ y | \exis{z : V} z \in x \land y = r(z)}
@@ -1640,7 +1640,7 @@ $x\subseteq y$ 在 $V$ 上照常定义为
        %
        是一个 $V$-集合。
   %
-   \item \emph{分离：}\index{axiom!of separation} 给定任意 $a : V$ 与 $\UU$-小的 $C : V \to \propU$，类
+   \item \term{分离}{Separation}：\index{axiom!of separation} 给定任意 $a : V$ 与 $\UU$-小的 $C : V \to \propU$，类
      %
      \begin{equation*}
        \setof{ x | x \in a \land C(x)}
@@ -1743,11 +1743,11 @@ $\prd{x:V}(x\bin a \to P(x))$ 的情形同理，使用 $\prd{x:V}(x\bin a \to P(
 \index{constructive!set theory}%
 模型，并满足许多标准公理。
 不过据我们所知，它缺少 \CZF{}~\cite{AczelCZF} 中包含的
-\emph{强收集}
+\term{强收集}{Strong Collection}
 \index{axiom!strong collection}%
 \index{collection!strong}%
 \index{strong!collection}%
-与 \emph{子集收集}
+与 \term{子集收集}{Subset Collection}
 \index{axiom!subset collection}%
 \index{collection!subset}%
 \index{subset!collection}%
@@ -1784,13 +1784,13 @@ $\prd{x:V}(x\bin a \to P(x))$ 的情形同理，使用 $\prd{x:V}(x\bin a \to P(
 \sectionNotes
 
 人们对集合范畴所期待的基本性质，可以追溯到初等 topos 理论的早期。
-\cref{subsec:emacinsets} 中提到的\emph{集合范畴的初等理论}由 Lawvere\index{Lawvere} 在
+\cref{subsec:emacinsets} 中提到的\term{集合范畴的初等理论}{Elementary Theory of the Category of Sets}由 Lawvere\index{Lawvere} 在
 \cite{lawvere:etcs-long} 中提出，作为集合论的范畴论公理化。
 \index{Elementary Theory of the Category of Sets}%
 把 $\Pi W$-pretopos 视为初等 topos 的直谓版本这一概念，最早见于~\cite{MoerdijkPalmgren2002}；另见~\cite{palmgren:cetcs}。
 
 \cref{sec:piw-pretopos} 中对集合范畴的处理大体遵循~\cite{RijkeSpitters}。
-满态射即满射（\cref{epis-surj}）这一事实在经典数学中众所周知，但要\emph{直谓地}证明它并不像看上去那样平凡。
+满态射即满射（\cref{epis-surj}）这一事实在经典数学中众所周知，但要\term{直谓地}{Predicatively}证明它并不像看上去那样平凡。
 \index{mathematics!predicative}%
 ~\cite{Mines/R/R:1988} 的证明使用了幂集运算（它是非直谓的），不过也可将其视为对较弱命题的直谓证明：在宇宙 $\UU_i$ 中的映射若在下一个宇宙 $\UU_{i+1}$ 中是满态射，则它是满射。
 Wilander 在~\cite{Wilander2010} 中给出了 setoid 的直谓证明。
@@ -1812,7 +1812,7 @@ Wilander 在~\cite{Wilander2010} 中给出了 setoid 的直谓证明。
 \begin{ex}\label{ex:utype-ct}
   依照 $\uset$ 的模式，我们希望构造一个范畴 $\utype$，其对象是所有类型、态射是它们之间的映射（在给定宇宙 $\UU$ 中）。
   但要使它成为 \cref{sec:cats} 意义下的范畴，我们必须先声明 $\hom(X,Y) \defeq \pizero{X\to Y}$，并将复合由普通复合 $(Y\to Z) \to (X\to Y) \to (X\to Z)$ 经截断归纳定义。
-  这在 \cref{ct:hoprecat} 中被定义为\emph{类型的同伦前范畴}。
+  这在 \cref{ct:hoprecat} 中被定义为\term{类型的同伦前范畴}{Homotopy Precategory of Types}。
   然而它仍不是范畴，只是前范畴（其对象类型 $\UU$ 甚至不是 0-类型）。
   经 Rezk 完备化
   \index{completion!Rezk}%

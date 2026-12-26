@@ -13,13 +13,13 @@
 \index{.infinity1-category@$(\infty,1)$-category}%
 但目前我们的目标更为谦逊。
 我们只考虑 1-范畴，因此要求类型 $\hom_A(x,y)$ 都是集合，即 0-类型。
-若不再施加其他条件，我们称此概念为\emph{预范畴}。
+若不再施加其他条件，我们称此概念为\term{预范畴}{Precategory}。
 
 如果再加上对象类型 $A_0$ 本身是集合这一要求，就得到一个行为与传统集合论定义非常相似的概念。
-沿用 Toby Bartels 的用语，我们称其为\emph{严格范畴}。
+沿用 Toby Bartels 的用语，我们称其为\term{严格范畴}{Strict Category}。
 \index{strict!category}%
 另一种选择是要求泛等公理的推广版本，即把 $(x=_{A_0} y)$ 与从 $x$ 到 $y$ 的同构类型 $\mathsf{iso}(x,y)$ 识别起来。
-由于我们通常认为后一种选择才是「正确」的定义，因此我们将其直接称作\emph{范畴}。
+由于我们通常认为后一种选择才是「正确」的定义，因此我们将其直接称作\term{范畴}{Category}。
 
 说明这三种范畴概念差异的一个好例子是下述命题：「每个全忠实且本质满射函子都是范畴等价。」在经典集合论式范畴论中，它等价于选择公理。
 \index{mathematics!classical}%
@@ -31,9 +31,9 @@
 \item 对范畴而言，不需任何选择公理即可\emph{证明}该命题。
 \end{enumerate}
 本章将证明第三条结论，并证明范畴的其他良好性质，例如等价范畴在范畴类型中相等（即作为该类型的元素相等）。
-我们还将描述一种把预范畴 $A$ 「饱和化」为范畴 $\widehat A$ 的泛化方式，称为它的\emph{Rezk 完备化}，
+我们还将描述一种把预范畴 $A$ 「饱和化」为范畴 $\widehat A$ 的泛化方式，称为它的\term{Rezk 完备化}{Rezk Completion}，
 \index{completion!Rezk}%
-不过合理地讲也可称为\emph{栈完备化}（见注记）。
+不过合理地讲也可称为\term{栈完备化}{Stack Completion}（见注记）。
 
 Rezk 完备化也进一步阐明了范畴等价的概念。
 例如，函子 $A \to \widehat{A}$ 总是全忠实且本质满射，因此是一个「弱等价」。
@@ -84,7 +84,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 
 预范畴概念的问题在于：对对象 $a,b:A$，我们有两种可能不同的「相同性」概念。
 一方面有类型 $(\id[A_0]{a}{b})$。
-另一方面则有标准的范畴论概念，即\emph{同构}。
+另一方面则有标准的范畴论概念，即\term{同构}{Isomorphism}。
 
 \begin{defn}\label{ct:isomorphism}
   态射 $f:\hom_A(a,b)$ 若满足下述条件，则称为\define{同构}
@@ -130,7 +130,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   恒等态射是恒等函数，复合是函数复合。
   对该预范畴，\cref{ct:idtoiso} 就等于 \cref{sec:compute-universe} 中映射 $\idtoeqv$（限制在集合上的版本）。
 
-  当然，更精确地说应将此范畴记作 $\uset_\UU$，因为它的对象仅是相对于宇宙 \UU 的\emph{小集合}。
+  当然，更精确地说应将此范畴记作 $\uset_\UU$，因为它的对象仅是相对于宇宙 \UU 的\term{小集合}{Small Sets}。
   \index{small!set}%
 \end{eg}
 
@@ -195,7 +195,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
   因此，$a\cong b$ 就是「$a\le b$ 且 $b\le a$」这个纯命题。
   所以，预序 $A$ 是范畴当且仅当 (1) 每个类型 $a=b$ 都是纯命题，且 (2) 对任意 $a,b:A_0$，存在函数 $(a\cong b) \to (a=b)$。
   换言之，$A_0$ 必须是集合，且 $\le$ 必须是反对称的\index{relation!antisymmetric}（若 $a\le b$ 且 $b\le a$，则 $a=b$）。
-  我们称其为\define{（偏）序}或\define{偏序集（poset）}。
+  我们称其为\define{（偏）序}或\term{偏序集}{Poset}。
   \indexdef{partial order}%
   \indexdef{poset}%
 \end{eg}
@@ -433,7 +433,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \index{horizontal composition!of natural transformations}%
 \index{classical!category theory}%
 经典上，人们把 $\gamma:F\to G$ 与 $\delta:H\to K$ 的「水平复合」定义为 ${ (\delta G)(H\gamma)}$ 与 ${(K\gamma)(\delta F)}$ 的共同值。
-我们不这样做，因为虽然二者相等，却并非\emph{定义上}相等。
+我们不这样做，因为虽然二者相等，却并非\term{定义上}{Definitionally}相等。
 这也带来一个结果：我们可以无歧义地把符号 $\circ$（或并置）用于所有复合，因为两个自然变换之间只有一种复合方式（不同于自然变换与函子在左右两侧的复合）。
 
 \begin{lem}\label{ct:functor-assoc}
@@ -446,7 +446,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \end{proof}
 
 \cref{ct:functor-assoc} 中的相等同样不是定义相等。
-（函数复合在定义上是结合的，但构成函子的公理也必须被复合，而这破坏了定义上的结合性。）因此，我们还需知道关于结合律的\emph{相干性}\index{coherence}。
+（函数复合在定义上是结合的，但构成函子的公理也必须被复合，而这破坏了定义上的结合性。）因此，我们还需知道关于结合律的\term{相干性}{Coherence}\index{coherence}。
 
 \begin{lem}\label{ct:pentagon}
   \index{associativity!of functor composition!coherence of}%
@@ -477,7 +477,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \section{伴随}
 \label{sec:adjunctions}
 
-伴随函子的定义是直接的；其主要有趣之处来自证明相关性（proof-relevance）。
+伴随函子的定义是直接的；其主要有趣之处来自\term{证明相关性}{Proof-Relevance}。
 
 \begin{defn}\label{ct:adjoints}
   若函子 $F:A\to B$ 满足下列数据存在，则称其为\define{左伴随}
@@ -537,9 +537,9 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \section{等价}
 \label{sec:equivalences}
 
-在范畴论中，通常把\emph{范畴等价}定义为一个函子 $F:A\to B$，使得存在函子 $G:B\to A$ 与自然同构 $F G \cong 1_B$、$G F \cong 1_A$。
+在范畴论中，通常把\term{范畴等价}{Equivalence of Categories}定义为一个函子 $F:A\to B$，使得存在函子 $G:B\to A$ 与自然同构 $F G \cong 1_B$、$G F \cong 1_A$。
 然而，不同于「是一个伴随」这一性质，若不做截断，这个定义一般不是纯命题；其原因与拟逆类型行为不佳的原因相同（见 \cref{sec:quasi-inverses}）。
-并且如 \cref{sec:hae} 所示，我们可通过通常的\emph{伴随}等价概念来避免这个问题。
+并且如 \cref{sec:hae} 所示，我们可通过通常的\term{伴随}{Adjoint}等价概念来避免这个问题。
 \indexdef{adjoint!equivalence!of (pre)categories}
 
 \begin{defn}\label{ct:equiv}
@@ -801,7 +801,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 对预范畴而言，反向结论可能失败。
 
 \begin{eg}\label{ct:chaotic}
-  设 $X$ 为类型且 $x_0:X$ 为一点，令 $X_{\mathrm{ch}}$ 表示 $X$ 上的\emph{混沌}\indexdef{chaotic precategory}或\emph{离散满射}\indexdef{indiscrete precategory}预范畴。
+  设 $X$ 为类型且 $x_0:X$ 为一点，令 $X_{\mathrm{ch}}$ 表示 $X$ 上的\term{混沌}{Chaotic}\indexdef{chaotic precategory}或\term{离散满射}{Indiscrete}\indexdef{indiscrete precategory}预范畴。
   按定义，$(X_{\mathrm{ch}})_0\defeq X$，且对所有 $x,x'$ 有 $\hom_{X_{\mathrm{ch}}}(x,x') \defeq \unit$。
   则唯一函子 $X_{\mathrm{ch}}\to \unit$ 是预范畴等价，但除非 $X$ 可缩，否则它不是同构。
 
@@ -1204,7 +1204,7 @@ Rezk 完备化也进一步阐明了范畴等价的概念。
 \label{sec:sip}
  \index{structure!identity principle|(}
 
-\emph{结构同一性原理}是一个非形式化原则，表达「同构结构即同一」。我们希望证明一个一般抽象结果，可应用于广泛的结构概念：结构可以是多排序、甚至依值排序、无穷元，乃至高阶的。
+\term{结构同一性原理}{Structure Identity Principle}是一个非形式化原则，表达「同构结构即同一」。我们希望证明一个一般抽象结果，可应用于广泛的结构概念：结构可以是多排序、甚至依值排序、无穷元，乃至高阶的。
 
 最简单的单排序结构就是一个不带附加结构的类型。单价公理以强形式表达了这种结构概念下的结构同一性原理：对类型 $A,B$，典范函数 $(A=B)\to (\eqv A B)$ 是等价。
 
@@ -1308,7 +1308,7 @@ $f:\hom_X(x,y)$ 与 $g:\hom_X(y,z)$，则有\label{item:sigcmp}
     = 1_{F_0 a}\circ F f = F f.
   \end{narrowmultline*}
   施加函数外延性可得 $F = F'$。
-  因而得到一个\emph{标准}结构概念，再由 \cref{thm:sip} 可知预范畴 $B^A$ 是范畴。
+  因而得到一个\term{标准}{Standard}结构概念，再由 \cref{thm:sip} 可知预范畴 $B^A$ 是范畴。
 \end{eg}
 
 另一个例子是：一阶符号的结构范畴。
@@ -1663,7 +1663,7 @@ $a$ 由一个集合 $|a|$ 以及如下赋值组成：对每个函数符号 $\ome
   即对所有 $x:\widehat A$，仅需存在某个 $a:A$ 使 $Ia\cong x$。
   与惯例一样，对 $x$ 归纳；因目标是纯命题，除第一个构造子外都平凡。
   若 $x$ 为 $ia$，则当然有 $a:A$ 且 $Ia\jdeq ia$，故 $Ia \cong ia$。
-  （注意若我们要证明 $I$ \emph{可分裂}本质满就会卡住，因为我们对 $A_0$ 中等式毫无信息，无法处理后续构造子。）
+  （注意若我们要证明 $I$ \term{可分裂}{Split}本质满就会卡住，因为我们对 $A_0$ 中等式毫无信息，无法处理后续构造子。）
 \end{proof}
 
 我们把构造 $A\mapsto \widehat A$ 称为\define{Rezk 完备化}，
@@ -1681,7 +1681,7 @@ $a$ 由一个集合 $|a|$ 以及如下赋值组成：对每个函数符号 $\ome
   \indexdef{fundamental!groupoid}%
   \index{fundamental!pregroupoid}%
   \indexsee{groupoid!fundamental}{fundamental group\-oid}%
-  它的 Rezk 完备化就是 $X$ 的\emph{基本群胚}。
+  它的 Rezk 完备化就是 $X$ 的\term{基本群胚}{Fundamental Groupoid}。
   回忆群胚与 1-类型等价，不难把该群胚识别为 $\trunc1X$。
 \end{eg}
 
@@ -1722,7 +1722,7 @@ Rezk 完备化还使我们能够说明：「范畴」这一概念由「预范畴
 
 尽管范畴论的大部分内容看起来在对象同构与范畴等价下都不变，但也存在一些有趣例外，从而引发了关于「何谓范畴论的」哲学讨论。
 例如，\cref{ct:galois} 在 2010 年 5 月由 Peter May 在 categories 邮件列表提出：那是一个两类范畴（按集合论常规定义）必须同构而不仅是等价的案例。
-$\dagger$-范畴的情形也一度让主张「同构不变」版本范畴论的人感到困惑，因为 $\dagger$-范畴对象之间「正确」的相同性不是普通同构，而是\emph{酉}同构。
+$\dagger$-范畴的情形也一度让主张「同构不变」版本范畴论的人感到困惑，因为 $\dagger$-范畴对象之间「正确」的相同性不是普通同构，而是\term{酉}{Unitary}同构。
 \index{isomorphism!invariance under}%
 
 满足 \cref{ct:category} 所述「饱和」或「单价」原则的范畴，最早由 Hofmann 与 Streicher~\cite{hs:gpd-typethy} 考虑。
@@ -1733,7 +1733,7 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
 独立于关于范畴论的哲学讨论，Rezk~\cite{rezk01css} 发现：在定义 $(\infty,1)$-范畴概念时，
 \index{.infinity1-category@$(\infty,1)$-category}%
 使用的不应仅是一个\emph{对象集合}及其间态射空间，而应是一个包含所有等价与同伦信息的\emph{对象空间}，这样非常方便。
-这会得到一种对 $(\infty,1)$-范畴行为很好的模型：某类特殊单纯空间，Rezk 称之为\emph{完备 Segal 空间}。
+这会得到一种对 $(\infty,1)$-范畴行为很好的模型：某类特殊单纯空间，Rezk 称之为\term{完备 Segal 空间}{Complete Segal Spaces}。
 \index{complete!Segal space}%
 \index{Segal!space}%
 该模型的一个显著优点是 \cref{ct:eqv-levelwise} 的类比成立：完备 Segal 空间之间的映射是等价，当且仅当它在单纯空间的每一层都是等价。
@@ -1751,7 +1751,7 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
 在 Rezk 的语境下，我们称为「Rezk 完备化」的东西对应于完备 Segal 空间模型范畴中的纤维替换
 \index{fibrant replacement}
 。由于其构造使用超限归纳，它与我们的第二种高阶归纳类型构造最为贴近。
-然而在同伦类型论的更高拓扑斯模型中，Rezk 完备化对应于\emph{stack 完备化}，\index{completion!stack}\index{stack!completion}它既可通过超限归纳构造~\cite{jt:strong-stacks}，也可通过 Yoneda 嵌入构造 \cite{bunge:stacks-morita-internal}。
+然而在同伦类型论的更高拓扑斯模型中，Rezk 完备化对应于\term{stack 完备化}{Stack Completion}，\index{completion!stack}\index{stack!completion}它既可通过超限归纳构造~\cite{jt:strong-stacks}，也可通过 Yoneda 嵌入构造 \cite{bunge:stacks-morita-internal}。
 
 
 \sectionExercises
@@ -1775,17 +1775,17 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
 \end{ex}
 
 \begin{ex}\label{ct:pre2cat}
-  定义\define{预 2-范畴（pre-2-category）}的概念。
+  定义\term{预 2-范畴}{Pre-2-Category}的概念。
   \indexdef{pre-2-category}%
   证明：按 \cref{sec:transfors} 定义的预范畴、函子与自然变换构成一个 pre-2-category。
-  类似地，定义\define{预双范畴（pre-bicategory）}
+  类似地，定义\term{预双范畴}{Pre-Bicategory}
   \indexdef{pre-bicategory}%
   ：把等式（如 \cref{ct:functor-assoc,ct:units} 中）替换为满足相应相干条件的自然同构。
   定义从 pre-2-categories 到 pre-bicategories 的函数，并证明：当定义域与值域都限制在 hom-预范畴是范畴的那些对象上时，它成为等价。
 \end{ex}
 
 \begin{ex}\label{ct:2cat}
-  定义\define{2-范畴（2-category）}
+  定义\term{2-范畴}{2-Category}
   \indexdef{2-category}%
   为满足与 \cref{ct:category} 类似条件的 pre-2-category。
   验证范畴的 pre-2-category \ucat 是一个 2-category。
@@ -1794,12 +1794,12 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
 
 \begin{ex}\label{ct:groupoids}
   定义一个 2-category：其对象是 1-类型、态射是函数、2-态射是同伦。
-  证明它在适当意义下与 \ucat 的一个满子 2-category 等价，该子范畴由\emph{群胚}张成（即每条箭头都是同构的范畴）。
+  证明它在适当意义下与 \ucat 的一个满子 2-category 等价，该子范畴由\term{群胚}{Groupoids}张成（即每条箭头都是同构的范畴）。
 \end{ex}
 
 \begin{ex}\label{ex:2strict-cat}
   \index{strict!category}%
-  回忆：\emph{严格范畴}是对象类型为集合的预范畴。
+  回忆：\term{严格范畴}{Strict Category}是对象类型为集合的预范畴。
   证明：严格范畴的 pre-2-category 与下述 pre-2-category 等价。
   \begin{itemize}
   \item 其对象是配备满射的范畴 $A$
@@ -1837,10 +1837,10 @@ Coquand 与 Danielsson 证明了一个一般定理：在假设单价公理下，
   \begin{enumerate}
   \item 对任意预范畴 $A$，定义相对于 $p$ 的 $A$ 中\define{下降数据}范畴 $\mathrm{Desc}(A,p)$。
     \indexdef{descent data}%
-  \item 证明任意预范畴 $A$ 对 $p$ 都是\define{预层叠（prestack）}，
+  \item 证明任意预范畴 $A$ 对 $p$ 都是\term{预层叠}{Prestack}，
     \indexdef{prestack}%
     即典范函子 $A^X \to \mathrm{Desc}(A,p)$ 完全忠实。
-  \item 证明若 $A$ 是范畴，则它对 $p$ 是\define{层叠（stack）}，
+  \item 证明若 $A$ 是范畴，则它对 $p$ 是\term{层叠}{Stack}，
     \indexdef{stack}%
     即 $A^X \to \mathrm{Desc}(A,p)$ 是等价。
   \item 证明命题「每个严格范畴对每个集合满射都是 stack」与选择公理等价。

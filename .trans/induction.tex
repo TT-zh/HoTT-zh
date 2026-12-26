@@ -2,14 +2,14 @@
 \label{cha:induction}
 
 在 \cref{cha:typetheory} 中，我们介绍了许多从旧类型构造新类型的方法。
-除（依值）函数类型与宇宙之外，这些规则都属于 \emph{归纳定义}\index{definition!inductive}\index{inductive!definition} 这一一般概念的特例。
+除（依值）函数类型与宇宙之外，这些规则都属于 \term{归纳定义}{Inductive Definition}\index{definition!inductive}\index{inductive!definition} 这一一般概念的特例。
 本章将更一般地研究归纳定义。
 \section{归纳类型导论}
 \label{sec:bool-nat}
 
 \index{type!inductive|(}%
 \index{generation!of a type, inductive|(}
-一个\emph{归纳类型} $X$ 可以直观地理解为：由一组有限个\emph{构造子}「自由生成」的类型；每个构造子都是一个以 $X$ 为陪域的函数（参数个数可不同）。
+一个\term{归纳类型}{Inductive Type} $X$ 可以直观地理解为：由一组有限个\term{构造子}{Constructors}「自由生成」的类型；每个构造子都是一个以 $X$ 为陪域的函数（参数个数可不同）。
 这也包括零参数函数，而零参数函数就是 $X$ 的元素。
 
 在描述某个具体归纳类型时，我们用项目符号列出其构造子。
@@ -48,14 +48,14 @@
 \end{itemize}
 
 \index{free!generation of an inductive type}%
-直观地说，我们应把归纳类型理解为由其构造子\emph{自由生成}。
+直观地说，我们应把归纳类型理解为由其构造子\term{自由生成}{Freely Generated}。
 也就是说，归纳类型的元素恰好是从无到有、反复应用构造子所能得到的对象。
 （我们将在 \cref{sec:identity-systems,cha:hits} 看到，对更一般的归纳定义，这一观念需要略作修正；但目前这已足够。）
 例如，对 \bool 而言，我们预期它的元素只有 $\bfalse$ 与 $\btrue$。
 类似地，对 \nat 而言，我们预期每个元素要么是 $0$，要么是对某个「先前构造出的」自然数应用 $\suc$ 得到。
 
 \index{induction principle}%
-不过，与其直接陈述此类性质，我们更常通过\emph{归纳原理}来表达它们；归纳原理也称\emph{（依值）消去规则}。
+不过，与其直接陈述此类性质，我们更常通过\term{归纳原理}{Induction Principle}来表达它们；归纳原理也称\term{（依值）消去规则}{(Dependent) Elimination Rule}。
 我们已在 \cref{cha:typetheory} 中见过这些原理。
 例如，\bool 的归纳原理是：
 %
@@ -63,14 +63,14 @@
 \item 当要证明命题 $E : \bool \to \type$（关于 \emph{所有} \bool 居留元）时，只需分别证明它对 $\bfalse$ 与 $\btrue$ 成立，即给出证明 $e_0 : E(\bfalse)$ 和 $e_1 : E(\btrue)$。
 \end{itemize}
 
-此外，所得证明 $\ind\bool(E,e_0,e_1): \prd{b : \bool}E(b)$ 在作用于构造子 $\bfalse$ 和 $\btrue$ 时按预期运作；这由\emph{计算规则}\index{computation rule!for type of booleans} 表达：
+此外，所得证明 $\ind\bool(E,e_0,e_1): \prd{b : \bool}E(b)$ 在作用于构造子 $\bfalse$ 和 $\btrue$ 时按预期运作；这由\term{计算规则}{Computation Rules}\index{computation rule!for type of booleans} 表达：
 \begin{itemize}
 \item 有 $\ind\bool(E,e_0,e_1,\bfalse) \jdeq e_0$。
 \item 有 $\ind\bool(E,e_0,e_1,\btrue) \jdeq e_1$。
 \end{itemize}
 
 \index{case analysis}%
-因此，布尔类型 $\bool$ 的归纳原理使我们能够进行\emph{分类讨论}。
+因此，布尔类型 $\bool$ 的归纳原理使我们能够进行\term{分类讨论}{Case Analysis}。
 由于这两个构造子都不带参数，对布尔类型而言这已经足够。
 
 \index{natural numbers}%
@@ -91,12 +91,12 @@ $e_z : E(0)$ 与 $e_s : \prd{n : \nat} E(n) \to E(\suc(n))$。
 当 $x$ 是另一个自然数 $n$ 的后继\index{successor} 时，结果由递推数据 $e_s$ 作用在特定前驱\index{predecessor} $n$ 及递归调用值 $\ind\nat(E,e_z,e_s,n)$ 上得到。
 
 以上所有例子的归纳原理都具有这种家族相似性。
-在 \cref{sec:strictly-positive} 中，我们将讨论「归纳定义」的一般概念及其对应\emph{归纳原理}如何导出；在此之前，先考察归纳定义之间的一些共性。
+在 \cref{sec:strictly-positive} 中，我们将讨论「归纳定义」的一般概念及其对应\term{归纳原理}{Induction Principle}如何导出；在此之前，先考察归纳定义之间的一些共性。
 
 \index{recursion principle}%
-例如，我们在 \cref{cha:typetheory} 的每个情形里都提到：可由归纳原理导出\emph{递归原理}，其陪域是简单类型（而非类型族）。
+例如，我们在 \cref{cha:typetheory} 的每个情形里都提到：可由归纳原理导出\term{递归原理}{Recursion Principle}，其陪域是简单类型（而非类型族）。
 归纳原理与递归原理初看似乎有些奇怪，因为它们看起来只给出函数的\emph{存在性}，却没有唯一刻画该函数。
-但实际上，归纳原理足够强，也能证明其自身的\emph{唯一性原理}\index{uniqueness!principle, propositional!for functions on N@for functions on $\nat$}，如下定理所示。
+但实际上，归纳原理足够强，也能证明其自身的\term{唯一性原理}{Uniqueness Principle}\index{uniqueness!principle, propositional!for functions on N@for functions on $\nat$}，如下定理所示。
 
 \begin{thm}\label{thm:nat-uniq}
 设 $f,g : \prd{x:\nat} E(x)$ 是两个函数，并且它们在命题相等意义下满足递推数据
@@ -132,7 +132,7 @@ $e_z : E(0)$ 与 $e_s : \prd{n : \nat} E(n) \to E(\suc(n))$。
 注意，该唯一性原理甚至适用于仅\emph{在命题相等意义下}满足递推数据的函数，即 i.e.\ 一条路径。
 当然，由归纳原理得到的那个特定函数在判定相等\index{judgmental equality} 意义下满足这些递推式；我们会在 \cref{sec:htpy-inductive} 回到这一点。
 另一方面，该定理本身只断言函数之间的命题相等（亦见 \cref{ex:same-recurrence-not-defeq}）。
-从同伦观点看，一个自然问题是这条路径是否\emph{相干}，i.e.\ $f=g$ 是否在更高路径意义下唯一；我们将在 \cref{sec:initial-alg} 看到答案确实是肯定的。
+从同伦观点看，一个自然问题是这条路径是否\term{相干}{Coherent}，i.e.\ $f=g$ 是否在更高路径意义下唯一；我们将在 \cref{sec:initial-alg} 看到答案确实是肯定的。
 
 当然，类似的函数唯一性定理通常也可为其他归纳类型表述并证明。
 下一节我们将说明：这一唯一性性质与泛等结合后，如何蕴含自然数这类归纳类型可由其引入、消去与计算规则完全刻画。
@@ -239,7 +239,7 @@ $\lst\unit$ 的归纳原理说：对任意 $E:\lst\unit\to\type$，若给定递�
 例如，在 \cref{cha:typetheory} 中我们看到余积 $A+B$ 也可定义为 $\sm{x:\bool} \rec{\bool}(\UU,A,B,x)$。
 后者满足与前者相同的归纳原理；因此它们是典范等价的。
 
-这当然与范畴论中的熟悉事实非常类似：若两个对象具有相同的\emph{泛性质}，它们就是等价的。
+这当然与范畴论中的熟悉事实非常类似：若两个对象具有相同的\term{泛性质}{Universal Property}，它们就是等价的。
 在 \cref{sec:initial-alg} 中我们将看到，归纳类型确实具有一个泛性质，因此这里正是该一般原理的体现。
 \index{universal property}
 \section{\texorpdfstring{$\w$}{W}-类型}
@@ -248,12 +248,12 @@ $\lst\unit$ 的归纳原理说：对任意 $E:\lst\unit\to\type$，若给定递�
 归纳类型非常一般，这对其可用性与适用性来说是优点，但也使其整体研究更困难。
 幸运的是，它们都可以在形式上归约到少数几个特例。
 本书不讨论这种归约（而且对实践中使用类型论的数学家而言，这也并不关键），不过我们会花一点时间讨论一个此前尚未遇到的基础特例。
-这就是 Martin-L{\"o}f 的\emph{$\w$-类型}，也称\emph{良基树}类型。
+这就是 Martin-L{\"o}f 的\term{$\w$-类型}{$\w$-Types}，也称\term{良基树}{Well-Founded Trees}类型。
 \index{tree, well-founded}%
 $\w$-类型推广了自然数、列表与二叉树等类型；它足够一般，能够封装\emph{任何}归纳类型中的「递归」方面。
 
 一个具体的 $\w$-类型由两个参数给定：$A : \type$ 与 $B : A \to \type$，相应得到的 $\w$-类型记作 $\wtype{a:A} B(a)$。
-类型 $A$ 表示\emph{标号}的类型，即用于 $\wtype{a :A} B(a)$ 的标号类型，这些标号起到构造子的作用（不过我们把「构造子」一词保留给归纳定义中实际出现的函数）。例如，把自然数定义成一个 $\w$-类型时，%
+类型 $A$ 表示\term{标号}{Labels}的类型，即用于 $\wtype{a :A} B(a)$ 的标号类型，这些标号起到构造子的作用（不过我们把「构造子」一词保留给归纳定义中实际出现的函数）。例如，把自然数定义成一个 $\w$-类型时，%
 \index{natural numbers!encoded as a W-type@encoded as a $\w$-type}
 类型 $A$ 就是类型 $\bool$，它由两个元素 $\bfalse$ 与 $\btrue$ 居留，因为构造一个自然数恰有两种方式: 要么是零，要么是另一个自然数的后继。
 
@@ -374,7 +374,7 @@ $\w$-类型证明一个唯一性定理：
 \indexsee{initial!algebra characterization of inductive types}{homotopy-initial}%
 
 如前所述，归纳类型也具有一个范畴论的泛性质。
-它们是\emph{同伦初始代数}：由给定构造子所确定的「代数」范畴中的初始对象（直到相干同伦）。
+它们是\term{同伦初始代数}{Homotopy-Initial Algebras}：由给定构造子所确定的「代数」范畴中的初始对象（直到相干同伦）。
 作为一个简单例子，考虑自然数。
 这里合适的「代数」是一个类型，并配备与 $\nat$ 的构造子赋予它的相同结构。
 
@@ -401,7 +401,7 @@ $\w$-类型证明一个唯一性定理：
 \end{defn}
 
 因此我们得到了一个由 $\nat$-代数和 $\nat$-同态组成的范畴，而断言是：$\nat$ 是该范畴的初始对象。
-范畴论学者会立刻识别出，这就是范畴中\emph{自然数对象}的定义。
+范畴论学者会立刻识别出，这就是范畴中\term{自然数对象}{Natural Numbers Object}的定义。
 
 当然，由于我们的类型像 $\infty$-群胚\index{.infinity-groupoid@$\infty$-groupoid}，我们实际上得到的是一个 $\nat$-代数的 $(\infty,1)$-范畴\index{.infinity1-category@$(\infty,1)$-category}，因此应当要求 $\nat$ 在恰当的 $(\infty,1)$-范畴意义下是初始的。
 幸运的是，我们可以在不定义 $(\infty,1)$-范畴的情况下表述这一点。
@@ -449,7 +449,7 @@ $\nat$-代数 $(\nat, \emptyt, \suc)$ 是同伦初始的。
   唯一定理（\cref{thm:nat-uniq}）随后推出任意其他 $\nat$-同态都与 $f$ 相等。
 \end{proof}
 
-将其置于更一般的背景下，考虑\emph{自函子上的代数}这一概念会很有用。\index{algebra!for an endofunctor}
+将其置于更一般的背景下，考虑\term{自函子上的代数}{Algebra for an Endofunctor}这一概念会很有用。\index{algebra!for an endofunctor}
 注意，把一个类型 $C$ 变成 $\nat$-代数，等价于给出一个函数 $c:C+\unit\to C$；而函数 $f:C\to D$ 是 $\nat$-同态，当且仅当 $f \circ c \htpy d \circ (f+\unit)$。
 以范畴语言来说，这意味着 $\nat$-代数正是类型范畴上自函子 $F(X)\defeq X+1$ 的代数。
 
@@ -570,7 +570,7 @@ $\w$-消去构造出来，从而保证所需恒等
 
 \index{type!homotopy-inductive}%
 \index{homotopy-inductive type}%
-如果我们不考虑传统归纳类型，而改为考虑\emph{同伦归纳类型}，这个问题就会消失；在同伦归纳类型中，所有计算规则都只到路径为止，即把符号 $\jdeq$ 替换为 $=$。例如，同伦版本 $\w$-类型 $\mathsf{W^h}$ 的计算规则变为：
+如果我们不考虑传统归纳类型，而改为考虑\term{同伦归纳类型}{Homotopy-Inductive Types}，这个问题就会消失；在同伦归纳类型中，所有计算规则都只到路径为止，即把符号 $\jdeq$ 替换为 $=$。例如，同伦版本 $\w$-类型 $\mathsf{W^h}$ 的计算规则变为：
 \index{computation rule!propositional}%
 \begin{itemize}
 \item 对任意 $a : A$ 与 $f : B(a) \to \wtypeh{x:A} B(x)$，有
@@ -605,7 +605,7 @@ $\w$-消去构造出来，从而保证所需恒等
   对任意 $A : \type$ 与 $B : A \to \type$，类型 $\w_d(A,B)$ 是一个纯命题。
 \end{thm}
 
-事实表明，还可用「递归原理 + 某些\emph{唯一性}与\emph{相干性}定律」来等价刻画 $\w$-类型。先给出递归原理：
+事实表明，还可用「递归原理 + 某些\term{唯一性}{Uniqueness}与\term{相干性}{Coherence}定律」来等价刻画 $\w$-类型。先给出递归原理：
 %
 \begin{itemize}
 \item 当从 $\w$-类型 $\wtypeh{x:A} B(x)$ 构造到类型 $C$ 的函数时，只需给出它在 $\supp(a,f)$ 处的取值，并假设我们已知所有 $b : B(a)$ 上 $f(b)$ 的取值。
@@ -777,7 +777,7 @@ p_{\, * \,}( ( \proj2 \circ  f)   w )   : C(w)
 然而，具有这个 递归器 与计算规则的类型 $C$ 的存在性事实上会导致不一致。
 见 \cref{ex:loop,ex:loop2,ex:inductive-lawvere,ex:ilunit} 中对此及其变体的证明。
 
-这个例子提示了归纳定义的一个限制：所有构造子的定义域都必须是所定义类型的\emph{协变函子}\index{functor!covariant}\index{covariant functor}，这样我们才能「把 $f$ 作用到它们上」并得到「递归调用」的结果。
+这个例子提示了归纳定义的一个限制：所有构造子的定义域都必须是所定义类型的\term{协变函子}{Covariant Functors}\index{functor!covariant}\index{covariant functor}，这样我们才能「把 $f$ 作用到它们上」并得到「递归调用」的结果。
 换言之，若把被定义类型的所有出现替换成一个变量
 \index{variable!type}%
 $X:\type$，那么每个构造子的定义域
@@ -858,7 +858,7 @@ $X:\type$，那么每个构造子的定义域
 （通常的「正性」本质上就是协变性），而它事实证明足以保证一致性。
 
 \index{constructor}%
-总之，一个有效的类型 $W$ 的归纳定义由一列\emph{构造子}组成。
+总之，一个有效的类型 $W$ 的归纳定义由一列\term{构造子}{Constructors}组成。
 每个构造子都被赋予一个函数类型：接受若干（可能为零）输入（这些输入可彼此依赖），并返回 $W$ 的一个元素。
 最后，我们允许 $W$ 自身出现在构造子的输入类型中，但只能严格正地出现。
 这本质上意味着：构造子的每个参数要么是不涉及 $W$ 的类型，要么是某个以 $W$ 为余域的迭代函数类型。
@@ -989,7 +989,7 @@ P(c(\alpha,\beta,\delta,\omega)).
 
 \index{predicate!inductive}%
 \index{inductive!predicate}%
-归纳族的一项用途是以归纳方式定义\emph{谓词}。
+归纳族的一项用途是以归纳方式定义\term{谓词}{Predicates}。
 例如，我们可以把谓词 $\mathsf{iseven}:\nat\to\type$ 定义为以 $\nat$ 为索引的归纳族，其构造子如下：
 \begin{itemize}
 \item 一个元素 $\mathsf{even}_0 : \mathsf{iseven}(0)$，
@@ -1007,7 +1007,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 \index{type!mutual inductive}%
 \index{mutual inductive type}%
 另一个重要特例是：归纳族的索引类型是有限的。
-此时我们可等价地把定义写成一个由\emph{互递归归纳}定义的有限类型集合。
+此时我们可等价地把定义写成一个由\term{互递归归纳}{Mutual Induction}定义的有限类型集合。
 例如，我们可通过互递归归纳定义偶数与奇数自然数的类型 $\mathsf{even}$ 与 $\mathsf{odd}$：其中 $\mathsf{even}$ 由以下构造子生成
 \begin{itemize}
 \item $0:\mathsf{even}$，以及
@@ -1060,7 +1060,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 \label{sec:identity-systems}
 
 \index{type!identity!as inductive}%
-我们现在要指出：在同伦类型论中居于核心地位的\emph{恒等类型}，也可以看作是通过归纳方式定义的。
+我们现在要指出：在同伦类型论中居于核心地位的\term{恒等类型}{Identity Types}，也可以看作是通过归纳方式定义的。
 具体而言，按照 \cref{sec:generalizations} 的意义，它们是带索引的「归纳族」。
 实际上，把恒等类型描述为归纳族有\emph{两种}方式，分别导出
 \cref{cha:typetheory} 中介绍的两个归纳原理：路径归纳与定基路径归纳。
@@ -1091,7 +1091,7 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 
 \index{free!generation of an inductive type}%
 \index{generation!of a type, inductive|(}%
-关键在于：由同伦初始代数理论所验证，归纳定义应被看作由其构造子\emph{自由生成}。
+关键在于：由同伦初始代数理论所验证，归纳定义应被看作由其构造子\term{自由生成}{Freely Generated}。
 当然，自由生成的结构可以包含生成元之外的元素：例如由符号 $x,y$ 生成的自由群不仅有 $x,y$，还有 $xy$、$yx^{-1}y$、$x^3y^2x^{-2}yx$ 这样的词。
 一般来说，自由结构中的元素不仅由生成元得到，还由其所处环境结构的运算得到；例如对自由群而言就是群运算。
 
@@ -1103,11 +1103,11 @@ $\mathsf{iseven}$ 的归纳原理说明：要证明所有偶数自然数都满�
 因此，对我们而言依然成立：例如 \bool 的每个元素不是 $\bfalse$ 就是 $\btrue$，而 $\nat$ 的每个元素不是 $0$ 就是后继。
 
 然而，正如 \cref{cha:basics} 所示，把类型看作 $\infty$-群胚，也意味着把函数看作函子，这同样包括类型族 $B:A\to\type$。
-因此，作为归纳类型族看待的恒等类型 $(a_0 =_A \blank)$，实际上是一个\emph{自由生成函子} $A\to\type$。
+因此，作为归纳类型族看待的恒等类型 $(a_0 =_A \blank)$，实际上是一个\term{自由生成函子}{Freely Generated Functor} $A\to\type$。
 更具体地，它是由一个元素 $\refl{a_0}: F(a_0)$ 自由生成的函子 $F:A\to\type$。
 而函子在对象上的运算正是由 $A$ 的态射（路径）作用给出的。
 
-在范畴论中，\emph{Yoneda 引理}\index{Yoneda!lemma}告诉我们：对任意范畴 $A$ 与对象 $a_0$，由 $F(a_0)$ 的一个元素自由生成的函子是可表函子 $\hom_A(a_0,\blank)$。
+在范畴论中，\term{Yoneda 引理}{Yoneda Lemma}\index{Yoneda!lemma}告诉我们：对任意范畴 $A$ 与对象 $a_0$，由 $F(a_0)$ 的一个元素自由生成的函子是可表函子 $\hom_A(a_0,\blank)$。
 因此我们应期待恒等类型 $(a_0 =_A \blank)$ 就是这个可表函子；而这也正是我们的看法：$(a_0 =_A b)$ 是 $A$ 中从 $a_0$ 到 $b$ 的态射（路径）空间。
 
 \index{generation!of a type, inductive|)}

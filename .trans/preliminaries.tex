@@ -15,7 +15,7 @@
 因此，集合论不仅关乎「集合」本身，还关乎集合（第二层对象）与命题（第一层对象）之间的相互作用。
 
 与此相对，类型论本身就是其演绎系统：它不需要在一阶逻辑等上层结构内再行表述。
-集合论有两个基本概念——集合与命题；类型论则只有一个基本概念：\emph{类型}。
+集合论有两个基本概念——集合与命题；类型论则只有一个基本概念：\term{类型}{Types}。
 命题（即那些可被证明、反驳、假设、否定等的陈述\footnote{需要注意，数学中也常把「proposition」当作「theorem」的同义词（可追溯至 Euclid）。
 本书采用逻辑学意义：\emph{proposition} 是\emph{可被}证明的陈述，而 \emph{theorem}\indexfoot{theorem}（或 「lemma」\indexfoot{lemma}、「corollary」\indexfoot{corollary}）是\emph{已经}被证明的陈述。
 因此，``$0=1$'' 及其否定 ``$\neg(0=1)$'' 都是命题，但只有后者是定理。})与特定类型通过对应关系被统一起来，见 \cref{tab:pov}（第~\pageref{tab:pov} 页）。
@@ -23,7 +23,7 @@
 
 \index{deductive system}%
 这引出类型论与集合论的另一个差异。为说明这一点，我们先简述「演绎系统」本身。
-非正式地说，演绎系统是一组用于导出所谓\define{判断（judgment）}的\define{规则（rule）}。
+非正式地说，演绎系统是一组用于导出所谓\term{判断}{Judgment}的\term{规则}{Rule}。
 \indexdef{rule}%
 \indexdef{judgment}%
 若把演绎系统看作一个形式游戏，
@@ -42,11 +42,11 @@
 \indexdef{term}%
 \indexdef{element}%
 \indexdef{point!of a type}%
-当 $A$ 是表示命题的类型时，$a$ 可称为命题 $A$ 可证性的\term{见证}{Witness}\index{witness!to the truth of a proposition}，或 $A$ 为真的\term{证据}{Evidence}\index{evidence, of the truth of a proposition}（也可称 $A$ 的\emph{证明}\index{proof}，但我们尽量避免这种易混用法）。
+当 $A$ 是表示命题的类型时，$a$ 可称为命题 $A$ 可证性的\term{见证}{Witness}\index{witness!to the truth of a proposition}，或 $A$ 为真的\term{证据}{Evidence}\index{evidence, of the truth of a proposition}（也可称 $A$ 的\term{证明}{Proof}\index{proof}，但我们尽量避免这种易混用法）。
 在这种情形下，类型论中判断 $a:A$（对某个 $a$）可导，当且仅当一阶逻辑中的对应判断「$A$ 有证明」可导（当然，这里要忽略我们在全书中持续讨论的公理选择与数学编码差异）。
 
 另一方面，当类型 $A$ 被当作「更像集合而非命题」的对象使用时（尽管二者界线会在后文变得模糊），判断 「$a:A$」 可类比集合论命题 「$a\in A$」。
-但二者有本质差别：前者是\emph{判断}，后者是\emph{命题}。
+但二者有本质差别：前者是\term{判断}{Judgment}，后者是\term{命题}{Proposition}。
 特别是，在类型论内部我们不能构造诸如「若 $a:A$ 则非 $b:B$」这样的陈述，也不能「反驳」判断 「$a:A$」。
 
 更直观地说：在集合论里，「属于」是两个既有对象「$a$」和「$A$」之间可真可假的关系；而在类型论里，元素「$a$」不能脱离类型单独讨论——每个元素\emph{按其本性}都属于某个类型，且该类型在一般意义下是唯一确定的。
@@ -65,12 +65,12 @@
 \index{propositional!equality}%
 \index{equality!propositional}%
 
-但在类型论中还需要另一种「相等」——它是与 「$x:A$」 同层级的\emph{判断}。\index{judgment}
+但在类型论中还需要另一种「相等」——它是与 「$x:A$」 同层级的\term{判断}{Judgment}。\index{judgment}
 \symlabel{defn:judgmental-equality}%
-这称作\define{判断相等（judgmental equality）}
+这称作\term{判断相等}{Judgmental Equality}
 \indexdef{equality!judgmental}%
 \indexdef{judgmental equality}%
-或\define{定义相等（definitional equality）}，
+或\term{定义相等}{Definitional Equality}，
 \indexdef{equality!definitional}%
 \indexsee{definitional equality}{equality, definitional}%
 记作 $a\jdeq b : A$，或简写 $a \jdeq b$。
@@ -106,7 +106,7 @@
 因此，上面对函数 $f$ 的定义可写作 $f(x)\defeq x^2$。
 
 由于判断不能再组合成更复杂陈述，符号 ``$:$'' 与 ``$\jdeq$'' 的结合优先级最低。%
-\footnote{在形式化\indexfoot{mathematics!formalized}类型论中，逗号与转折符号（turnstile）的优先级还可更低。
+\footnote{在形式化\indexfoot{mathematics!formalized}类型论中，逗号与\term{转折符号}{Turnstile}的优先级还可更低。
   例如，$x:A,y:B\vdash c:C$ 解析为 $((x:A),(y:B))\vdash (c:C)$。
   但在本书中，我们到 \cref{cha:rules} 才会采用此类记法。}
 例如，``$p:\id{x}{y}$'' 应解析为 ``$p:(\id{x}{y})$''；这有意义，因为 ``$\id{x}{y}$'' 是类型。
@@ -123,7 +123,7 @@
 而 $A$ 是类型。
 例如，在假设 $m,n:\nat$ 下，可构造对象 $m+n:\nat$。
 又如，若假设 $A$ 是类型、$x,y:A$ 且 $p:\id[A]{x}{y}$，则可构造元素 $p^{-1}:\id[A]{y}{x}$。
-所有这类假设的集合称为\define{上下文（context）}；%
+所有这类假设的集合称为\term{上下文}{Context}；%
 \index{context}
 从拓扑视角可把它看作「参数\index{parameter!space}空间」。
 实际上，技术上上下文必须是有序假设列表，因为后续假设可能依赖前项：只有在类型 $A$ 中出现的变量都已有假设之后，才可作假设 $x:A$。
@@ -140,7 +140,7 @@
 
 请注意，在这里「假设」的技术含义下，我们可以假设命题相等（即假设变量 $p:x=y$），但不能假设判断相等 $x\jdeq y$，因为后者不是可有元素的类型。
 不过，我们可做一件「看起来类似」假设判断相等的事：若某类型或元素依赖变量 $x:A$，则可把任意特定元素 $a:A$ 代入 $x$，得到更具体的类型或元素。
-我们有时会说「现假设 $x\jdeq a$」来指代这一代入过程，尽管它并非上文技术意义下的\emph{假设}。
+我们有时会说「现假设 $x\jdeq a$」来指代这一代入过程，尽管它并非上文技术意义下的\term{假设}{Assumption}。
 \index{assumption|)}%
 
 同理，我们也不能\emph{证明}判断相等，因为它不是可展示见证的类型。
@@ -155,19 +155,19 @@
 
 \index{axiom!versus rules}%
 \index{rule!versus axioms}%
-本章类型论的一个关键特征是：它完全由\emph{规则}构成，不引入\emph{公理}。
-在「判断视角」的演绎系统描述中，\emph{规则}允许我们由一组判断推出另一判断；\emph{公理}则是初始给定的判断。
+本章类型论的一个关键特征是：它完全由\term{规则}{Rules}构成，不引入\term{公理}{Axioms}。
+在「判断视角」的演绎系统描述中，\term{规则}{Rules}允许我们由一组判断推出另一判断；\term{公理}{Axioms}则是初始给定的判断。
 若把演绎系统看作形式游戏，则规则是游戏规则，公理是起始局面。
-若把演绎系统看作代数理论，则规则是理论运算，公理则是某个特定自由模型的\emph{生成元}。
+若把演绎系统看作代数理论，则规则是理论运算，公理则是某个特定自由模型的\term{生成元}{Generators}。
 
 在集合论中，真正的规则只有一阶逻辑规则（如由「$A$ 有证明」与「$B$ 有证明」推出「$A\wedge B$ 有证明」）；有关集合行为的信息都装在公理里。
-而在类型论中，通常是\emph{规则}携带主要信息，且往往不必再加公理。
+而在类型论中，通常是\term{规则}{Rules}携带主要信息，且往往不必再加公理。
 例如在 \cref{sec:finite-product-types} 我们会看到一条规则：由「$a:A$」与「$b:B$」推出判断「$(a,b):A\times B$」；而集合论中的对应事实则是配对公理（或其推论）。
 
-只用规则来刻画类型论的优势在于：规则具有「过程性（procedural）」。
+只用规则来刻画类型论的优势在于：规则具有「\term{过程性}{Procedural}」。
 尤其正是这一性质使类型论的良好计算性质（如「范式性 canonicity」）成为可能（虽然并不自动保证）。\index{canonicity}
 不过，尽管这种风格适用于传统类型论，我们目前还不完全清楚如何仅靠此法表达\emph{同伦}类型论所需全部内容。
-特别是在 \cref{sec:compute-pi,sec:compute-universe,cha:hits} 中，我们必须在本章规则系统上额外加入公理，最重要的是\emph{泛等公理}。
+特别是在 \cref{sec:compute-pi,sec:compute-universe,cha:hits} 中，我们必须在本章规则系统上额外加入公理，最重要的是\term{泛等公理}{Univalence Axiom}。
 但在本章中，我们仍只讨论传统的「基于规则」的类型论。
 
 
@@ -181,7 +181,7 @@
 \indexsee{map}{function}%
 \indexsee{mapping}{function}%
 其定义域为 $A$、陪域为 $B$。
-我们有时也把函数称为\define{映射（map）}。
+我们有时也把函数称为\term{映射}{Map}。
 \index{domain!of a function}%
 \index{codomain, of a function}%
 \index{function!domain of}%
@@ -190,11 +190,11 @@
 与集合论不同，函数在这里不是由函数关系定义出来的；它在类型论中是原始概念。
 我们将通过规定「函数可做什么、如何构造、诱导何种相等」来说明函数类型。
 
-给定函数 $f : A \to B$ 以及定义域元素 $a : A$，我们可以把 $f$\define{应用（apply）}于 $a$，
+给定函数 $f : A \to B$ 以及定义域元素 $a : A$，我们可以把 $f$\term{应用}{Apply}于 $a$，
 \indexdef{application!of function}%
 \indexdef{function!application}%
 \indexsee{evaluation}{application, of a function}
-从而得到陪域中的元素，记作 $f(a)$，称为 $f$ 在 $a$ 处的\define{值（value）}。
+从而得到陪域中的元素，记作 $f(a)$，称为 $f$ 在 $a$ 处的\term{值}{Value}。
 \indexdef{value!of a function}%
 在类型论中常省略括号\index{parentheses}，把 $f(a)$ 直接写成 $f\,a$；我们后文也会这样做。
 
@@ -234,7 +234,7 @@ $a$。例如，考虑函数 $f : \nat \to \nat$，其定义为 $f(x) \defeq x+x$
 $(\lam{x:A} y): A\to B$。
 
 一般我们会省略 $\lambda$-抽象里变量 $x$ 的类型，写作 $\lam{x}\Phi$，因为从判断 $\lam x \Phi : A\to B$ 可推断 $x:A$。
-按约定，变量绑定 ``$\lam{x}$'' 的\define{作用域（scope）}
+按约定，变量绑定 ``$\lam{x}$'' 的\term{作用域}{Scope}
 \indexdef{variable!scope of}%
 \indexdef{scope}%
 默认覆盖其后整个表达式，除非用括号\index{parentheses}显式截断。
@@ -280,12 +280,12 @@ $f: A\to B$ 的定义
 \[ f \defeq \lamu{x:A}\Phi.\]
 
 在包含变量的计算中，若要把某变量替换为也含变量的表达式，需格外小心，因为我们必须保持表达式的绑定结构。
-所谓\emph{绑定结构}\indexdef{binding structure}，指由 $\lambda$、$\Pi$、
+所谓\term{绑定结构}{Binding Structure}\indexdef{binding structure}，指由 $\lambda$、$\Pi$、
 $\Sigma$（后两者很快会出现）等绑定子在「变量引入处」与「变量使用处」之间建立的隐含关联。
 例如，考虑 $f : \nat \to (\nat \to \nat)$
 定义为
 \[ f(x) \defeq \lamu{y:\nat} x + y. \]
-若我们在某处已有假设 $y : \nat$，那么 $f(y)$ 是什么？若天真地把定义式 ``$\lam{y}x+y$'' 中的 $x$ 全部替换为 $y$，得到 $\lamu{y:\nat} y + y$，这是错误的，因为这会导致 $y$ 被\define{捕获（captured）}。
+若我们在某处已有假设 $y : \nat$，那么 $f(y)$ 是什么？若天真地把定义式 ``$\lam{y}x+y$'' 中的 $x$ 全部替换为 $y$，得到 $\lamu{y:\nat} y + y$，这是错误的，因为这会导致 $y$ 被\term{捕获}{Captured}。
 \indexdef{capture, of a variable}%
 \indexdef{variable!captured}%
 先前被替换\index{substitution}进去的 $y$ 本是指向我们的外部假设；现在却被解释为 $\lambda$-抽象的参数。故这种朴素替换会破坏绑定结构，进而允许语义上不健全的计算。
@@ -307,7 +307,7 @@ $\lamu{z:\nat} x + z$ 判断相等\footnote{这一等式的使用常称为\defin
 $\lambda$-抽象绑定哑变量的方式，与积分号绑定哑变量的方式完全一致。
 
 我们已说明如何定义单变量函数。定义多变量函数的一种方法是使用后文将引入的笛卡尔积：参数为 $A,B$、值域为 $C$ 的函数可赋型
-$f : A \times B \to C$。但还有另一种无需积类型的做法，称为\define{柯里化（currying）}
+$f : A \times B \to C$。但还有另一种无需积类型的做法，称为\term{柯里化}{Currying}
 \indexdef{currying}%
 \indexdef{function!currying of}%
 （名称来自数学家 Haskell Curry）。
@@ -367,7 +367,7 @@ $i$，只假定这些层级可以被一致地指派；因此我们可写作 $A:\
 \indexdef{small!type}%
 \indexdef{type!small}%
 
-为了刻画随给定类型 $A$ 变化的一族类型，我们使用陪域为宇宙的函数 $B : A \to \UU$。这类函数称为\define{类型族}（families of types，也有时称为\emph{依值类型}）；
+为了刻画随给定类型 $A$ 变化的一族类型，我们使用陪域为宇宙的函数 $B : A \to \UU$。这类函数称为\define{类型族}（families of types，也有时称为\term{依值类型}{Dependent Types}）；
 \indexsee{family!of types}{type, family of}%
 \indexdef{type!family of}%
 \indexsee{type!dependent}{type, family of}%
@@ -516,11 +516,11 @@ $i$，只假定这些层级可以被一致地指派；因此我们可写作 $A:\
 （例如，对函数而言，唯一性原理说任意函数 $f$ 与「展开」函数 $\lamu{x} f(x)$ 判断相等，因此它由其取值唯一确定。）
 对另一些类型，唯一性原理则断言从该类型\emph{出发}的每个映射（函数）由某些数据唯一确定。（例子是 \cref{sec:coproduct-types} 引入的余积类型，其唯一性原理见 \cref{sec:universal-properties}。）
 
-    当唯一性原理不作为判断相等规则给出时，它往往仍可由该类型的其他规则证明为\emph{命题性}相等。
+    当唯一性原理不作为判断相等规则给出时，它往往仍可由该类型的其他规则证明为\term{命题性}{Propositional}相等。
     这种情形下，我们称之为\define{命题性唯一性原理}。
     \indexdef{uniqueness!principle, propositional}%
     \indexsee{propositional!uniqueness principle}{uniqueness principle, propositional}%
-    （在后续章节中，我们也会偶尔遇到\emph{命题性计算规则}。）
+    （在后续章节中，我们也会偶尔遇到\term{命题性计算规则}{Propositional Computation Rules}。）
     \indexdef{computation rule!propositional}%
   \end{enumerate}
  \cref{sec:syntax-more-formally} 中的推断规则正是按上述方式组织和命名的；例如可见 \cref{sec:more-formal-pi}，其中这些可能性都被具体实现。
@@ -589,7 +589,7 @@ $i$，只假定这些层级可以被一致地指派；因此我们可写作 $A:\
 虽然把它写出来有助于保持类型定义模式的一致性，但 $\unit$ 的递归器本身几乎没有实际作用，
 因为此类函数可直接通过忽略 $\unit$ 类型参数来定义。
 
-为定义乘积类型上的\emph{依值}函数，我们需要推广递归器。给定 $C: A \times B \to \UU$，若给出函数
+为定义乘积类型上的\term{依值}{Dependent}函数，我们需要推广递归器。给定 $C: A \times B \to \UU$，若给出函数
 \narrowequation{
  g : \prd{x:A}\prd{y:B} C(\tup{x}{y})
 }
@@ -695,10 +695,10 @@ $g : \prd{x:A} B(x) \to C$，并按定义方程
 \narrowequation{
   (a,b):\sm{x:A} B(x)
 }
-的第二分量类型是 $B(a)$，第二投影必须是\emph{依值}函数，其类型要涉及第一投影函数：
+的第二分量类型是 $B(a)$，第二投影必须是\term{依值}{Dependent}函数，其类型要涉及第一投影函数：
 \symlabel{defn:dependent-proj2}%
 \[ \snd : \prd{p:\sm{x : A}B(x)}B(\fst(p)). \]
-因此我们需要 $\Sigma$-类型的\emph{归纳}原理%
+因此我们需要 $\Sigma$-类型的\term{归纳}{Induction}原理%
 \index{induction principle!for dependent pair type}
 （即「依值消去子」）。
 该原理说：若要构造从 $\Sigma$-类型到类型族 $C : (\sm{x:A} B(x)) \to \UU$ 的依值函数，需要给出函数
@@ -737,7 +737,7 @@ $g : \prd{x:A} B(x) \to C$，并按定义方程
 \[ \ac : \Parens{\tprd{x:A} \tsm{y :B} R(x,y)} \to
 \Parens{\tsm{f:A\to B} \tprd{x:A} R(x,f(x))}.
 \]
-可把 $R$ 看作 $A$ 与 $B$ 间的「\emph{证明相关关系}」
+可把 $R$ 看作 $A$ 与 $B$ 间的「\term{证明相关关系}{Proof-Relevant Relation}」
 \index{mathematics!proof-relevant}%
 ，其中 $R(a,b)$ 是见证 $a:A$ 与 $b:B$ 相关的证据类型。
 于是，$\ac$ 的直观含义是：若存在依值函数 $g$，为每个 $a:A$ 指派一个依值配对 $(b,r)$（其中 $b:B$ 且 $r:R(a,b)$），则可得到一个函数 $f:A\to B$，以及一个依值函数，为每个 $a:A$ 提供 $R(a,f(a))$ 的见证。
@@ -772,9 +772,9 @@ $g : \prd{x:A} B(x) \to C$，并按定义方程
 
 依值配对类型常用于定义数学结构的类型；这类结构通常由若干相互依赖的数据组成。
 举一个简单例子，设我们把\define{原群}（magma）\indexdef{magma} 定义为「一个类型 $A$ 连同一个二元运算 $m:A\to A\to A$」。
-这里「连同」\index{together with}（同义表达「配备」\index{equipped with}）的精确定义是：一个「原群」是一个\emph{配对} $(A,m)$，其中 $A:\UU$ 是类型，$m:A\to A\to A$ 是运算。
+这里「连同」\index{together with}（同义表达「配备」\index{equipped with}）的精确定义是：一个「原群」是一个\term{配对}{Pair} $(A,m)$，其中 $A:\UU$ 是类型，$m:A\to A\to A$ 是运算。
 由于该配对第二分量 $m$ 的类型 $A\to A\to A$ 依赖于第一分量 $A$，这类配对属于依值配对类型。
-因此，「原群是一个类型 $A$ 连同一个二元运算 $m:A\to A\to A$」应被读作：\emph{原群类型}定义为
+因此，「原群是一个类型 $A$ 连同一个二元运算 $m:A\to A\to A$」应被读作：\term{原群类型}{Type of Magmas}定义为
 \[ \mathsf{Magma} \defeq \sm{A:\UU} (A\to A\to A). \]
 给定一个原群，我们用第一投影 $\proj1$ 取出其底层类型（即「载体」\index{carrier}），用第二投影 $\proj2$ 取出其运算。
 当然，由两项以上数据构成的结构需要迭代配对类型，且依赖性可能只是部分的；例如，带基点原群（即配备基点 $e:A$ 的原群 $(A,m)$）的类型是
@@ -801,7 +801,7 @@ $g : \prd{x:A} B(x) \to C$，并按定义方程
 \indexsee{disjoint!union}{type, coproduct}%
 \indexsee{sum!disjoint}{type, coproduct}%
 \indexsee{union!disjoint}{type, coproduct}%
-它对应于集合论中的\emph{不交并}，我们也可沿用该名称。
+它对应于集合论中的\term{不交并}{Disjoint Union}，我们也可沿用该名称。
 在类型论中，与函数和乘积的情形一样，余积必须作为基本构造，因为并不存在预先给定的「类型并」概念。
 我们还引入其零元版本：\define{空类型 $\emptyt:\UU$}。
 \indexsee{nullary!coproduct}{type, empty}%
@@ -938,7 +938,7 @@ $f : \prd{x:\bool}C(x)$，需要 $c_0:C(\bfalse)$ 与 $c_1 : C(\btrue)$，此时
 为此需要一个类型族 $P:\bool\to\type$，使得 $P(\bfalse)\jdeq A$ 且 $P(\btrue)\jdeq B$。
 确实，这样的类型族正可由 $\bool$ 的递归原理得到。
 \index{type!family of}%
-（利用「宇宙 $\UU$ 本身是类型」这一事实，通过归纳与递归来定义\emph{类型族}，是类型论中一个细致且重要的点。）
+（利用「宇宙 $\UU$ 本身是类型」这一事实，通过归纳与递归来定义\term{类型族}{Type Families}，是类型论中一个细致且重要的点。）
 因此我们本可定义
 \index{type!coproduct}%
 \[ A + B \defeq \sm{x:\bool} \rec{\bool}(\UU,A,B,x) \]
@@ -1003,7 +1003,7 @@ $\nat$ 的元素由 $0 : \nat$\indexdef{zero} 与后继\indexdef{successor}运�
 首先给出 $\dbl(0)$ 的值，这很简单：令 $c_0 \defeq 0$。
 接着，为计算自然数 $n$ 的 $\dbl(\suc(n))$，先计算 $\dbl(n)$，再施行两次后继运算。
 这由递推式\index{recurrence} $c_s(n,y) \defeq \suc(\suc(y))$ 给出。
-注意 $c_s$ 的第二个参数 $y$ 代表\emph{递归调用}\index{recursive call} $\dbl(n)$ 的结果。
+注意 $c_s$ 的第二个参数 $y$ 代表\term{递归调用}{Recursive Call}\index{recursive call} $\dbl(n)$ 的结果。
 
 因此，以此方式用原始递归定义 $\dbl:\nat\to\nat$，可得到定义方程：
 \begin{align*}
@@ -1053,14 +1053,14 @@ $\nat$ 的元素由 $0 : \nat$\indexdef{zero} 与后继\indexdef{successor}运�
 \dbl &\defeq \rec\nat\big(\nat,\, 0,\, \lamu{n:\nat}{y:\nat} \suc(\suc(y))\big) \label{eq:dbl-as-rec}\\
 \add &\defeq \rec{\nat}\big(\nat \to \nat,\, \lamu{n:\nat} n,\, \lamu{m:\nat}{g:\nat \to \nat}{n :\nat} \suc(g(n))\big).
 \end{align}
-当然，仅用原始递归原则可定义的函数都会是\emph{可计算}的。
+当然，仅用原始递归原则可定义的函数都会是\term{可计算}{Computable}的。
 （不过，由于存在高阶函数类型——即以函数为参数的函数——我们实际上可定义超过通常原始递归函数范围的函数；见 \cref{ex:ackermann}。）
 这与构造性数学是相容的；
 \index{mathematics!constructive}%
 在 \cref{sec:intuitionism,sec:axiom-choice} 中我们将看到如何扩展类型论，以定义更一般的数学函数。
 
 \index{induction principle!for natural numbers}
-现在我们沿用其他类型的做法，把原始递归推广到依值函数，从而得到\emph{归纳原理}。
+现在我们沿用其他类型的做法，把原始递归推广到依值函数，从而得到\term{归纳原理}{Induction Principle}。
 具体地，给定类型族 $C : \nat \to \UU$、元素 $c_0 : C(0)$，以及函数 $c_s : \prd{n:\nat} C(n) \to C(\suc(n))$，即可构造 $f : \prd{n:\nat} C(n)$，其定义方程为：\index{computation rule!for natural numbers}
 \begin{align*}
   f(0) &\defeq c_0, \\
@@ -1076,7 +1076,7 @@ $\nat$ 的元素由 $0 : \nat$\indexdef{zero} 与后继\indexdef{successor}运�
 \end{align*}
 这里我们终于看到它与经典归纳证明概念之间的联系。
 回忆：在类型论中，命题由类型表示，而证明命题就是给出该类型的居留元。
-特别地，自然数上的一个\emph{性质}由类型族 $P:\nat\to\type$ 表示。
+特别地，自然数上的一个\term{性质}{Property}由类型族 $P:\nat\to\type$ 表示。
 从这个角度看，上述归纳原理正是：若可证明 $P(0)$，且对任意 $n$，在假设 $P(n)$ 下可证明 $P(\suc(n))$，则可得对所有 $n$ 都有 $P(n)$。
 这当然正是通常的自然数归纳证明原则。
 
@@ -1169,7 +1169,7 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
   f(\suc(n)) &\defeq f(\suc(\suc(n))).
 \end{align*}
 若程序员这样写，它对任一正输入都会无限自调用，进入死循环而无法返回。
-但在数学中，名副其实的\emph{函数}必须为每个输入给出唯一输出，因此这种定义不可接受。
+但在数学中，名副其实的\term{函数}{Function}必须为每个输入给出唯一输出，因此这种定义不可接受。
 
 当我们在 \cref{cha:induction,cha:hits,cha:real-numbers} 中引入更复杂归纳类型时，这一点会更重要。
 每次引入新的归纳定义方式，我们总是先推导其归纳原理。
@@ -1187,7 +1187,7 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 \index{evidence, of the truth of a proposition}%
 \index{witness!to the truth of a proposition}%
 \index{proof|(}
-我们把该类型的元素视为命题为真的\emph{证据}或\emph{见证}。（有时也称为\emph{证明}，但这一术语可能引发误解，因此我们通常避免使用。）
+我们把该类型的元素视为命题为真的\term{证据}{Evidence}或\term{见证}{Witnesses}。（有时也称为\term{证明}{Proofs}，但这一术语可能引发误解，因此我们通常避免使用。）
 不过，一般而言我们不会显式构造这些见证；而是用通常数学散文给出证明，且其内容可被翻译成某个类型的元素。
 这与经典集合论中的推理并无不同：我们通常也不会期待看到按谓词逻辑规则与集合论公理写出的显式推导。
 
@@ -1318,19 +1318,19 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 例如规则
 \emph{「若非（$A$ 且 $B$），则（非 $A$）或（非 $B$）」}并不成立：一般而言我们无法构造其对应类型的元素
 \[ ((A \times B) \to \emptyt) \to (A \to \emptyt) + (B \to \emptyt).\]
-这反映出类型论中「自然」的命题即类型逻辑是\emph{构造性}的。
+这反映出类型论中「自然」的命题即类型逻辑是\term{构造性}{Constructive}的。
 这意味着它不包含某些经典原则，如排中律（\LEM{}）\index{excluded middle}
 与反证法\index{proof!by contradiction}，
 以及依赖它们的其他结论，如此处这个 de Morgan 律实例。
 \index{law!de Morgan's|)}%
 \index{de Morgan's laws|)}%
 
-从哲学角度看，「构造逻辑」之所以得名，是因为它只接受能够\emph{有效}执行的构造，也就是具有计算意义的构造。
+从哲学角度看，「构造逻辑」之所以得名，是因为它只接受能够\term{有效}{Effectively}执行的构造，也就是具有计算意义的构造。
 不严格地说，这意味着存在某种算法\index{algorithm}，逐步规定如何构造对象（以及作为特例，如何确证定理为真）。
-这要求舍弃 \LEM{}，因为并不存在判断命题真假的\emph{有效}\index{effective!procedure}过程。
+这要求舍弃 \LEM{}，因为并不存在判断命题真假的\term{有效}{Effective}\index{effective!procedure}过程。
 
 类型论逻辑的构造性意味着它具有内在计算意义，这一点对计算机科学尤为重要。
-它也意味着类型论提供了\emph{公理自由度}。\index{axiomatic freedom}
+它也意味着类型论提供了\term{公理自由度}{Axiomatic Freedom}。\index{axiomatic freedom}
 例如，虽然默认并无见证 \LEM{} 的构造，但该逻辑与其存在仍是相容的（见 \cref{sec:intuitionism}）。
 因此，由于类型论并不\emph{否定} \LEM{}，我们可以一致地把它作为附加假设，并在无额外限制下按常规方式工作。
 在这一点上，类型论是对传统数学实践的丰富，而非限制。
@@ -1347,7 +1347,7 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 \index{quantifier!universal}%
 \index{predicate!logic}%
 \index{logic!predicate}%
-现在转向\emph{谓词}逻辑。除「且」「或」等联结词外，还出现「存在」「对所有」等量词。
+现在转向\term{谓词}{Predicate}逻辑。除「且」「或」等联结词外，还出现「存在」「对所有」等量词。
 在此语境下，类型扮演双重角色：既是命题，也是在通常意义上的类型，即被量化的定义域。
 类型 $A$ 上的谓词表示为族 $P : A \to \UU$，它为每个元素 $a : A$ 指派类型 $P(a)$，对应于「$P$ 在 $a$ 上成立」这一命题。我们把上述翻译扩展如下：
 \begin{center}
@@ -1377,7 +1377,7 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 \[ f(p) \defeq \;\Box\; : (\tprd{x:A} P(x)) \times (\tprd{x:A} Q(x)). \]
 这一步隐含使用了配对构造子来产生乘积类型元素；在该例中可由「先证明第一部分」「再证明第二部分」的叙述看出：
 \[ f(p) \defeq \Big( \;\Box\; : \tprd{x:A} P(x) \;,\; \Box\; : \tprd{x:A}Q(x) \;\Big). \]
-「任取 $x$ 并证明 $P(x)$」表示按通常方式定义\emph{依值}函数，并引入一个变量
+「任取 $x$ 并证明 $P(x)$」表示按通常方式定义\term{依值}{Dependent}函数，并引入一个变量
 \index{variable}%
 作为其输入。
 由于这发生在配对构造子内部，自然可写成 $\lambda$-抽象\index{lambda abstraction@$\lambda$-abstraction}：
@@ -1441,7 +1441,7 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 我们有时把「$A$ 当且仅当 $B$」表述为 $A,B$ \define{逻辑等价}。
 \indexdef{logical equivalence}%
 \indexdef{equivalence!logical}%
-这应与更强的\emph{类型等价}概念区分开来（将在 \cref{sec:basics-equivalences,cha:equivalences} 引入）：
+这应与更强的\term{类型等价}{Equivalence of Types}概念区分开来（将在 \cref{sec:basics-equivalences,cha:equivalences} 引入）：
 虽然 $\mathbb{N}$ 与 $\unit$ 逻辑等价，但它们并非等价类型。
 
 在 \cref{cha:logic} 中，我们将引入一类称为「纯命题」（mere propositions）的类型，在该类中，等价与逻辑等价一致。
@@ -1452,8 +1452,8 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 \indexdef{inhabited type}%
 \indexsee{type!inhabited}{inhabited type}%
 也就是说，当我们说 $A$ 可居留时，表示我们已给出 $A$ 的某个（具体）元素，只是选择不给它命名。
-类似地，说 $A$ \emph{不可居留}等同于给出 $\neg A$ 的一个元素。
-特别地，空类型 $\emptyt$ 显然不可居留，因为 $\neg \emptyt \jdeq (\emptyt \to \emptyt)$ 由 $\idfunc[\emptyt]$ 居留。\footnote{这不应与「类型论一致性」混淆；后一者是\emph{元理论}断言：按类型论规则不可能导出 $\emptyt$ 的元素。\indexfoot{consistency}}
+类似地，说 $A$ \term{不可居留}{Not Inhabited}等同于给出 $\neg A$ 的一个元素。
+特别地，空类型 $\emptyt$ 显然不可居留，因为 $\neg \emptyt \jdeq (\emptyt \to \emptyt)$ 由 $\idfunc[\emptyt]$ 居留。\footnote{这不应与「类型论一致性」混淆；后一者是\term{元理论}{Meta-Theoretic}断言：按类型论规则不可能导出 $\emptyt$ 的元素。\indexfoot{consistency}}
 
 \index{proof|)}%
 \index{proposition!as types|)}%
@@ -1467,18 +1467,18 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 \indexsee{type!equality}{type, identity}%
 \indexsee{equality!type}{type, identity}%
 前述构造大多可看作标准集合论构造的推广，而我们处理「相等」的方式则更具类型论特征。
-按照命题即类型观点，同一类型中两个元素 $a,b:A$ 相等这一\emph{命题}必须对应某个\emph{类型}。
+按照命题即类型观点，同一类型中两个元素 $a,b:A$ 相等这一\term{命题}{Proposition}必须对应某个\term{类型}{Type}。
 由于该命题依赖于 $a,b$ 的具体取值，这些\define{相等类型}或\define{恒等类型}必须是依赖于 $A$ 两个拷贝的类型族。
 
 我们可把该类型族写作 $\idtypevar{A}:A\to A\to\type$（不要与恒等函数 $\idfunc[A]$ 混淆），其中 $\idtype[A]ab$ 表示 $a,b$ 相等这一命题对应的类型。
-在熟悉命题即类型后，也常直接使用标准等号记号：即「$\id{a}{b}$」也记作对应于「$a=b$」命题的\emph{类型} $\idtype[A]ab$。
+在熟悉命题即类型后，也常直接使用标准等号记号：即「$\id{a}{b}$」也记作对应于「$a=b$」命题的\term{类型}{Type} $\idtype[A]ab$。
 为清楚起见，也可写作「$\id[A]{a}{b}$」以显式标明类型 $A$。
 若我们有 $\id[A]{a}{b}$ 的元素，就可称 $a,b$ \define{相等}；若要强调它区别于 \cref{sec:types-vs-sets} 中讨论的判断相等 $a\jdeq b$，则也称为\define{命题相等}。
 \indexdef{equality!propositional}%
 \indexdef{propositional!equality}%
 
 正如我们在 \cref{sec:pat} 指出「或」「存在」的命题即类型版本可携带超出真假本身的信息，类型 $\id{a}{b}$ 当然也可携带附加信息。
-这正是同伦解释的基石：我们把 $\id{a}{b}$ 的见证看作空间 $A$ 中连接 $a,b$ 的\emph{路径}\indexdef{path}或\emph{等价}。正如空间两点间可有多条路径，两个对象相等也可有多个见证。换言之，$\id{a}{b}$ 可看作 $a,b$ 的\emph{识别}\indexdef{identification}类型，而 $a,b$ 可能有多种不同识别方式。
+这正是同伦解释的基石：我们把 $\id{a}{b}$ 的见证看作空间 $A$ 中连接 $a,b$ 的\term{路径}{Paths}\indexdef{path}或\term{等价}{Equivalences}。正如空间两点间可有多条路径，两个对象相等也可有多个见证。换言之，$\id{a}{b}$ 可看作 $a,b$ 的\term{识别}{Identifications}\indexdef{identification}类型，而 $a,b$ 可能有多种不同识别方式。
 我们将在 \cref{cha:basics} 回到该解释；此处先聚焦恒等类型的基本规则。
 和本章其他类型一样，它也有形成、引入、消去与计算规则，且形式行为完全一致。
 
@@ -1490,7 +1490,7 @@ $a$ 与 $b$ 的表达式，我们可借助 $\lambda$-抽象\index{lambda abstrac
 \indexdef{reflexivity!of equality}%
 它表明每个 $A$ 中元素都（以某种指定方式）等于自身。我们把 $\refl{a}$ 看作点 $a$ 处的常值路径\indexdef{path!constant}\indexsee{loop!constant}{path, constant}。
 
-特别地，这意味着若 $a,b$ \emph{判断}相等，即 $a\jdeq b$，则也有元素 $\refl{a} : \id[A]{a}{b}$。
+特别地，这意味着若 $a,b$ \term{判断}{Judgmentally}相等，即 $a\jdeq b$，则也有元素 $\refl{a} : \id[A]{a}{b}$。
 其良类型性成立，因为 $a\jdeq b$ 蕴含类型 $\id[A]{a}{b}$ 与 $\id[A]{a}{a}$ 判断相等，而后者正是 $\refl{a}$ 的类型。
 
 恒等类型的归纳原理（即消去规则）是类型论中最微妙的部分之一，也是同伦解释的关键。
@@ -1613,16 +1613,16 @@ f(x,x,\refl{x}) \defeq \idfunc[C(x)].
   但在路径的同伦解释里，这种读法会令人困惑：两个元素 $a,b$ 之间可能有许多不同识别方式，从而恒等类型也可能有许多不同元素！
   既然路径可能很多，为什么又有归纳原理似乎宣称「唯一路径是自反性」？
 
-关键观察是：被归纳定义的不是恒等\emph{类型}，而是恒等\emph{类型族}。
+关键观察是：被归纳定义的不是恒等\term{类型}{Type}，而是恒等\term{类型族}{Family}。
 具体而言，路径归纳说的是：当 $x,y$ 在 $A$ 的全部元素上变化时，类型族 $(\id[A]{x}{y})$ 由形如 $\refl{x}$ 的元素归纳生成。
 这意味着：要给任意依赖于恒等族\emph{一般}元素 $(x,y,p)$ 的其他类型族 $C(x,y,p)$ 构造元素，只需考虑形如 $(x,x,\refl{x})$ 的情形。
 在同伦解释下，这表示三元组 $(x,y,p)$（其中 $x,y$ 是路径 $p$ 的端点）所成类型——即 $\Sigma$-类型 $\sm{x,y:A}(\id{x}{y})$——由各点 $x$ 处的常值环路\index{path!constant}归纳生成。
-正如我们将在 \cref{cha:basics} 看到的，在同伦论中，$\sm{x,y:A}(\id{x}{y})$ 对应的空间就是\emph{自由路径空间}——端点可变的 $A$ 中路径之空间；而该空间任一点都与某点处常值环路同伦，因为我们可沿给定路径把一个端点收回。
+正如我们将在 \cref{cha:basics} 看到的，在同伦论中，$\sm{x,y:A}(\id{x}{y})$ 对应的空间就是\term{自由路径空间}{Free Path Space}——端点可变的 $A$ 中路径之空间；而该空间任一点都与某点处常值环路同伦，因为我们可沿给定路径把一个端点收回。
 类型论中也有对应事实：可对 $p:x=y$ 作路径归纳，证明 $\id[\sm{x,y:A}(\id{x}{y})]{(x,y,p)}{(x,x,\refl{x})}$。
 
 同理，基路径归纳表明：对固定 $a:A$，当 $y$ 在 $A$ 的全部元素上变化时，类型族 $(\id[A]{a}{y})$ 由元素 $\refl{a}$ 归纳生成。
 因此，要给任意依赖该族一般元素 $(y,p)$ 的其他类型族 $C(y,p)$ 构造元素，只需考虑 $(a,\refl{a})$。
-同伦地看，这表达了从某个选定点出发的路径空间（该点处的\emph{基路径空间}；在类型论中为 $\sm{y:A} (\id{a}{y})$）可收缩到该点处常值环路。
+同伦地看，这表达了从某个选定点出发的路径空间（该点处的\term{基路径空间}{Based Path Space}；在类型论中为 $\sm{y:A} (\id{a}{y})$）可收缩到该点处常值环路。
 对应事实在类型论中同样成立：可对 $p:a=y$ 作基路径归纳，证明 $\id[\sm{y:A}(\id{a}{y})]{(y,p)}{(a,\refl{a})}$。
 另注意，按 \cref{sec:pat} 中把 $\Sigma$-类型解释为子类型的观点，$\sm{y:A}(\id{a}{y})$ 可视为「所有与 $a$ 相等的 $A$ 中元素之类型」，即「单元\index{type!singleton}子集」 $\{a\}$ 的类型论版本。
 
@@ -1721,7 +1721,7 @@ $C : \prd{x:A} (\id[A]{a}{x}) \to \UU_i$ 的层级上建模 $\indidb{A}$，则�
 \begin{rmk}\label{rmk:propeq-vs-jdeq}
   我们强调：尽管命题相等包含一些不熟悉特征，但在同伦类型论中，它才是数学意义上的\emph{真正}相等。
   这种角色不属于判断相等；判断相等更像是类型论规则的元理论性质。
-  例如，\cref{sec:inductive-types} 中证明的自然数加法结合律是\emph{命题}相等，而非判断相等。
+  例如，\cref{sec:inductive-types} 中证明的自然数加法结合律是\term{命题}{Propositional}相等，而非判断相等。
   交换律（\cref{ex:add-nat-commutative}）也是如此。
   甚至非常简单的交换式 $n+1=1+n$，对一般 $n$ 也不是判断相等（尽管对任一具体 $n$ 它是判断相等，例如 $3+1\jdeq 1+3$，因为二者都由 $+$ 的计算规则判断等于 $4$）。
   这类事实只能通过恒等类型来证明，因为我们只能把 \nat 的归纳原理应用在「输出是类型」的场景（而非输出是判断）。
@@ -1734,7 +1734,7 @@ $C : \prd{x:A} (\id[A]{a}{x}) \to \UU_i$ 的层级上建模 $\indidb{A}$，则�
 \indexdef{disequality}%
 它就是「相等」的否定：%
 \footnote{我们把「inequality」用于指代 $<$ 与 $\leq$。
-同时注意，这里是否定的是\emph{命题性的}恒等类型。
+同时注意，这里是否定的是\term{命题性的}{Propositional}恒等类型。
 当然，对判断相等 $\jdeq$ 取否定是无意义的，因为判断并不受逻辑运算约束。}
 %
 \begin{equation*}
@@ -1764,9 +1764,9 @@ Martin-L\"{o}f 类型论的三种主要变体分别构成 \NuPRL \cite{constable
 \index{type theory!extensional}%
 \index{intensional type theory}%
 \index{extensional!type theory}%
-最关键的一点是：本文类型论基于 Martin-L\"{o}f 类型论的\emph{内涵}版本
-~\cite{Martin-Lof-1973}，而非\emph{外延}版本~\cite{Martin-Lof-1979}。外延理论不区分判断相等与命题相等；内涵理论则把判断相等视为纯定义性，并允许对恒等类型采取更宽泛、证明相关的解释，这正是同伦解释的核心。从同伦角度看，外延类型论基本限制在同伦离散集合（见 \cref{sec:basics-sets}），而内涵理论允许带高维结构的类型。\NuPRL 系统~\cite{constable+86nuprl-book} 属外延型，而 \Coq~\cite{Coq} 与 \Agda~\cite{norell2007towards} 属内涵型。
-在内涵类型论内部，也有多种关于恒等证明结构的变体。我们采用的最宽解释允许对相等作\emph{证明相关}解释；更受限变体则会加入诸如\term{恒等证明唯一性}{UIP}~\cite{Streicher93}
+最关键的一点是：本文类型论基于 Martin-L\"{o}f 类型论的\term{内涵}{Intensional}版本
+~\cite{Martin-Lof-1973}，而非\term{外延}{Extensional}版本~\cite{Martin-Lof-1979}。外延理论不区分判断相等与命题相等；内涵理论则把判断相等视为纯定义性，并允许对恒等类型采取更宽泛、证明相关的解释，这正是同伦解释的核心。从同伦角度看，外延类型论基本限制在同伦离散集合（见 \cref{sec:basics-sets}），而内涵理论允许带高维结构的类型。\NuPRL 系统~\cite{constable+86nuprl-book} 属外延型，而 \Coq~\cite{Coq} 与 \Agda~\cite{norell2007towards} 属内涵型。
+在内涵类型论内部，也有多种关于恒等证明结构的变体。我们采用的最宽解释允许对相等作\term{证明相关}{Proof-Relevant}解释；更受限变体则会加入诸如\term{恒等证明唯一性}{UIP}~\cite{Streicher93}
 等限制，
 \indexsee{UIP}{uniqueness of identity proofs}%
 \index{uniqueness!of identity proofs}%
@@ -1783,15 +1783,15 @@ Martin-L\"{o}f 类型论的三种主要变体分别构成 \NuPRL \cite{constable
 这一条及其依值配对对应版本都算合理选择（但我们未采用）；不过我们无法把所有这类规则都纳入，因为恒等类型对应唯一性原理会把所有高阶同伦结构平凡化。
 因此我们\emph{必须}把它排除，问题就变成「界线画在哪里」。关于归纳类型，我们在~\cref{sec:htpy-inductive} 继续讨论。
 
-对我们的目的而言，函数（命题）相等被视为\emph{外延}（此处「外延」与上文含义不同）这一点非常重要。
+对我们的目的而言，函数（命题）相等被视为\term{外延}{Extensional}（此处「外延」与上文含义不同）这一点非常重要。
 这并非本章规则的推论，而将由 \cref{axiom:funext} 表述。
 \index{function extensionality}%
 这一决定对本文很关键，因为它使函数相等符合数学常规预期。尽管我们把 \cref{axiom:funext} 作为公理引入，但它可由泛等公理与函数唯一性原理\index{uniqueness!principle!for function types}（见 \cref{sec:univalence-implies-funext}）推出，也可由区间类型的存在（见 \cref{thm:interval-funext}）推出。
 
 对于乘积、$\Sigma$-类型、余积、自然数等归纳类型（见 \cref{cha:induction}），在归纳与递归的表述上还存在额外选择。
 \index{pattern matching}%
-我们把\emph{归纳原理}作为基础，并把\emph{模式匹配}视为其派生形式；也可反过来做，见 \cref{cha:rules}。
-后一做法通常还允许\emph{深层}模式匹配；见~\cite{Coquand92Pattern}。
+我们把\term{归纳原理}{Induction Principles}作为基础，并把\term{模式匹配}{Pattern Matching}视为其派生形式；也可反过来做，见 \cref{cha:rules}。
+后一做法通常还允许\term{深层}{Deep}模式匹配；见~\cite{Coquand92Pattern}。
 我们做此选择有几方面原因。
 其一，归纳原理在范畴语义中更自然。
 其二，精确定义允许的（深层）模式匹配种类相当棘手；
@@ -1800,7 +1800,7 @@ Martin-L\"{o}f 类型论的三种主要变体分别构成 \NuPRL \cite{constable
 模式匹配默认会证明 Axiom K，
 \index{axiom!Streicher's Axiom K}%
 不过可通过标志 \texttt{--without-K} 禁止~\cite{CDP14}。
-最后，深层模式匹配对\emph{高阶}归纳类型（见 \cref{cha:hits}）目前理解尚不充分。
+最后，深层模式匹配对\term{高阶}{Higher}归纳类型（见 \cref{cha:hits}）目前理解尚不充分。
 因此，我们只使用 \cref{sec:pattern-matching} 所述那类模式匹配，它们与应用归纳原理直接等价。
 
 \index{proof!assistant!Coq@\textsc{Coq}}%
@@ -1855,7 +1855,7 @@ Martin-L\"of 类型论语境下的基路径归纳规则由 Paulin-Mohring \cite{
 
 \begin{ex}\label{ex:iterator}
 \index{iterator!for natural numbers}
-仅假设给定自然数的\emph{迭代器}
+仅假设给定自然数的\term{迭代器}{Iterator}
 \[\ite : \prd{C:\UU} C \to (C \to C) \to \nat \to C \]
 其定义方程为
 \begin{align*}

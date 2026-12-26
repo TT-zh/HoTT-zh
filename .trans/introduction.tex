@@ -5,22 +5,22 @@
 \pagenumbering{arabic}
 
 
-\emph{同伦类型论}是一门新兴数学分支，它以出人意料的方式把若干不同领域结合在一起。其基础在于近年发现的\emph{同伦论}与\emph{类型论}之间的深层联系。
+\term{同伦类型论}{Homotopy Type Theory}是一门新兴数学分支，它以出人意料的方式把若干不同领域结合在一起。其基础在于近年发现的\term{同伦论}{Homotopy Theory}与\term{类型论}{Type Theory}之间的深层联系。
 同伦论源自代数拓扑与同调代数，并与高阶范畴论相关；类型论则属于数理逻辑与理论计算机科学。
 尽管两者之间的关联仍是当前研究热点，但越来越清楚的是，这些联系只是一个更大理论图景的起点；要完整理解该领域，仍需时间与深入工作。
 它涉及的主题横跨多个方向，例如球面的同伦群、类型检查算法，以及弱 $\infty$-群胚的定义。
 
 同伦类型论也把新思想带入了数学基础本身。
 \index{foundations, univalent}%
-一方面，有 Voevodsky 精妙而深刻的\emph{泛等公理}。
+一方面，有 Voevodsky 精妙而深刻的\term{泛等公理}{Univalence Axiom}。
 \index{univalence axiom}%
 泛等公理尤其意味着：同构结构可以被识别为同一对象。数学家在实践中长期如此操作，尽管这与传统基础体系的「官方」教条并不一致。
-另一方面，我们有\emph{高阶归纳类型}，它为同伦论中的若干基本空间与构造给出直接且逻辑化的刻画：球面、圆柱、截断、局部化等。
+另一方面，我们有\term{高阶归纳类型}{Higher Inductive Types}，它为同伦论中的若干基本空间与构造给出直接且逻辑化的刻画：球面、圆柱、截断、局部化等。
 这两类思想在经典集合论基础中都无法被直接表达；但在同伦类型论中结合后，它们导向了一种全新的「同伦类型逻辑」。
 \index{foundations}%
 
 这提示我们以一种新的方式理解数学基础：对象本身内蕴同伦内容，数学对象的概念因而具有「不变性」特征；同时还可配合便捷的机器实现，成为数学研究者的实际辅助。
-这就是\emph{泛等基础}项目。
+这就是\term{泛等基础}{Univalent Foundations}项目。
 本书旨在系统呈现泛等基础的基本理论，并通过实例展示这种新型推理风格；同时不要求读者预先掌握形式逻辑，也不要求使用任何证明助手。
 
 % This enlarges the page by one line in letter format. Use sparringly.
@@ -39,32 +39,32 @@
 \index{programming}%
 \index{type theory}%
 \index{lambda-calculus@$\lambda$-calculus}%
-Per Martin-L\"{o}f \cite{Martin-Lof-1972,Martin-Lof-1973,Martin-Lof-1979,martin-lof:bibliopolis} 等人进一步发展了 Church 类型系统的「直谓（predicative）」改造，现通常称为依值、构造性、直觉主义，或简称\emph{Martin\--L\"of 类型论}。这正是本书采用系统的基础；其最初目标是为构造数学的形式化提供严格框架。下文中我们常以「类型论」特指这一系统及其近似变体，尽管「类型论」作为学科范围远更广（类型论史参见 \cite{somma,kamar}）。
+Per Martin-L\"{o}f \cite{Martin-Lof-1972,Martin-Lof-1973,Martin-Lof-1979,martin-lof:bibliopolis} 等人进一步发展了 Church 类型系统的「\term{直谓}{Predicative}」改造，现通常称为依值、构造性、直觉主义，或简称\term{Martin\--L\"of 类型论}{Martin-L\"of Type Theory}。这正是本书采用系统的基础；其最初目标是为构造数学的形式化提供严格框架。下文中我们常以「类型论」特指这一系统及其近似变体，尽管「类型论」作为学科范围远更广（类型论史参见 \cite{somma,kamar}）。
 
-与集合论不同，在类型论中对象由原始概念\emph{类型}分类，这与程序语言中的数据类型相近。结构精细的类型可对被分类对象给出更具信息量的规格，并由此导出相应推理原则。举一个最简单例子：积类型 $A\times B$ 的对象必形如 $\pairr{a,b}$，因此其构造与分解方式自动明确。同样，函数类型 $A\to B$ 的对象可由按 $A$ 类型对象参数化的 $B$ 类型对象获得，并可在 $A$ 类型参数处求值。与集合论较为宽松、允许异构集合的形成原则相比，这种可预测且刚性的对象行为，是类型论被广泛用于程序正确性验证的重要原因之一。由类型构造所对应的清晰推理原则，也是现代\emph{计算机证明助手}的基础，%
+与集合论不同，在类型论中对象由原始概念\term{类型}{Type}分类，这与程序语言中的数据类型相近。结构精细的类型可对被分类对象给出更具信息量的规格，并由此导出相应推理原则。举一个最简单例子：积类型 $A\times B$ 的对象必形如 $\pairr{a,b}$，因此其构造与分解方式自动明确。同样，函数类型 $A\to B$ 的对象可由按 $A$ 类型对象参数化的 $B$ 类型对象获得，并可在 $A$ 类型参数处求值。与集合论较为宽松、允许异构集合的形成原则相比，这种可预测且刚性的对象行为，是类型论被广泛用于程序正确性验证的重要原因之一。由类型构造所对应的清晰推理原则，也是现代\term{计算机证明助手}{Computer Proof Assistants}的基础，%
 \index{proof!assistant}%
 \indexsee{computer proof assistant}{proof assistant}
 \index{mathematics!formalized}%
 其被用于数学形式化与形式化证明正确性的验证。稍后我们将回到这一主题。
 
-然而，从数学视角理解类型论时，长期存在一个难点：\emph{类型}这一基本概念与\emph{集合}并不相同，而这种差异一直难以精确把握。我们认为，把类型看作空间而非「奇怪的集合」（例如不依赖经典逻辑构造出来的集合），并从同伦论视角解释，是关键进展。尤其是，这一视角解释了「类型中元素相等」与「集合中元素相等」之间为何不同。
+然而，从数学视角理解类型论时，长期存在一个难点：\term{类型}{Type}这一基本概念与\term{集合}{Set}并不相同，而这种差异一直难以精确把握。我们认为，把类型看作空间而非「奇怪的集合」（例如不依赖经典逻辑构造出来的集合），并从同伦论视角解释，是关键进展。尤其是，这一视角解释了「类型中元素相等」与「集合中元素相等」之间为何不同。
 
 在同伦论中，人们研究空间
 \index{topological!space}%
 及其间连续映射，
 \index{function!continuous!in classical homotopy theory}%
-并按同伦等价进行辨识。一个\emph{同伦}
+并按同伦等价进行辨识。一个\term{同伦}{Homotopy}
 \index{homotopy!topological}%
 指的是连续映射 $f : X \to Y$
 与 $g : X\to Y$ 之间
 的连续映射 $H : X \times [0, 1] \to Y$，满足
-$H(x, 0) = f (x)$ 且 $H(x, 1) = g(x)$。因此同伦 $H$ 可理解为把 $f$ 连续变形为 $g$ 的过程。若存在双向连续映射，其复合分别与恒等映射同伦，则称空间 $X$ 与 $Y$ \emph{同伦等价}，
+$H(x, 0) = f (x)$ 且 $H(x, 1) = g(x)$。因此同伦 $H$ 可理解为把 $f$ 连续变形为 $g$ 的过程。若存在双向连续映射，其复合分别与恒等映射同伦，则称空间 $X$ 与 $Y$ \term{同伦等价}{Homotopy Equivalent}，
 \index{homotopy!equivalence!topological}%
-记作 $\eqv X Y$，即它们「同伦意义下同构」。同伦等价空间具有相同代数不变量（如同调、基本群），并称其具有相同\emph{同伦类型}。
+记作 $\eqv X Y$，即它们「同伦意义下同构」。同伦等价空间具有相同代数不变量（如同调、基本群），并称其具有相同\term{同伦类型}{Homotopy Type}。
 
 \subsection*{同伦类型论}
 
-同伦类型论（HoTT）从同伦视角解释类型论。
+\term{同伦类型论}{HoTT}从同伦视角解释类型论。
 在同伦类型论中，类型被看作「空间」（同伦论中的空间）或高阶群胚，而逻辑构造（例如积 $A\times B$）则看作这些空间上的同伦不变构造。
 由此我们能够直接操作空间，而无需先建立点集拓扑（或其组合替代，如单纯集合理论）。
 为简要说明该视角，先看类型论的基本断言：
@@ -84,24 +84,24 @@ $H(x, 0) = f (x)$ 且 $H(x, 1) = g(x)$。因此同伦 $H$ 可理解为把 $f$ �
 需要强调，这里的「空间」是纯同伦意义下的，而非点集拓扑意义下的。
 例如，类型中没有「开子集」或「序列收敛」这类概念。
 我们只使用「同伦性」概念，如点之间的路径、路径之间的同伦；这些概念在同伦论其他模型（如单纯集合）中同样成立。
-因此，更准确的说法是：我们把类型视作\emph{$\infty$-群胚}\index{.infinity-groupoid@$\infty$-groupoid}；这是同伦论「不变对象」的名称，可由拓扑空间
+因此，更准确的说法是：我们把类型视作\term{$\infty$-群胚}{$\infty$-Groupoids}\index{.infinity-groupoid@$\infty$-groupoid}；这是同伦论「不变对象」的名称，可由拓扑空间
 \index{topological!space}%
 、单纯集合，或其他同伦模型给出呈现。
 不过，只要明确其他拓扑概念并不适用，适度借用「空间」「路径」等术语仍是方便的。
 
-（人们也很容易把这些对象称作\emph{同伦类型}
+（人们也很容易把这些对象称作\term{同伦类型}{Homotopy Type}
 \index{homotopy!type}%
 ，以同时表达「两层含义」：其一是「从同伦视角看的类型（type theory 语境）」，其二是「从同伦论角度看的空间」。
-后者与经典意义下「同伦类型＝按同伦等价取商得到的空间\emph{等价类}」略有差异，但仍保留了诸如「这两个空间同伦类型相同」这类表述的核心含义。）
+后者与经典意义下「同伦类型＝按同伦等价取商得到的空间\term{等价类}{Equivalence Class}」略有差异，但仍保留了诸如「这两个空间同伦类型相同」这类表述的核心含义。）
 
 把类型解释为结构化对象而非集合，这一思路由来已久，并已知可澄清类型论中的多处疑难。
-例如，把类型解释为层（sheaf）有助于理解类型论逻辑的直觉主义性质；把类型解释为偏等价关系或「域（domain）」则有助于理解其计算性质。
+例如，把类型解释为\term{层}{Sheaf}有助于理解类型论逻辑的直觉主义性质；把类型解释为偏等价关系或「\term{域}{Domain}」则有助于理解其计算性质。
 这也意味着我们可以用类型论推理来研究这些结构化对象，从而形成丰富的范畴逻辑研究方向。
-同伦解释延续了这一范式：它澄清了类型论中\emph{恒等}（或相等）的本质，并使我们能够用类型论推理研究同伦论。
+同伦解释延续了这一范式：它澄清了类型论中\term{恒等}{Identity}（或相等）的本质，并使我们能够用类型论推理研究同伦论。
 
 同伦解释的核心新思想是：同一类型 $A$ 中对象 $a,b:A$ 的逻辑恒等 $a=b$，可理解为在空间 $A$ 中存在一条从点 $a$ 到点 $b$ 的路径 $p : a \leadsto b$。
 这也意味着函数 $f, g: A\to B$ 若同伦则可被识别，因为同伦正是 $B$ 中路径族 $p_x: f(x) \leadsto g(x)$（对每个 $x:A$）所组成的（连续）族。
-在类型论中，每个类型 $A$ 都有一个（早先看来颇神秘的）类型 $\idtypevar{A}$，用于表示 $A$ 中两个对象的识别；在同伦类型论中，它正是所有从单位区间到 $A$ 的连续映射构成的\emph{路径空间} $A^I$。
+在类型论中，每个类型 $A$ 都有一个（早先看来颇神秘的）类型 $\idtypevar{A}$，用于表示 $A$ 中两个对象的识别；在同伦类型论中，它正是所有从单位区间到 $A$ 的连续映射构成的\term{路径空间}{Path Space} $A^I$。
 \index{unit!interval}%
 \index{interval!topological unit}%
 \index{path!topological}%
@@ -122,8 +122,8 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 \subsection*{泛等基础}
 
 简要而言，泛等公理的基本思想可表述如下。
-在类型论中，可以有一种类型，其元素本身也是类型；这种类型称为\emph{宇宙}，通常记作 $\UU$。
-作为 $\UU$ 的项的那些类型通常称为\emph{小}类型。
+在类型论中，可以有一种类型，其元素本身也是类型；这种类型称为\term{宇宙}{Universe}，通常记作 $\UU$。
+作为 $\UU$ 的项的那些类型通常称为\term{小}{Small}类型。
 \index{type!small}%
 \index{small!type}%
 与任意类型一样，$\UU$ 也有其恒等类型 $\idtypevar{\UU}$，用于表达小类型之间的恒等关系 $A = B$。
@@ -164,14 +164,14 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 若以更广义方式理解，归纳定义还包括不交并 $A+B$ 这类例子：它可视作由两条注入 $A\to A+B$ 与 $B\to A+B$ 「归纳生成」。
 此时「归纳原理」即「分类讨论证明」，它刻画了不交并。
 
-在同伦论中，还自然会考虑「归纳定义空间」：其生成元不仅包括\emph{点}，还包括\emph{路径}与更高路径。
-经典上，这类空间称为\emph{CW 复形}。
+在同伦论中，还自然会考虑「归纳定义空间」：其生成元不仅包括\term{点}{Points}，还包括\term{路径}{Paths}与更高路径。
+经典上，这类空间称为\term{CW 复形}{CW Complexes}。
 \index{CW complex}%
 例如，圆 $S^1$ 由一个点和一条从该点回到自身的路径生成。
 类似地，2-球面 $S^2$ 由一个点 $b$ 与一条从 $b$ 处常值路径到自身的二维路径生成；而环面 $T^2$ 由一个点、两条从该点到自身的路径 $p,q$，以及一条从 $p\ct q$ 到 $q\ct p$ 的二维路径生成。
 
 在同伦类型论中，通过「路径＝恒等」的对应，这类「归纳定义空间」可以像自然数与不交并那样，在类型论中由「归纳原理」来刻画。
-由此得到的\emph{高阶归纳类型}
+由此得到的\term{高阶归纳类型}{Higher Inductive Types}
 \index{type!higher inductive}%
 为球面等熟悉空间提供了直接「逻辑化」推理方式。结合泛等后，可以纯形式地重现同伦论中的经典论证，例如计算球面的同伦群。
 这种证明把经典同伦论思想与经典类型论思想有机结合，并为两者都带来新洞见。
@@ -195,7 +195,7 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 \index{odd-order theorem}%
 例如近期在 \Coq 中对 Feit--Thompson 奇阶定理的形式化~\cite{gonthier}。
 
-但传统观点仍是：数学建立在集合论之上，即所有数学对象与构造都可编码进 Zermelo--Fraenkel 集合论（ZF）这类体系。
+但传统观点仍是：数学建立在集合论之上，即所有数学对象与构造都可编码进 \term{Zermelo--Fraenkel 集合论}{ZF}这类体系。
 \index{set theory!Zermelo--Fraenkel}%
 \indexsee{Zermelo-Fraenkel set theory}{set theory}%
 \indexsee{ZF}{set theory}%
@@ -266,7 +266,7 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 \index{mathematics!constructive|(}%
 
 经典\index{mathematics!classical}基础与类型论之间最显著的差异之一，是\term{证明相关性}{Proof Relevance}思想：数学命题乃至其证明本身，都成为一等数学对象。
-在类型论中，数学命题由类型表示；类型可同时看作数学构造与数学断言，这一观点也称为\emph{命题即类型}。
+在类型论中，数学命题由类型表示；类型可同时看作数学构造与数学断言，这一观点也称为\term{命题即类型}{Propositions as Types}。
 \index{proposition!as types}%
 据此，项 $a : A$ 既可看作类型 $A$ 的元素（在同伦类型论中即空间 $A$ 的点），同时也可看作命题 $A$ 的一个证明。
 举例而言，设有集合（离散空间）$A,B$，
@@ -286,7 +286,7 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 
 「命题即类型」逻辑具有高度弹性，可支持多种变体，例如只用某个类型子类来表示命题。
 在同伦类型论中，这类子类天然出现，因为全部类型系统与经典同伦论中的空间一样，会按高阶同伦结构存在或塌缩的维度「分层」。
-特别地，Voevodsky 给出了\emph{同伦 $n$-类型}的纯类型论定义，对应于在 $n$ 维以上无非平凡同伦信息的空间。
+特别地，Voevodsky 给出了\term{同伦 $n$-类型}{Homotopy $n$-Types}的纯类型论定义，对应于在 $n$ 维以上无非平凡同伦信息的空间。
 （其中 $0$-类型正是前述满足 Lawvere\index{Lawvere} 公理的「集合」。）
 此外，借助高阶归纳类型，我们可把任意类型普遍地「截断」为 $n$-类型；在经典同伦论中这对应其第 $n$ 个 Postnikov\index{Postnikov tower} 截面。\index{n-type@$n$-type}
 对逻辑尤其重要的是同伦 $(-1)$-类型，我们称之为\term{单纯命题}{Mere Propositions}。
@@ -301,13 +301,13 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 对此我们需使用「$(-1)$-截断」逻辑，即仅以同伦 $(-1)$-类型表示命题。
 
 \index{axiom!of choice}%
-更具体地，先看\emph{选择公理}：「若对每个 $x:A$ 都存在 $y:B$ 使得 $R(x,y)$，则存在函数 $f : A\to B$ 使对所有 $x:A$ 成立 $R(x,f(x))$。」
+更具体地，先看\term{选择公理}{Axiom of Choice}：「若对每个 $x:A$ 都存在 $y:B$ 使得 $R(x,y)$，则存在函数 $f : A\to B$ 使对所有 $x:A$ 成立 $R(x,f(x))$。」
 在纯「命题即类型」语义下，「存在」足够强，以致该命题可直接证明——但它并不蕴含通常选择公理的全部后果。
 而在 $(-1)$-截断逻辑中，该命题不再自动为真，而是一个强假设；其后果与经典\index{mathematics!classical}集合论对应版本同类。
 
 \index{excluded middle}%
 \index{univalence axiom}%
-再看\emph{排中律}：「对任意 $A$，要么 $A$，要么非 $A$。」
+再看\term{排中律}{Law of Excluded Middle}：「对任意 $A$，要么 $A$，要么非 $A$。」
 若在纯「命题即类型」逻辑下解释，该命题与泛等公理不相容。
 因为「证明 $A$」意味着给出 $A$ 的元素，此假设将给出一种从每个非空类型中统一选取元素的方法——某种 Hilbert 式选择算子。
 而泛等意味着，这类算子在 $A$ 的所有自等价下都必须不变（因自等价可识别为自恒等，且运算必须尊重恒等）；但显然有些类型存在无不动点自同构，例如二元类型可交换两个元素。
@@ -399,7 +399,7 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 
 \index{univalence axiom!constructivity of}%
 其中最紧迫的问题之一，也许是 Voevodsky 在 \cite{Universe-poly} 中提出的「泛等公理的构造性」问题。
-类型论基本系统遵循 Gentzen 自然演绎结构：逻辑联结词由引入规则定义，消去规则由计算规则正当化。沿这一范式，并使用最初为分析 G\"odel Dialectica 解释而设计的 Tait 可计算性方法，可证明类型论满足\emph{规范化}性质。该性质进一步推出若干关键结论，例如类型检查可判定性（之所以关键，是因为类型检查对应证明检查，而我们理应能够「看到一个证明时就认出它」），以及所谓「同伦范畴性/典范性\index{canonicity}性质」：任意自然数类型的闭项都可归约为某个数字项。若在类型论中加入公理（例如函数外延性公理或泛等公理），这一最后性质以及引入/消去规则的统一结构都会丧失。Voevodsky 针对「加入泛等公理后的类型论典范性」提出了精确猜想：给定自然数类型的闭项，是否总能找到某个数字项以及该闭项等于该数字项的证明，而且这个等式证明本身允许使用泛等公理？更一般地，一个重要问题是：能否为泛等公理给出构造性正当化。
+类型论基本系统遵循 Gentzen 自然演绎结构：逻辑联结词由引入规则定义，消去规则由计算规则正当化。沿这一范式，并使用最初为分析 G\"odel Dialectica 解释而设计的 Tait 可计算性方法，可证明类型论满足\term{规范化}{Normalization}性质。该性质进一步推出若干关键结论，例如类型检查可判定性（之所以关键，是因为类型检查对应证明检查，而我们理应能够「看到一个证明时就认出它」），以及所谓「同伦范畴性/典范性\index{canonicity}性质」：任意自然数类型的闭项都可归约为某个数字项。若在类型论中加入公理（例如函数外延性公理或泛等公理），这一最后性质以及引入/消去规则的统一结构都会丧失。Voevodsky 针对「加入泛等公理后的类型论典范性」提出了精确猜想：给定自然数类型的闭项，是否总能找到某个数字项以及该闭项等于该数字项的证明，而且这个等式证明本身允许使用泛等公理？更一般地，一个重要问题是：能否为泛等公理给出构造性正当化。
 若再加入其他具有同伦动机的构造（如高阶归纳类型）又会如何？
 这些问题目前仍未解决，尽管相关方法正在积极发展。
 
@@ -411,7 +411,7 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 这种同伦不变性虽有优点，但这些「无实质内容」的恒等项确实会给论证与构造引入额外负担；因此若能系统地消除或塌缩它们，将很有价值。
 % In some cases, the proliferation of such superfluous identity terms makes it very difficult or impossible to formulate what should be a straightforward concept, such as the definition of a (semi-)simplicial type.
 
-一个更专门但同样重要的问题，是同伦类型论与\emph{高阶托扑斯}研究之间的关系。%
+一个更专门但同样重要的问题，是同伦类型论与\term{高阶托扑斯}{Higher Toposes}研究之间的关系。%
 \index{.infinity1-topos@$(\infty,1)$-topos}
 后者正处在高阶范畴论与同伦论交汇处并快速发展。
 熟悉两者的研究者越来越确信：这两个方向本质上紧密相关。
@@ -451,11 +451,11 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 而没有类型论背景的读者则需要认真阅读 \cref{cha:typetheory}，因为类型论与集合论等其他基础在许多细节上存在微妙差异。
 
 \cref{cha:basics} 引入类型论的同伦视角及其支撑概念，并描述 \cref{cha:typetheory} 中各类型构造在同伦视角下的行为。
-本章还引入\emph{泛等公理}（\cref{sec:compute-universe}）——这是同伦类型论两项基础创新中的第一项。
+本章还引入\term{泛等公理}{Univalence Axiom}（\cref{sec:compute-universe}）——这是同伦类型论两项基础创新中的第一项。
 因此这一章非常基础，建议所有读者都阅读，尤其是 \crefrange{sec:equality}{sec:basics-equivalences}。
 
 \cref{cha:logic} 讨论我们如何在同伦类型论中表达逻辑，以及它与经典逻辑、构造逻辑和直觉主义逻辑的关系。
-本章定义了排中律、选择公理与命题重整大小公理（尽管在本书其余部分大多不需假设它们），并引入表达传统逻辑所必需的\emph{命题截断}。
+本章定义了排中律、选择公理与命题重整大小公理（尽管在本书其余部分大多不需假设它们），并引入表达传统逻辑所必需的\term{命题截断}{Propositional Truncation}。
 该章对 \cref{cha:set-math,cha:real-numbers} 是核心背景；对 \cref{cha:category-theory} 较次要；对 \cref{cha:homotopy} 则相对不那么关键。
 
 \cref{cha:equivalences,cha:induction} 细致研究两个专题：等价（及相关概念）与广义归纳定义。
@@ -463,7 +463,7 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 \cref{cha:equivalences} 中只有少数引理在各处零星使用；而 \cref{sec:bool-nat,sec:strictly-positive,sec:generalizations} 的一般讨论有助于形成理解 \cref{cha:hits} 所需直觉。
 \cref{sec:generalizations} 讨论的广义归纳定义，也在 \cref{cha:set-math,cha:real-numbers} 少量使用。
 
-\cref{cha:hits} 通过大量例子介绍同伦类型论第二项基础创新——\emph{高阶归纳类型}。
+\cref{cha:hits} 通过大量例子介绍同伦类型论第二项基础创新——\term{高阶归纳类型}{Higher Inductive Types}。
 高阶归纳类型是 \cref{cha:homotopy} 的主要研究对象，其中一些特定例子在 \cref{cha:set-math,cha:real-numbers} 也起关键作用。
 它们对 \cref{cha:category-theory} 不那么必要，但 \cref{sec:rezk} 中会用到一个例子。
 
@@ -486,7 +486,7 @@ Awodey--Warren 与 Voevodsky 的最初语义模型采用了同伦论中经典且
 我们还将看到：泛等使基数与序数理论更自然，而高阶归纳类型给出满足 Zermelo--Fraenkel 集合论常规公理的累积层级。
 
 在 \cref{cha:real-numbers}（实数）中，我们概述 Dedekind 实数的构造，并说明高阶归纳类型可给出 Cauchy 实数定义，避免构造数学中若干关联困难。
-随后我们还勾勒了 Conway 超实数（surreal numbers）的类似处理。
+随后我们还勾勒了 Conway \term{超实数}{Surreal Numbers}的类似处理。
 
 本书每章都以「附注」小节结尾，尽可能汇集历史说明、文献线索与结果归属。
 我们也在每章末附「练习」，帮助读者熟悉在泛等基础中开展数学推理。

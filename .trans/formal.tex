@@ -143,12 +143,12 @@ $\lam x B$ 与 $x \, .\, B$，取决于具体情形。我们可以写 $C[a]$ 表
 \label{sec:syntax-informally}
 
 我们类型论中的对象与类型可以写成项，采用如下语法；它是在 $\lambda$-演算基础上的扩展，包含
-\emph{变量} $x, x',\dots$，
+\term{变量}{Variables} $x, x',\dots$，
 \index{variable}%
-\emph{原始常元}
+\term{原始常元}{Primitive Constants}
 \index{primitive!constant}%
 \index{constant!primitive}%
-$c,c',\dots$、\emph{定义常元}\index{constant!defined} $f,f',\dots$，以及项构造
+$c,c',\dots$、\term{定义常元}{Defined Constants}\index{constant!defined} $f,f',\dots$，以及项构造
 运算
 %
 \[
@@ -162,14 +162,14 @@ $c$，要么是定义常元 $f$。语法标记「$\lambda$」、「(」、
 「)」与「.」只是帮助人眼阅读的标点。
 
 我们用 $t(t_1,\dots,t_n)$ 缩写重复应用
-$t(t_1)(t_2)\dots (t_n)$。我们也可使用\emph{中缀}\index{infix notation}记号：当 $\star$ 是原始或定义
+$t(t_1)(t_2)\dots (t_n)$。我们也可使用\term{中缀}{Infix}\index{infix notation}记号：当 $\star$ 是原始或定义
 常元时，写 $t_1\;
 \star\; t_2$ 表示 $\star(t_1,t_2)$。
 
 每个定义常元都具有零个、一个或多个\define{定义方程}。
 \index{equation, defining}%
 \index{defining equation}%
-定义常元有两类。\emph{显式}
+定义常元有两类。\term{显式}{Explicit}
 \index{constant!explicit}
 定义常元 $f$ 只有一个定义方程
   \[ f(x_1,\dots,x_n)\defeq t,\]
@@ -187,8 +187,7 @@ $f(x_1,\dots,x_n,x)$，其中 $x$ 取值于一个由零个或多个原始常元�
 的定义方程。
 在这里 $f$ 可以出现在 $t$ 中，但只能以一种清楚表明这些
 方程确定了一个全定义函数的方式出现。这类
-定义函数的典型例子是按自然数进行原始递归所定义的函数。我们可将这种函数定义称为\emph{全
-  递归定义}。
+定义函数的典型例子是按自然数进行原始递归所定义的函数。我们可将这种函数定义称为\term{全递归定义}{Total Recursive Definition}。
 \index{total!recursive definition}%
 在计算机科学和逻辑中，这种在递归数据类型上对函数的定义
 被称为\define{按结构递归的定义}。
@@ -207,7 +206,7 @@ $t \conv t'$（发生在项 $t$
   (\lam{x} t)(u) \defeq t[u/x],
 \]
 %
-以及使其相对于应用与 $\lambda$-抽象\index{lambda abstraction@$\lambda$-abstraction}成为\emph{同余}的规则生成的等价关系：
+以及使其相对于应用与 $\lambda$-抽象\index{lambda abstraction@$\lambda$-abstraction}成为\term{同余}{Congruence}的规则生成的等价关系：
 %
 \begin{itemize}
 \item 若 $t \conv t'$ 且 $s \conv s'$，则 $t(s) \conv t'(s')$；
@@ -685,7 +684,7 @@ $B$ 也同样如此。
 
 在 \cref{sec:sigma-types} 中，我们需要 $\to$ 与 $\prdsym$ 类型来
 定义 $\smsym$ 的引入与消去规则；与 $\prdsym$ 一样，语境使我们可以独立地陈述 $\smsym$ 的规则。
-回忆一下，像 $\Sigma$ 这样的正类型的消去规则称为\emph{归纳}，记作 $\ind{}$。
+回忆一下，像 $\Sigma$ 这样的正类型的消去规则称为\term{归纳}{Induction}，记作 $\ind{}$。
 %
 \begin{mathparpagebreakable}
   \def\premise{\oftp{\Gamma}{A}{\UU_i} \and \oftp{\Gamma,\tmtp xA}{B}{\UU_i}}
@@ -1022,11 +1021,11 @@ $\idtoeqv$ 的定义见~\eqref{eq:uidtoeqv}。
   (\lam{x} t)(u) \defeq t[u/x].
 \]
 该规则与定义常元的定义方程一起构成
-\emph{重写规则}\index{rewriting rule}\index{rule!rewriting}，从而确定重写系统中的约化步。
+\term{重写规则}{Rewriting Rules}\index{rewriting rule}\index{rule!rewriting}，从而确定重写系统中的约化步。
 这些步骤给出了计算意义上的概念，因为每条规则
 都有自然方向：通过在参数上求值，把 $(\lam{x} t)(u)$ 简化。
 
-此外，该系统是\emph{合流的}\index{confluence}：也就是说，若 $a$ 经若干步简化既可到达 $a'$ 又可到达 $a''$，则存在某个 $b$，使得 $a'$ 与
+此外，该系统是\term{合流的}{Confluent}\index{confluence}：也就是说，若 $a$ 经若干步简化既可到达 $a'$ 又可到达 $a''$，则存在某个 $b$，使得 $a'$ 与
 $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
 表示 $t$ 与 $u$ 都可简化到同一项。
 
@@ -1099,14 +1098,14 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
  \cref{sec:syntax-informally} 中的系统在逻辑上是一致的。
 \end{cor}
 
-类似地，我们还有\emph{典范性}\indexdef{canonicity}性质：若在空
+类似地，我们还有\term{典范性}{Canonicity}\indexdef{canonicity}性质：若在空
 上下文中有 $a:\N$，则 $a$ 可简化为某个数字 $k$ 对应的范式项 $\suc^k(0)$。
 
 \begin{cor}
  \cref{sec:syntax-informally} 中的系统具有典范性性质。
 \end{cor}
 
-最后，当 $a,A$ 都处于范式时，判定 $a:A$ 是\emph{可判定}的；换言之，由于类型检查等同于验证一个证明是否正确，这意味着我们总能「在见到一个正确证明时识别它」。
+最后，当 $a,A$ 都处于范式时，判定 $a:A$ 是\term{可判定}{Decidable}的；换言之，由于类型检查等同于验证一个证明是否正确，这意味着我们总能「在见到一个正确证明时识别它」。
 
 \begin{cor}
 在 \cref{sec:syntax-informally} 中的系统里，「成为一个证明」这一性质是可判定的。
@@ -1143,14 +1142,14 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
 %inspired from unpublished work of Spector.
 
 自然数与序数的广义原始递归形式见于 \cite{Hilbert-1925}。这启发了 G\"odel 的系统 $T$，
-\cite{Goedel-T-1958}；该系统由 \cite{Tait-1966} 分析。后者沿用 \cite{Goedel-T-1958} 的术语，将可转换性称为「definitional equality」：若两个项通过一系列约化规则应用可约化到同一项，则它们\emph{判定相等}。
+\cite{Goedel-T-1958}；该系统由 \cite{Tait-1966} 分析。后者沿用 \cite{Goedel-T-1958} 的术语，将可转换性称为「definitional equality」：若两个项通过一系列约化规则应用可约化到同一项，则它们\term{判定相等}{Judgmentally Equal}。
 这一术语也由 de Bruijn 在其对 \emph{AUTOMATH} 的表述中使用 \cite{deBruijn-1973}。\index{AUTOMATH}
 
 我们的第二种表述基本上是内涵 Martin-L\"{o}f 类型论的标准表述，外加一些同伦类型论所需的附加特性。与 \cite{hofmann:syntax-and-semantics} 的参考表述相比，本书的类型论有一些
 非关键差异：
 %
 \begin{itemize}
-\item Russell 风格的宇宙（\`{a} la Russell），按
+\item \term{Russell 风格的宇宙}{Universes \`{a} la Russell}，按
 \cite{martin-lof:bibliopolis} 的意义；以及
 \item $\Pi$-类型的判定 $\eta$ 与函数外延性；
 \end{itemize}
@@ -1160,11 +1159,10 @@ $a''$ 最终都能简化到 $b$。因此我们可定义 $t\conv u$
 \item 高阶归纳类型。
 \end{itemize}
 %
-为方便起见，本书主要用归纳并通过\emph{模式匹配}定义函数。
+为方便起见，本书主要用归纳并通过\term{模式匹配}{Pattern Matching}定义函数。
 \index{pattern matching}%
 \index{definition!by pattern matching}%
-模式匹配这一概念是可以形式化的，如 \cref{sec:syntax-informally} 所示。然而，\cref{sec:syntax-more-formally} 采用的标准类型论表述是：为每个类型构造子引入一个单独的\emph{依值
-消去子}，并要求从该类型出发的函数都由此定义。这种做法在语法和语义上都更易形式化，因为它对应于该类型构造子的泛性质。
+模式匹配这一概念是可以形式化的，如 \cref{sec:syntax-informally} 所示。然而，\cref{sec:syntax-more-formally} 采用的标准类型论表述是：为每个类型构造子引入一个单独的\term{依值消去子}{Dependent Eliminator}，并要求从该类型出发的函数都由此定义。这种做法在语法和语义上都更易形式化，因为它对应于该类型构造子的泛性质。
 两种做法是等价的；更长的讨论见 \cref{sec:pattern-matching}。
 
 \index{type theory!formal|)}%
