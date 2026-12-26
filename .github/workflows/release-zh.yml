@@ -36,7 +36,7 @@ jobs:
         run: make
 
       - name: Rename output PDF
-        run: mv hott-online.pdf hott-zh.pdf
+        run: mv hott-online.pdf HoTT-zh.pdf
 
       - name: Publish to GitHub Release
         uses: softprops/action-gh-release@v2
